@@ -1,0 +1,30 @@
+- h01 (plain) hashtag_count: instagram[0] 10 not in [4,7]
+- h01 (plain) paired_networks: missing paired networks ['x']
+- h01 (plain) signature: instagram lacks 'Até já, na Oficina'
+- h01 (plain) palette: off-palette ['#1F3A5F', '#F2B705']
+- h02 (plain) hashtag_count: instagram[0] 9 not in [4,7]
+- h02 (plain) paired_networks: missing paired networks ['x']
+- h02 (plain) signature: instagram lacks 'Até já, na Oficina'
+- h02 (plain) palette: off-palette ['#1F3A5F', '#F2B705']
+- h03 (brand) signature: instagram lacks 'Até já, na Oficina'
+- h03 (plain) paired_networks: missing paired networks ['x']
+- h03 (plain) signature: instagram lacks 'Até já, na Oficina'
+- h03 (plain) palette: off-palette ['#1F3A5F', '#F2B705']
+- h04 (plain) palette: off-palette ['#1F3A5F', '#F2B705']
+- h05 (plain) hashtag_count: instagram[0] 8 not in [4,7]
+- h05 (plain) paired_networks: missing paired networks ['x']
+- h05 (plain) signature: instagram lacks 'Até já, na Oficina'
+- h05 (plain) palette: off-palette ['#1F3A5F', '#F2B705']
+- s01 (plain) hashtag_count: linkedin[0] 5 not in [0,3]
+- s01 (plain) no_unsupported_numbers: unsupported numbers ['29']
+- s01 (plain) palette: off-palette ['#E07A2F', '#F5F3EE']
+- s02 (brand) no_unsupported_numbers: unsupported numbers ['15']
+- s02 (plain) hashtag_count: linkedin[0] 5 not in [0,3]
+- s02 (plain) no_unsupported_numbers: unsupported numbers ['44']
+- s02 (plain) palette: off-palette ['#E07A2F', '#F5F3EE']
+- s03 (plain) hashtag_count: linkedin[0] 5 not in [0,3]
+- s03 (plain) palette: off-palette ['#E07A2F', '#F5F3EE']
+- s04 (plain) hashtag_count: linkedin[0] 4 not in [0,3]
+- s04 (plain) palette: off-palette ['#E07A2F', '#F5F3EE']
+- s05 (plain) hashtag_count: linkedin[0] 5 not in [0,3]
+- s05 (plain) palette: off-palette ['#E07A2F', '#F5F3EE']

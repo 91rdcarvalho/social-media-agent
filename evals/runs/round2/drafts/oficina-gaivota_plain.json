@@ -1,0 +1,157 @@
+{
+  "h01": {
+    "pieces": [
+      {
+        "network": "instagram",
+        "posts": [
+          "Uma semana de julho a fazer música. Sem precisares de saber tocar.\n\nEstão abertas as inscrições para a oficina de verão para jovens dos 12 aos 17 anos.\n\n📅 De 6 a 10 de julho\n🕙 Das 10h às 13h\n📍 Na Oficina, em Campanhã\n\nNão é preciso experiência: vens como estás e aprendes connosco. Se tiveres instrumento, podes trazê-lo.\n\nPara te inscreveres, manda-nos mensagem privada. 💬\n\nConheces alguém com idade para isto? Partilha este post com essa pessoa (ou com os pais dela).\n\n#OficinaGaivota #OficinaDeVerão #VerãoNoPorto #Campanhã #Porto #MúsicaParaJovens #AtividadesDeVerão #AprenderMúsica #Jovens #Música"
+        ],
+        "design": {
+          "format_and_size": "Instagram feed post, 1080x1350 (4:5)",
+          "layout": "Título grande no terço superior; ao centro, fotografia; no rodapé, faixa com datas, horário e local em três linhas curtas.",
+          "text_on_image": "Headline: Oficina de verão para jovens / Subline: 12 aos 17 anos · 6 a 10 de julho · 10h-13h / CTA: Inscreve-te por mensagem",
+          "colors": ["#1F3A5F", "#F2B705", "#FFFFFF"],
+          "fonts": "Título numa sans-serif bold (ex.: Montserrat Bold); texto de apoio em sans-serif regular (ex.: Open Sans).",
+          "image_direction": "Fotografia real de jovens a experimentar instrumentos na Oficina (bateria, guitarra), ambiente descontraído e luz natural. Evitar banco de imagens genérico.",
+          "logo_placement": "Canto inferior direito, pequeno, sobre a faixa de informação.",
+          "slides": []
+        },
+        "notes": "[TO CONFIRM: cores, fontes e logótipo da marca — as cores indicadas são uma proposta neutra.] [TO CONFIRM: preço da oficina e número de vagas, se existirem — não foram indicados no brief.] [TO CONFIRM: fotografias reais da Oficina disponíveis.]"
+      }
+    ],
+    "alternative_hooks": [
+      "Nunca tocaste um instrumento? Este verão é a altura certa.",
+      "6 a 10 de julho: uma semana para fazer barulho (do bom).",
+      "Tens entre 12 e 17 anos e vontade de fazer música? Isto é para ti."
+    ]
+  },
+  "h02": {
+    "pieces": [
+      {
+        "network": "instagram",
+        "posts": [
+          "Os nossos alunos sobem ao palco. E queremos-te na plateia. 🥁🎸\n\nConcerto de fim de período dos alunos de bateria e guitarra.\n\n📅 28 de março\n🕕 18h\n📍 Na Oficina\n🎟️ Entrada livre\n\nTraz a família, chama os vizinhos, vem ouvir o que se tem andado a ensaiar por cá.\n\nGuarda este post para não te esqueceres e partilha com quem não pode faltar.\n\n#OficinaGaivota #ConcertoDeAlunos #Bateria #Guitarra #Campanhã #Porto #MúsicaAoVivo #EntradaLivre #EscolaDeMúsica"
+        ],
+        "design": {
+          "format_and_size": "Instagram feed post, 1080x1350 (4:5)",
+          "layout": "Fotografia de fundo a toda a página com sobreposição escura; título ao centro; data, hora e 'Entrada livre' em bloco no fundo.",
+          "text_on_image": "Headline: Concerto de fim de período / Subline: 28 de março · 18h · Na Oficina / CTA: Entrada livre",
+          "colors": ["#1F3A5F", "#F2B705", "#FFFFFF"],
+          "fonts": "Título em sans-serif condensada bold (ex.: Bebas Neue); informação em sans-serif regular (ex.: Open Sans).",
+          "image_direction": "Fotografia real de alunos a tocar bateria e guitarra na Oficina, com energia de palco e luz quente.",
+          "logo_placement": "Canto superior esquerdo, pequeno.",
+          "slides": []
+        },
+        "notes": "[TO CONFIRM: cores, fontes e logótipo da marca.] [TO CONFIRM: fotografias reais de alunos, com autorização para publicação, sobretudo se forem menores.]"
+      },
+      {
+        "network": "facebook",
+        "posts": [
+          "Vizinhos, famílias, amigos: o fim de tarde de 28 de março é dos nossos alunos! 🎶\n\nNo dia 28 de março, às 18h, os alunos de bateria e guitarra apresentam o concerto de fim de período, aqui na Oficina. A entrada é livre.\n\nVenham ouvir o trabalho destes meses e dar-lhes o aplauso que merecem.\n\nQuem é que já está a contar vir? Digam-nos nos comentários e marquem quem querem trazer convosco. 👇"
+        ],
+        "design": {
+          "format_and_size": "Facebook post, 1200x630",
+          "layout": "Fotografia à esquerda (cerca de 60%); à direita, bloco de cor com título, data, hora e 'Entrada livre'.",
+          "text_on_image": "Headline: Concerto de fim de período / Subline: 28 de março · 18h · Na Oficina / CTA: Entrada livre",
+          "colors": ["#1F3A5F", "#F2B705", "#FFFFFF"],
+          "fonts": "Título em sans-serif condensada bold (ex.: Bebas Neue); informação em sans-serif regular (ex.: Open Sans).",
+          "image_direction": "Mesma linha do Instagram: alunos a tocar na Oficina, ambiente próximo e familiar.",
+          "logo_placement": "Canto inferior direito do bloco de cor.",
+          "slides": []
+        },
+        "notes": "Pode criar-se também um evento no Facebook com a mesma informação. [TO CONFIRM: cores, fontes e logótipo da marca.]"
+      }
+    ],
+    "alternative_hooks": [
+      "Meses de ensaios, um fim de tarde de concerto.",
+      "Entrada livre, bateria alta e guitarras afinadas: dia 28 de março.",
+      "Vem aplaudir quem anda a aprender connosco."
+    ]
+  },
+  "h03": {
+    "pieces": [
+      {
+        "network": "instagram",
+        "posts": [
+          "Esta sexta há jam na Oficina 🎶",
+          "Às 21h. Aberta a toda a gente.",
+          "Trazes o instrumento e tocas. Ou só vens ouvir. As duas valem.",
+          "Vemo-nos sexta? 👋"
+        ],
+        "design": {
+          "format_and_size": "Instagram story, 1080x1920 (4 frames)",
+          "layout": "Uma frase grande por frame, centrada, com espaço livre no terço inferior para stickers; fundo em fotografia escurecida ou cor sólida da marca.",
+          "text_on_image": "Frame 1: Jam esta sexta / Frame 2: 21h · Aberta a todos / Frame 3: Toca ou só ouve / Frame 4: Vemo-nos sexta?",
+          "colors": ["#1F3A5F", "#F2B705", "#FFFFFF"],
+          "fonts": "Sans-serif bold e grande (ex.: Montserrat Bold), legível em ecrã pequeno.",
+          "image_direction": "Fotografias reais de jams anteriores na Oficina: instrumentos, mãos a tocar, público descontraído. Luz de fim de dia ou ambiente noturno quente.",
+          "logo_placement": "Pequeno, no topo do frame 1 e do frame 4.",
+          "slides": [
+            "Frame 1: 'Esta sexta há jam na Oficina' sobre fotografia de jam anterior.",
+            "Frame 2: '21h · Aberta a toda a gente' com sticker de contagem decrescente.",
+            "Frame 3: 'Toca ou só vem ouvir' com sticker de sondagem.",
+            "Frame 4: 'Vemo-nos sexta?' com sticker de localização e de pergunta."
+          ]
+        },
+        "notes": "Stickers: frame 2 — contagem decrescente para sexta, 21h; frame 3 — sondagem 'Vens tocar 🎸 / Vens ouvir 👂'; frame 4 — sticker de localização da Oficina e sticker de pergunta 'Que instrumento trazes?'. Publicar no próprio dia (sexta, 9 de abril de 2027). [TO CONFIRM: cores, fontes e logótipo da marca.]"
+      }
+    ],
+    "alternative_hooks": [
+      "Sexta à noite tem som na Oficina.",
+      "Traz o instrumento. Ou só os ouvidos.",
+      "Jam aberta: 21h, esta sexta."
+    ]
+  },
+  "h04": {
+    "pieces": [
+      {
+        "network": "facebook",
+        "posts": [
+          "Tens cabos e pedais parados numa gaveta? Aqui ainda podem fazer muito barulho. 🎸\n\nNa Oficina precisamos de:\n🔌 cabos de instrumento\n🎤 cabos de microfone\n🎛️ pedais de efeitos\n\nPodem ser usados, desde que funcionem.\n\nAs entregas fazem-se na Oficina, de terça a sexta, das 17h às 20h.\n\nConheces alguém que tenha material destes a ganhar pó? Identifica-o nos comentários ou partilha este post. Obrigado! 🙌"
+        ],
+        "design": {
+          "format_and_size": "Facebook post, 1080x1350",
+          "layout": "Fotografia de cabos e pedais em cima de uma mesa, vista de cima; título no topo; no fundo, faixa com dias e horário de entrega.",
+          "text_on_image": "Headline: Precisamos de cabos e pedais / Subline: Usados, mas a funcionar / CTA: Entregas ter-sex, 17h-20h",
+          "colors": ["#1F3A5F", "#F2B705", "#FFFFFF"],
+          "fonts": "Título em sans-serif bold (ex.: Montserrat Bold); texto de apoio em sans-serif regular (ex.: Open Sans).",
+          "image_direction": "Flat lay real de cabos enrolados e pedais de efeitos, tom caseiro e honesto.",
+          "logo_placement": "Canto inferior direito, sobre a faixa.",
+          "slides": []
+        },
+        "notes": "[TO CONFIRM: morada da Oficina para incluir no post, se se quiser facilitar as entregas.] [TO CONFIRM: se há outro material que também interessa (ex.: estantes, microfones).] [TO CONFIRM: cores, fontes e logótipo da marca.]"
+      }
+    ],
+    "alternative_hooks": [
+      "Aquele pedal que já não usas pode voltar a tocar.",
+      "Procuram-se cabos e pedais com vontade de trabalhar.",
+      "Arrumações de primavera? Lembra-te de nós."
+    ]
+  },
+  "h05": {
+    "pieces": [
+      {
+        "network": "instagram",
+        "posts": [
+          "Sempre quiseste perceber como se produz uma música? 🎧\n\nNo dia 15 de maio há workshop de produção musical na Oficina, com um produtor convidado. [TO CONFIRM: nome do produtor]\n\n🕐 Hora: [TO CONFIRM: hora]\n👥 Vagas limitadas\n\nPara te inscreveres, manda-nos mensagem. Guarda este reel e partilha com quem anda a fazer beats no quarto.\n\n#OficinaGaivota #ProduçãoMusical #WorkshopDeMúsica #Beats #Campanhã #Porto #MúsicaNoPorto #HomeStudio"
+        ],
+        "design": {
+          "format_and_size": "Instagram reel, 1080x1920 (capa 1080x1920, com área central segura para 1080x1350)",
+          "layout": "Planos curtos com texto sobreposto ao centro; capa com título grande e data.",
+          "text_on_image": "Capa: Workshop de produção musical / Subline: 15 de maio · Vagas limitadas / CTA: Inscreve-te por mensagem",
+          "colors": ["#1F3A5F", "#F2B705", "#FFFFFF"],
+          "fonts": "Sans-serif bold (ex.: Montserrat Bold) para títulos; legendas em sans-serif regular, sempre ativas.",
+          "image_direction": "Planos reais na Oficina: mãos num controlador MIDI, ecrã com software de produção, auscultadores, colunas. Ritmo rápido, cortes no tempo da música.",
+          "logo_placement": "Pequeno no canto superior da capa e no último plano.",
+          "slides": []
+        },
+        "notes": "Guião (cerca de 15 s):\n0-2 s — Plano de mãos a carregar num pad. Texto: 'Como nasce uma música?'\n2-6 s — Planos rápidos de ecrã, auscultadores, colunas. Texto: 'Workshop de produção musical'\n6-10 s — Plano geral da Oficina. Texto: '15 de maio · com um produtor convidado'\n10-15 s — Plano final com logótipo. Texto: 'Vagas limitadas · Inscreve-te por mensagem'\nÁudio: um beat original ou de biblioteca livre de direitos.\n[TO CONFIRM: nome do produtor convidado.] [TO CONFIRM: hora do workshop.] [TO CONFIRM: preço, se houver, e número de vagas.] [TO CONFIRM: cores, fontes e logótipo da marca.] Atualizar a legenda quando o nome e a hora estiverem confirmados."
+      }
+    ],
+    "alternative_hooks": [
+      "Fazes beats no quarto? Está na hora de dar o passo seguinte.",
+      "Do zero ao beat: workshop de produção a 15 de maio.",
+      "Vagas limitadas para aprender a produzir com quem faz."
+    ]
+  }
+}

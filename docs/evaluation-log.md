@@ -87,3 +87,48 @@ fitted to them.
   break the rules.
 - If the brand version still loses, the profile approach itself needs rethinking (for example, fewer
   rules and more good examples), not more rules.
+
+## Round 2 — results (2026-12-11)
+
+| | Plain | Brand |
+|---|---|---|
+| Code checks passed | 68% [63–74] | 98% [94–100] |
+| Preferred in the blind comparison | 5 | 5 |
+
+Brand win rate 0.50 [0.20–0.80]. **The primary criterion (at least 7 of 10) was not met.** The secondary
+one (brand checks at least 95%) was met.
+
+Split by client — a breakdown chosen after seeing the results, so exploratory, with 5 pairs each:
+
+| Client | Brand preferred | Plain preferred |
+|---|---|---|
+| Fictional association | 4 | 1 (round 1: 3 to 6) |
+| Personal brand | 1 | 4 (round 1: 4 to 6) |
+
+**Why**, from the judge's comments:
+1. **The association's changes worked.** Emojis as markers for the details were the reason given in
+   h02 and h03, and "easier to understand" / "straight to the point" in h01 and h05. The one brand loss
+   (h02) was to a plain draft that also used emojis on the details.
+2. **One of my round 2 changes made the personal brand worse.** I replaced "end with a question" by "end
+   with a takeaway". The judge's reasons for picking plain in s01 and s04 were the *final question*, and
+   in s02 the opening and ending.
+3. **The placeholder rule reversed.** In s05 the judge preferred the plain draft that had placeholders
+   for the workshop name and the co-authors: "it is important to mention the name of the conference and
+   the authors". Round 1's r01 comment went the other way. The difference: in s05 the names were the point
+   of the post and the author knows them, so filling them in is quick; in r01 they were incidental.
+   Placeholders aren't bad in themselves; placeholders for things the author has to look up are.
+4. Three numbers flagged by `no_unsupported_numbers` were arithmetic on numbers in the brief ("failed
+   29%" = 100 − 71; "the remaining 15%" = 100 − 85) or an approximation ("44 extra minutes" for 45
+   minutes vs under a minute). The check can't tell a derived number from an invented one; the last is a
+   small overstatement.
+
+**Lessons.**
+- Feedback from one round can be over-applied: "remove what the judge disliked" also removed what they
+  liked (the closing question). Changes should be as narrow as the evidence.
+- Rules are context-dependent: the same placeholder was a cost in one post and wanted in another.
+- 10 pairs can't separate a 0.5 from a 0.7 win rate; the interval is 0.20–0.80. These rounds are good
+  for finding *why* drafts win or lose, not for estimating by how much.
+
+**Next (round 3, not run yet):** restore "end with one question"; allow placeholders for facts the
+author knows (names, venues), not for facts that need checking; give the plain prompt the same general
+writing priorities, to separate the effect of the brand profile from that of better instructions.

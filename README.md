@@ -94,8 +94,15 @@ posting. The code checks enforced those rules perfectly, which is the lesson: a 
 compliance with a rule, not whether the rule is good.
 Limits: one judge, who knows both brands (so the comparison isn't fully blind), and 20 pairs.
 
+**Round 2.** I changed the brand prompt based on those comments and tested it on 10 new briefs. Result:
+5 to 5 (win rate 0.50 [0.20–0.80]), short of the 7 of 10 I had set as the target before running it.
+The association's version improved (4 to 1) because emojis now mark the practical details; mine got
+worse (1 to 4) because I had replaced the closing question, which I turned out to like, with a
+takeaway. The full record of both rounds, including what I'd change next, is in the
+[evaluation log](docs/evaluation-log.md).
+
 Reproduce: `python evals/human/prepare.py` writes the writing tasks, `build_page.py` the comparison
-page, `score.py choices.json` the tables. With an API key, `evals/run_eval.py` runs the same comparison
+page, `score.py choices.json` the tables (add `round2` as the first argument for round 2). With an API key, `evals/run_eval.py` runs the same comparison
 with Claude as the judge (judged twice per pair, order swapped).
 
 ## Roadmap

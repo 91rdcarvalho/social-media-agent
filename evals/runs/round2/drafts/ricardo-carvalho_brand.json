@@ -1,0 +1,182 @@
+{
+ "s01": {
+  "pieces": [
+   {
+    "network": "linkedin",
+    "posts": [
+     "My content agent passed 100% of its code checks. I still preferred the drafts written without it.\n\nI evaluated my social media agent on 20 briefs. Each brief was written twice: with a plain prompt, and with a brand profile. I judged them blind.\n\nThe results:\n- Code checks passed: brand 100%, plain 71%\n- My blind preference: plain 12, brand 7\n\nSo the version that followed every rule lost the comparison.\n\nMy comments on each pair showed why. The plain drafts had better openings. Their practical details were easier to scan. And one brand rule, an emoji cap, was making posts worse.\n\nThe checks were doing their job. They measured whether a rule was followed. They could not tell me whether the rule was any good.\n\nWhat I'd do next: review the brand rules themselves against the drafts I preferred, and keep only the ones that make posts better.\n\nTakeaway: a passing check is evidence of compliance, not of quality. Read the outputs before you trust the score.\n\nEvaluation log in the first comment.\n\n#LLM #Evaluation #AIAgents"
+    ],
+    "design": {
+     "format_and_size": "LinkedIn image, 1080x1350",
+     "layout": "Result card: big number pair centred, one line below, small caption at the bottom; Paper background, thin grey border",
+     "text_on_image": "Checks passed: 100% vs 71% / Blind preference: plain 12, brand 7 / n = 20 briefs",
+     "colors": [
+      "#1F3A5F",
+      "#E9EEF4",
+      "#FBFAF7",
+      "#1C1917",
+      "#E7E3DC"
+     ],
+     "fonts": "Headline: Source Serif Pro SemiBold; body: Inter; numbers and labels: JetBrains Mono",
+     "image_direction": "Real artefact feel: a clean result table, no illustrations or stock photos; lots of white space",
+     "logo_placement": "Node-graph mark, small, bottom-left"
+    },
+    "notes": "Post the evaluation log link in the first comment: [TO CONFIRM: GitHub URL of the evaluation log]."
+   }
+  ],
+  "alternative_hooks": [
+   "100% of code checks passed. I preferred the other version 12 to 7.",
+   "A check tells you a rule was followed. Not that the rule is good."
+  ]
+ },
+ "s02": {
+  "pieces": [
+   {
+    "network": "linkedin",
+    "posts": [
+     "A better embedding model raised retrieval from 75% to 85%. Indexing went from under a minute to 45 minutes.\n\nIn pt-parliament-mcp, I replaced a fast static embedding model with a multilingual transformer, E5-small.\n\nThe result on 104 test questions:\n- Right initiative found by hybrid search: 85%, up from 75%\n- Indexing time: under a minute before, 45 minutes now on a laptop GPU\n\nFor this use, it's worth it. The data changes slowly, so I index rarely and search often. Ten more points of recall matter more than a slower rebuild.\n\nBut it is a trade-off, not a free win. If the index had to be rebuilt often, or on a machine without a GPU, the static model could be the better choice.\n\nWhat I'd do next: measure where the remaining 15% fail, before reaching for a bigger model.\n\nTakeaway: when a model upgrade improves the score, write down what it cost too. The cost decides whether it fits your use.\n\nCode and evaluation in the first comment.\n\n#RAG #Embeddings #OpenData"
+    ],
+    "design": {
+     "format_and_size": "LinkedIn image, 1200x627",
+     "layout": "Two result cards side by side: left 'Recall 75% -> 85%', right 'Indexing <1 min -> 45 min'; caption below with n",
+     "text_on_image": "85% vs 75% / Indexing: under 1 min to 45 min / n = 104 test questions",
+     "colors": [
+      "#1F3A5F",
+      "#E9EEF4",
+      "#FBFAF7",
+      "#1C1917",
+      "#E7E3DC"
+     ],
+     "fonts": "Headline: Source Serif Pro SemiBold; body: Inter; numbers and labels: JetBrains Mono",
+     "image_direction": "Clean comparison card, numbers in JetBrains Mono, no illustrations",
+     "logo_placement": "Node-graph mark, small, bottom-left"
+    },
+    "notes": "Post the repository link in the first comment: [TO CONFIRM: pt-parliament-mcp repository URL]."
+   },
+   {
+    "network": "x",
+    "posts": [
+     "Swapped a static embedding model for E5-small in pt-parliament-mcp.\n\nRight initiative found: 85% of 104 test questions (was 75%).\nIndexing: under 1 min -> 45 min on a laptop GPU.\n\nWorth it here. Still a trade-off.\n\nCode and evaluation: [repository link]\n\n#RAG"
+    ],
+    "design": {
+     "format_and_size": "X image, 1600x900",
+     "layout": "Result card: big '75% -> 85%' centred, one line below, small caption",
+     "text_on_image": "75% -> 85%, at 45 min of indexing / n = 104 questions",
+     "colors": [
+      "#1F3A5F",
+      "#E9EEF4",
+      "#FBFAF7",
+      "#1C1917",
+      "#E7E3DC"
+     ],
+     "fonts": "Headline: Source Serif Pro SemiBold; body: Inter; numbers and labels: JetBrains Mono",
+     "image_direction": "Same card as LinkedIn, resized; calm, white space",
+     "logo_placement": "Node-graph mark, small, bottom-left"
+    },
+    "notes": "Replace [repository link] with the pt-parliament-mcp repository URL [TO CONFIRM]."
+   }
+  ],
+  "alternative_hooks": [
+   "Ten more points of recall cost me 44 more minutes of indexing.",
+   "85% instead of 75%. Here's what the better embedding model cost."
+  ]
+ },
+ "s03": {
+  "pieces": [
+   {
+    "network": "linkedin",
+    "posts": [
+     "Ask the Portuguese Parliament a question, and get an answer with sources.\n\nThis demo shows Claude answering questions about the Assembleia da República through my MCP server.\n\nWhat it works on:\n- 7,700+ legislative initiatives\n- 8,600+ plenary votes\n- Official open data from Parliament\n\nEach answer cites the initiatives it used, so you can check it against the source.\n\nThe data is presented neutrally: the server returns what was proposed and how it was voted, not opinions about parties.\n\nI'd like to see where it breaks. Send me a question you'd ask about Portuguese legislation, and I'll run it and share what comes back, including when the answer is wrong or incomplete.\n\nTakeaway from building it: sources make an answer checkable. That matters more than a fluent reply.\n\nWrite-up, with how it's built and evaluated, in the first comment.\n\n#OpenData #MCP #Portugal"
+    ],
+    "design": {
+     "format_and_size": "Native LinkedIn video, 1080x1350 (or 1920x1080 screen recording); cover frame 1080x1350",
+     "layout": "Cover frame: headline top, screenshot of an answer with its sources below, thin grey border",
+     "text_on_image": "Ask Parliament a question, get sources / 7,700+ initiatives, 8,600+ votes",
+     "colors": [
+      "#1F3A5F",
+      "#E9EEF4",
+      "#FBFAF7",
+      "#1C1917",
+      "#E7E3DC"
+     ],
+     "fonts": "Headline: Source Serif Pro SemiBold; body: Inter; numbers and labels: JetBrains Mono",
+     "image_direction": "Real screen recording of Claude using the MCP server; no stock imagery; add burned-in captions for silent autoplay",
+     "logo_placement": "Node-graph mark, small, bottom-left"
+    },
+    "notes": "Upload the video natively. Post the write-up link in the first comment: https://91rdcarvalho.github.io [TO CONFIRM: exact write-up URL]. Reply to questions in comments neutrally, without judging parties."
+   }
+  ],
+  "alternative_hooks": [
+   "7,700+ initiatives, 8,600+ votes, and an answer you can check.",
+   "What would you ask the Portuguese Parliament? Here's an assistant that cites its sources."
+  ]
+ },
+ "s04": {
+  "pieces": [
+   {
+    "network": "linkedin",
+    "posts": [
+     "Before you trust an LLM evaluation, check five things.\n\nA score is only as good as the way it was produced. These are the checks I now apply to my own evaluations:\n\n1. A fixed test set, written before looking at results\n2. Blind comparison, in random order\n3. Confidence intervals, not just averages\n4. Read the failures, not only the score\n5. Test changes on new cases, not the ones you tuned on\n\nEach one guards against a different way of fooling yourself: moving the target, favouring your own version, trusting noise, missing the pattern, or overfitting to the test.\n\nNone of them is hard. Most of them are easy to skip when the number already looks good.\n\nTakeaway: if an evaluation skips one of these, treat its score as a first guess.\n\nThe slides go through each check. My evaluation log, where I apply them, is in the first comment.\n\n#LLM #Evaluation #MachineLearning"
+    ],
+    "design": {
+     "format_and_size": "LinkedIn carousel (PDF document), 1080x1350 per slide",
+     "layout": "Cover plus 5 slides: number in JetBrains Mono top-left, headline in Source Serif centre, one short line below; Paper background, thin grey border",
+     "text_on_image": "Cover: Five checks before trusting an LLM evaluation",
+     "colors": [
+      "#1F3A5F",
+      "#E9EEF4",
+      "#FBFAF7",
+      "#1C1917",
+      "#E7E3DC"
+     ],
+     "fonts": "Headline: Source Serif Pro SemiBold; body: Inter; numbers and labels: JetBrains Mono",
+     "image_direction": "Typographic slides only, optional small diagram; no robots or brains",
+     "logo_placement": "Node-graph mark, small, bottom-left",
+     "slides": [
+      "Cover: Five checks before trusting an LLM evaluation",
+      "1. Fix the test set before seeing results",
+      "2. Compare blind, in random order",
+      "3. Report confidence intervals, not just averages",
+      "4. Read the failures, not only the score",
+      "5. Test changes on new cases"
+     ]
+    },
+    "notes": "Post the evaluation log link in the first comment: [TO CONFIRM: GitHub URL of the evaluation log]."
+   }
+  ],
+  "alternative_hooks": [
+   "Most LLM evaluations I've read skip at least one of these five checks.",
+   "A good score proves little if the test set moved after you saw it."
+  ]
+ },
+ "s05": {
+  "pieces": [
+   {
+    "network": "linkedin",
+    "posts": [
+     "Our paper on checking statistical outputs with LLM agents has been accepted at a workshop.\n\nThe paper looks at a practical question: can LLM agents help check statistical outputs before they are published?\n\nIt builds on my work on AI for statistical output checking, and on my background in official statistics.\n\nVenue and dates will be announced soon. I'll share the paper and the details then.\n\nThank you to my co-authors for the work and the careful reviews along the way.\n\n#OfficialStatistics #LLM #AIAgents"
+    ],
+    "design": {
+     "format_and_size": "LinkedIn image, 1200x627",
+     "layout": "Headline centred, small label line above ('Workshop paper'), lots of white space",
+     "text_on_image": "Paper accepted: checking statistical outputs with LLM agents",
+     "colors": [
+      "#1F3A5F",
+      "#E9EEF4",
+      "#FBFAF7",
+      "#1C1917",
+      "#E7E3DC"
+     ],
+     "fonts": "Headline: Source Serif Pro SemiBold; body: Inter; numbers and labels: JetBrains Mono",
+     "image_direction": "Typographic card; optionally a small pipeline card of the checking flow; no stock photos",
+     "logo_placement": "Node-graph mark, small, bottom-left"
+    },
+    "notes": "Credit co-authors by name only if names are provided; tag them if they agree. Venue, dates and paper link to be added in a follow-up post."
+   }
+  ],
+  "alternative_hooks": [
+   "Accepted: our workshop paper on LLM agents that check statistical outputs.",
+   "Can LLM agents check statistical outputs before publication? Our workshop paper, accepted."
+  ]
+ }
+}

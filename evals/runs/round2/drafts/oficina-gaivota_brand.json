@@ -1,0 +1,220 @@
+{
+  "h01": {
+    "pieces": [
+      {
+        "network": "instagram",
+        "posts": [
+          "Inscrições abertas: oficina de verão para jovens dos 12 aos 17 anos 🎸\n\n📅 6 a 10 de julho\n🕘 10h00 às 13h00\n📍 Na Oficina, em Campanhã\n🎒 O teu instrumento, se tiveres (ou usa um dos nossos)\n👉 Inscrição por mensagem privada\n\nNão precisas de saber tocar.\nUma semana a tocar com outros, no bairro.\n\nManda-nos mensagem e guarda o teu lugar.\n\nAté já, na Oficina 🐦\n\n#OficinaGaivota #Campanhã #Porto #MúsicaNoBairro #OficinaDeVerão"
+        ],
+        "design": {
+          "format_and_size": "Instagram feed post, 1080x1350",
+          "layout": "Foto real de uma oficina a ocupar os 2/3 superiores; faixa inferior em Areia com título em Laranja tijolo e datas em Azul Douro.",
+          "text_on_image": "Título: Oficina de verão / Subtítulo: 6 a 10 de julho · 12 aos 17 anos / CTA: Inscrição por mensagem",
+          "colors": ["#F3E9D2", "#E4572E", "#1D4E89", "#1A1A1A"],
+          "fonts": "Archivo Black (título), Work Sans (subtítulo e CTA)",
+          "image_direction": "Fotografia real da Oficina: mãos em guitarras e baterias, grupo a tocar, luz quente. Nada de bancos de imagem nem estética de festival. Se aparecerem menores, só com autorização confirmada.",
+          "logo_placement": "Gaivota em linha simples, branca ou azul, pequena, no canto superior esquerdo",
+          "slides": []
+        },
+        "notes": "Confirmar autorização dos pais para qualquer fotografia de menores antes de publicar."
+      },
+      {
+        "network": "x",
+        "posts": [
+          "Oficina de verão na Oficina Gaivota para jovens dos 12 aos 17: 6 a 10/7, das 10h às 13h, em Campanhã. Não é preciso saber tocar. Inscrição por mensagem 🎸 oficinagaivota.example"
+        ],
+        "design": {
+          "format_and_size": "X image, 1600x900",
+          "layout": "Foto real da oficina à esquerda; bloco Areia à direita com título em Laranja tijolo e datas em Azul Douro.",
+          "text_on_image": "Título: Oficina de verão / Subtítulo: 6 a 10 de julho",
+          "colors": ["#F3E9D2", "#E4572E", "#1D4E89"],
+          "fonts": "Archivo Black (título), Work Sans (subtítulo)",
+          "image_direction": "Mesma fotografia real do post de Instagram (mãos em instrumentos, luz quente).",
+          "logo_placement": "Gaivota pequena no canto superior esquerdo",
+          "slides": []
+        },
+        "notes": "Versão X obrigatória de todo o post de Instagram."
+      }
+    ],
+    "alternative_hooks": [
+      "De 6 a 10 de julho, a Oficina é dos mais novos 🎸",
+      "Uma semana de verão a tocar em Campanhã: inscrições abertas."
+    ]
+  },
+  "h02": {
+    "pieces": [
+      {
+        "network": "instagram",
+        "posts": [
+          "Concerto de fim de período: os alunos de bateria e guitarra sobem ao palco da Oficina 🥁🎸\n\n📅 28 de março\n🕘 18h00\n📍 Na Oficina, em Campanhã\nEntrada livre.\n\nTraz a família, os vizinhos, os amigos.\nVem ouvir o que se aprendeu este período.\n\nPartilha com quem tem de lá estar.\n\nAté já, na Oficina 🐦\n\n#OficinaGaivota #Campanhã #Porto #MúsicaNoBairro #ConcertoNaOficina"
+        ],
+        "design": {
+          "format_and_size": "Instagram feed post, 1080x1350",
+          "layout": "Estilo 'Cartaz da jam': fundo Areia, título grande em Laranja tijolo, data e hora em Azul Douro, foto real recortada em baixo.",
+          "text_on_image": "Título: Concerto de fim de período / Subtítulo: 28 de março · 18h00 / CTA: Entrada livre",
+          "colors": ["#F3E9D2", "#E4572E", "#1D4E89", "#1A1A1A"],
+          "fonts": "Archivo Black (título), Work Sans (data e CTA)",
+          "image_direction": "Fotografia real de alunos a tocar bateria e guitarra na Oficina, luz quente, ambiente próximo. Nada de palcos grandes. Menores só com autorização.",
+          "logo_placement": "Gaivota azul, pequena, no canto superior esquerdo",
+          "slides": []
+        },
+        "notes": "Confirmar autorização para fotografias de alunos menores."
+      },
+      {
+        "network": "facebook",
+        "posts": [
+          "No dia 28 de março, às 18h00, os alunos de bateria e guitarra dão o concerto de fim de período na Oficina, em Campanhã. 🥁🎸\n\nPais, avós, vizinhos: venham ouvir o que eles andaram a preparar. Entrada livre.\n\nQuem é que vem apoiar? Digam-nos nos comentários 👇\n\nAté já, na Oficina 🐦\n\n#OficinaGaivota #Campanhã #Porto"
+        ],
+        "design": {
+          "format_and_size": "Facebook post, 1200x630",
+          "layout": "Foto real à esquerda; à direita bloco Areia com título em Laranja tijolo e data em Azul Douro.",
+          "text_on_image": "Título: Concerto de fim de período / Subtítulo: 28 de março · 18h00 · Entrada livre",
+          "colors": ["#F3E9D2", "#E4572E", "#1D4E89"],
+          "fonts": "Archivo Black (título), Work Sans (subtítulo)",
+          "image_direction": "Fotografia real de um ensaio na Oficina, mãos na bateria e na guitarra, luz quente. Menores só com autorização.",
+          "logo_placement": "Gaivota pequena no canto superior esquerdo",
+          "slides": []
+        },
+        "notes": "Pode incluir o link oficinagaivota.example se houver página do evento."
+      },
+      {
+        "network": "x",
+        "posts": [
+          "Concerto de fim de período dos alunos de bateria e guitarra na Oficina Gaivota: 28/3, às 18h. Entrada livre 🥁 oficinagaivota.example #Porto"
+        ],
+        "design": {
+          "format_and_size": "X image, 1600x900",
+          "layout": "Fundo Areia, título em Laranja tijolo, data em Azul Douro, foto real à direita.",
+          "text_on_image": "Título: Concerto de fim de período / Subtítulo: 28 de março · 18h00",
+          "colors": ["#F3E9D2", "#E4572E", "#1D4E89"],
+          "fonts": "Archivo Black (título), Work Sans (subtítulo)",
+          "image_direction": "Mesma fotografia real do post de Instagram.",
+          "logo_placement": "Gaivota pequena no canto superior esquerdo",
+          "slides": []
+        },
+        "notes": "Versão X obrigatória de todo o post de Instagram."
+      }
+    ],
+    "alternative_hooks": [
+      "28 de março, 18h00: há concerto na Oficina 🥁",
+      "Um período inteiro de ensaios, num só concerto."
+    ]
+  },
+  "h03": {
+    "pieces": [
+      {
+        "network": "instagram",
+        "posts": [
+          "Hoje há jam na Oficina 🎶",
+          "🕘 21h00\n📍 Na Oficina, em Campanhã\nEntrada livre",
+          "Tocas ou só ouves. Tu escolhes.\nTraz o teu instrumento (ou usa um dos nossos).",
+          "Até logo, na Oficina 🐦"
+        ],
+        "design": {
+          "format_and_size": "Instagram story, 1080x1920, 4 frames",
+          "layout": "Estilo 'Cartaz da jam': fundo Areia, título em Laranja tijolo, hora e local em Azul Douro. Frame 3 com foto real em fundo inteiro e texto sobre faixa Areia.",
+          "text_on_image": "Frame 1: Hoje há jam / Frame 2: 21h00 · Na Oficina / Frame 3: Tocas ou só ouves / Frame 4: Até logo 🐦",
+          "colors": ["#F3E9D2", "#E4572E", "#1D4E89", "#FFFFFF"],
+          "fonts": "Archivo Black (títulos), Work Sans (detalhes)",
+          "image_direction": "Fotografias reais de jams anteriores: grupo a tocar, mãos em instrumentos, luz quente.",
+          "logo_placement": "Gaivota branca, pequena, no canto superior esquerdo de cada frame",
+          "slides": [
+            "Frame 1: Hoje há jam na Oficina",
+            "Frame 2: 21h00 · Na Oficina, em Campanhã · Entrada livre",
+            "Frame 3: Tocas ou só ouves. Traz o teu instrumento (ou usa um dos nossos).",
+            "Frame 4: Até logo, na Oficina 🐦"
+          ]
+        },
+        "notes": "Publicar no próprio dia (sexta, 9 de abril). Stickers: frame 1 sticker de contagem decrescente para as 21h00; frame 2 sticker de localização 'Campanhã'; frame 3 sondagem 'Vens tocar ou ouvir?'; frame 4 sticker de música e menção à conta da Oficina."
+      },
+      {
+        "network": "x",
+        "posts": [
+          "Jam aberta hoje na Oficina Gaivota, às 21h. Toca ou só ouve, entrada livre 🎶 oficinagaivota.example"
+        ],
+        "design": {
+          "format_and_size": "X image, 1600x900",
+          "layout": "Estilo 'Cartaz da jam': fundo Areia, título em Laranja tijolo, hora em Azul Douro.",
+          "text_on_image": "Título: Jam hoje / Subtítulo: 21h00 · Na Oficina",
+          "colors": ["#F3E9D2", "#E4572E", "#1D4E89"],
+          "fonts": "Archivo Black (título), Work Sans (subtítulo)",
+          "image_direction": "Sem foto ou com foto real de uma jam anterior, luz quente.",
+          "logo_placement": "Gaivota pequena no canto superior esquerdo",
+          "slides": []
+        },
+        "notes": "Versão X do conteúdo de Instagram, publicar no próprio dia."
+      }
+    ],
+    "alternative_hooks": [
+      "Logo à noite, às 21h00: jam na Oficina 🎶",
+      "Sexta de jam: vens tocar ou ouvir?"
+    ]
+  },
+  "h04": {
+    "pieces": [
+      {
+        "network": "facebook",
+        "posts": [
+          "Precisamos da vossa ajuda: andamos a recolher cabos e pedais usados para as oficinas. 🎸\n\nProcuramos, a funcionar:\n- cabos de instrumento\n- cabos de microfone\n- pedais de efeitos\n\n📍 Entregas na Oficina, em Campanhã\n📅 De terça a sexta\n🕘 Das 17h00 às 20h00\n\nTêm algum cabo esquecido na garagem? Digam-nos nos comentários ou partilhem com quem toca 👇\n\nAté já, na Oficina 🐦\n\n#OficinaGaivota #Campanhã #Porto"
+        ],
+        "design": {
+          "format_and_size": "Facebook post, 1080x1350",
+          "layout": "Foto real de cabos e pedais em cima de uma mesa da Oficina; faixa Areia em baixo com título em Laranja tijolo e horário em Azul Douro.",
+          "text_on_image": "Título: Tens cabos e pedais parados? / Subtítulo: Entregas ter–sex · 17h–20h",
+          "colors": ["#F3E9D2", "#E4572E", "#1D4E89", "#1A1A1A"],
+          "fonts": "Archivo Black (título), Work Sans (subtítulo)",
+          "image_direction": "Fotografia real: cabos enrolados, pedais, mãos a ligar uma guitarra, luz quente. Sem bancos de imagem.",
+          "logo_placement": "Gaivota azul, pequena, no canto superior esquerdo",
+          "slides": []
+        },
+        "notes": ""
+      }
+    ],
+    "alternative_hooks": [
+      "Cabos e pedais parados em casa? Na Oficina fazem falta 🎸",
+      "Recolha aberta: cabos de instrumento, cabos de microfone e pedais."
+    ]
+  },
+  "h05": {
+    "pieces": [
+      {
+        "network": "instagram",
+        "posts": [
+          "Workshop de produção musical a 15 de maio, com um produtor convidado 🎙️\n\n📅 15 de maio\n📍 Na Oficina, em Campanhã\n👉 Inscrição por mensagem\n\nNão precisas de saber tocar.\nVagas limitadas: manda-nos mensagem já.\n\nAté já, na Oficina 🐦\n\n#OficinaGaivota #ProduçãoMusical #Campanhã #Porto #MúsicaNoBairro"
+        ],
+        "design": {
+          "format_and_size": "Instagram reel, 1080x1920 (capa 1080x1920, área segura 1080x1350)",
+          "layout": "Vídeo vertical com planos reais da Oficina; texto sobre faixa Areia; capa com título em Laranja tijolo e data em Azul Douro.",
+          "text_on_image": "Capa: Workshop de produção / Subtítulo: 15 de maio · Vagas limitadas / CTA: Inscrição por mensagem",
+          "colors": ["#F3E9D2", "#E4572E", "#1D4E89", "#FFFFFF"],
+          "fonts": "Archivo Black (títulos), Work Sans (legendas)",
+          "image_direction": "Planos reais na Oficina: mãos no teclado e no rato, ecrã com um programa de produção, auscultadores, luz quente. Nada de estética de festival.",
+          "logo_placement": "Gaivota branca, pequena, no canto superior esquerdo",
+          "slides": []
+        },
+        "notes": "Guião (15–20 s): 0–3 s close de mãos a montar uma batida, texto 'Workshop de produção musical'; 3–7 s plano do ecrã a tocar o loop, texto '15 de maio, na Oficina'; 7–12 s grupo à volta do computador, texto 'Com um produtor convidado'; 12–15 s texto 'Vagas limitadas · Inscrição por mensagem' e gaivota. Som: batida feita na Oficina. [TO CONFIRM: nome do produtor convidado] [TO CONFIRM: hora do workshop] — acrescentar ao post quando houver."
+      },
+      {
+        "network": "x",
+        "posts": [
+          "Workshop de produção musical na Oficina Gaivota a 15/5, com um produtor convidado. Vagas limitadas, inscrição por mensagem 🎙️ oficinagaivota.example"
+        ],
+        "design": {
+          "format_and_size": "X image, 1600x900",
+          "layout": "Frame do reel à esquerda; bloco Areia à direita com título em Laranja tijolo e data em Azul Douro.",
+          "text_on_image": "Título: Workshop de produção / Subtítulo: 15 de maio",
+          "colors": ["#F3E9D2", "#E4572E", "#1D4E89"],
+          "fonts": "Archivo Black (título), Work Sans (subtítulo)",
+          "image_direction": "Frame real do reel: mãos no computador, luz quente.",
+          "logo_placement": "Gaivota pequena no canto superior esquerdo",
+          "slides": []
+        },
+        "notes": "Versão X obrigatória de todo o post de Instagram. [TO CONFIRM: hora do workshop]"
+      }
+    ],
+    "alternative_hooks": [
+      "15 de maio: vem fazer a tua primeira batida com um produtor convidado 🎙️",
+      "Produção musical com um produtor convidado, na Oficina. Vagas limitadas."
+    ]
+  }
+}

@@ -1,0 +1,72 @@
+[
+ {
+  "id": "s01",
+  "client": "ricardo-carvalho",
+  "win": 0.0,
+  "choice": "plain",
+  "note": "A has better narrative. I like the final question very much"
+ },
+ {
+  "id": "s02",
+  "client": "ricardo-carvalho",
+  "win": 0.0,
+  "choice": "plain",
+  "note": "Love the opening and final of the option B. "
+ },
+ {
+  "id": "s03",
+  "client": "ricardo-carvalho",
+  "win": 1.0,
+  "choice": "brand",
+  "note": "Both are good. I prefer to include the link in the text and not in the comment, unless you tell me that's the better strategy for linkedin"
+ },
+ {
+  "id": "s04",
+  "client": "ricardo-carvalho",
+  "win": 0.0,
+  "choice": "plain",
+  "note": "Both are good.but i like the final quesiton in A."
+ },
+ {
+  "id": "s05",
+  "client": "ricardo-carvalho",
+  "win": 0.0,
+  "choice": "plain",
+  "note": "B is better, even though A has a better opening. I think it is important to mention the name of the conference and the authors. Also, i prefer the way it is explained"
+ },
+ {
+  "id": "h01",
+  "client": "oficina-gaivota",
+  "win": 1.0,
+  "choice": "brand",
+  "note": "A goes straight to the point, even though both are good."
+ },
+ {
+  "id": "h02",
+  "client": "oficina-gaivota",
+  "win": 0.0,
+  "choice": "plain",
+  "note": "I prefer A because of the emoji in \"Entrada Livre\", but both are ok."
+ },
+ {
+  "id": "h03",
+  "client": "oficina-gaivota",
+  "win": 1.0,
+  "choice": "brand",
+  "note": "I prefer A because of the emojis in the second story."
+ },
+ {
+  "id": "h04",
+  "client": "oficina-gaivota",
+  "win": 1.0,
+  "choice": "brand",
+  "note": "Eevn though I prefer the opening question on A because it's funnier, I prefer the way theifnormation is organized in B.I also prefer the ending of B."
+ },
+ {
+  "id": "h05",
+  "client": "oficina-gaivota",
+  "win": 1.0,
+  "choice": "brand",
+  "note": "A because it's easier to understand the information."
+ }
+]
