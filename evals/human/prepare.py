@@ -9,19 +9,21 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
+from rounds import round_paths
+
 from smagent.brand import load_brand
 from smagent.evaluation import load_briefs
 from smagent.models import Draft
 from smagent.prompts import system_prompt, user_prompt
 
 HERE = Path(__file__).parent
-RUN = HERE.parent / "runs" / "human"
 
 
-def main() -> None:
+def main(round_name: str = "round1") -> None:
+    briefs_file, RUN = round_paths(round_name)
     (RUN / "tasks").mkdir(parents=True, exist_ok=True)
     (RUN / "drafts").mkdir(exist_ok=True)
-    briefs = load_briefs(HERE.parent / "briefs.yaml")
+    briefs = load_briefs(briefs_file)
     schema = json.dumps(Draft.model_json_schema(), indent=1)
     for client in sorted({b.client for b in briefs}):
         mine = [b for b in briefs if b.client == client]
@@ -54,4 +56,6 @@ and fix any error it reports.
 
 
 if __name__ == "__main__":
-    main()
+    import sys
+
+    main(*sys.argv[1:])

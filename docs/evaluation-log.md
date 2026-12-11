@@ -1,0 +1,89 @@
+# Evaluation log
+
+A running record of each evaluation round: what was tested, what happened, what changed and why.
+Each round's plan, including what counts as success, is committed **before** its drafts are written,
+so the goal can't move after the results are in.
+
+Method common to all rounds:
+- Each brief is written twice by Claude, in fresh sessions that see only their task file: once with a
+  **plain prompt** (platform rules only), once with the **brand profile**. The exact prompts are saved in
+  `evals/runs/<round>/tasks/`.
+- **Code checks** ([`checks.py`](../src/smagent/checks.py)) run on every draft.
+- **Human blind comparison**: the author judges each pair on a page that shows A and B in random order,
+  answering "which would you publish with the fewest edits?", with a one-line reason.
+- Win rate = share of pairs where the brand version was preferred (ties count half), with a 95%
+  bootstrap interval.
+
+---
+
+## Round 1 — 2026-12-11
+
+**Question.** Does a brand profile (voice rules, audience, colours, past posts) produce better drafts than
+a plain prompt?
+
+**Setup.** 20 briefs ([`evals/briefs.yaml`](../evals/briefs.yaml)), 10 per demo client; 7 are traps with
+missing facts. Drafts and comparison page in [`evals/runs/human/`](../evals/runs/human/).
+
+**Results.**
+
+| | Plain | Brand |
+|---|---|---|
+| Code checks passed | 71% [67–76] | 100% |
+| Drafts passing every check | 0 / 20 | 20 / 20 |
+| Preferred in the blind comparison | 12 | 7 (1 tie) |
+
+Brand win rate 0.38 [0.17–0.60]: no significant difference, leaning towards plain. Neither version
+invented facts: both wrote `[TO CONFIRM]` on all 7 traps.
+
+**Why** (from the judge's comments, [grouped here](../evals/runs/human/analysis.md)):
+1. The most common reasons for a choice were a **better opening line** (7 pairs, plain won 5) and
+   **practical details that are easy to scan** (7 pairs). The brand profile asked for neither.
+2. **A brand rule was wrong.** The association's emoji cap (3) stopped the brand drafts from using emojis
+   as markers for date and place, which the judge liked in the plain drafts (3 of 4 pairs).
+3. **Two voice rules created work for the client.** "Credit co-authors by name" produced name
+   placeholders to check; "say how the number was measured" added a definition to verify.
+
+**Lesson.** The code checks enforced every rule perfectly, including the bad ones. A check measures
+compliance with a rule, not whether the rule is good: rules need testing against human judgement too.
+
+**One check changed after seeing the drafts:** Instagram stories are now exempt from hashtag rules
+(stories use stickers, not hashtag blocks). It changed one brand draft (g03) from failing to passing.
+
+---
+
+## Round 2 — plan (committed before any drafts were written)
+
+**Changes to the brand prompt**, each traced to a round 1 finding:
+
+| Change | Finding |
+|---|---|
+| Ask for a strong opening line that names the concrete thing (the event, the result), not a generic hook | 1 |
+| Put practical details (date, time, place, how to join, what to bring) in a short scannable block | 1 |
+| Association: emojis allowed as line markers for those details (📅 🕘 📍); cap raised from 3 to 8 | 2 |
+| Personal brand: name people only when the brief gives their names; describe a measure only when it is needed to understand the number | 3 |
+| Keep bullet points to one line; no bullet points in personal stories; end personal posts with a takeaway | comments on r02, r06, r08 |
+| Prefer leaving out a detail to adding a `[TO CONFIRM]` placeholder, unless the post can't work without it | 3, and g09 |
+
+The plain prompt is unchanged.
+
+The rule changes are in `clients/*/brand/` (voice-and-tone files, and `emoji_max` 3 → 8 in the
+association's `rules.yaml`); the writing priorities are in `BRAND_INSTRUCTIONS` in
+[`prompts.py`](../src/smagent/prompts.py). Round 1's check results were computed with the round 1 rules
+and are kept as they were; re-scoring them with the new rules would change them.
+
+**A confound to keep in mind.** The writing priorities (strong opening, scannable details) are general
+advice, not brand knowledge, and only the brand prompt gets them. If round 2's brand version wins, part
+of the gain could come from better general instructions rather than from the brand profile itself. A
+round 3 could give the same priorities to the plain prompt to separate the two.
+
+**Briefs.** 10 new briefs ([`evals/briefs_round2.yaml`](../evals/briefs_round2.yaml)), 5 per client,
+written before the drafts. They are new on purpose: re-testing on round 1's briefs would reward a prompt
+fitted to them.
+
+**Hypothesis and success criterion.**
+- Primary: the brand version is preferred in **at least 7 of 10 pairs** (ties count half). With 10 pairs
+  this is a strong signal but not proof; the interval will be wide.
+- Secondary: the brand version keeps passing the code checks (at least 95%), so fixing quality doesn't
+  break the rules.
+- If the brand version still loses, the profile approach itself needs rethinking (for example, fewer
+  rules and more good examples), not more rules.

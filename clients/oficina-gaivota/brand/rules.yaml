@@ -1,6 +1,6 @@
 # Machine-checkable rules, read by smagent.checks. The prose rules live in the other brand/*.md files.
 banned_phrases: [os melhores, virtuoso, virtuosos, audição, audições, talento, você]
-emoji_max: 3
+emoji_max: 8  # round 2: emojis allowed as line markers for practical details
 hashtags:
   instagram: {min: 4, max: 7}
   facebook: {min: 0, max: 3}

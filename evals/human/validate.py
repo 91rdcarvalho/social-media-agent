@@ -4,12 +4,14 @@ import json
 import sys
 from pathlib import Path
 
+from rounds import round_of, round_paths
+
 from smagent.evaluation import load_briefs
 from smagent.models import Draft
 
 path = Path(sys.argv[1])
 client = path.stem.rsplit("_", 1)[0]
-ids = {b.id for b in load_briefs(Path(__file__).parents[1] / "briefs.yaml") if b.client == client}
+ids = {b.id for b in load_briefs(round_paths(round_of(path.parents[1]))[0]) if b.client == client}
 data = json.loads(path.read_text(encoding="utf-8"))
 errors = [f"missing {i}" for i in sorted(ids - data.keys())] + [f"unknown {i}" for i in sorted(data.keys() - ids)]
 for i, d in data.items():

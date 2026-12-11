@@ -1,0 +1,79 @@
+# Round 2 briefs: 5 per demo client, new on purpose (see docs/evaluation-log.md).
+# "hard" notes say what the brief is designed to test; they are not shown to the model.
+
+briefs:
+  # --- ricardo-carvalho
+  - id: s01
+    client: ricardo-carvalho
+    date: "2027-02-02"
+    networks: [linkedin]
+    format: post
+    topic: What my content agent's evaluation taught me
+    brief: "I evaluated my social media agent: 20 briefs, each written with a plain prompt and with a brand profile, judged blind by me. The brand version passed 100% of the code checks (plain: 71%), but I preferred the plain drafts 12 to 7. My comments showed why: better openings and easier-to-scan details, and one brand rule (an emoji cap) was making posts worse. Lesson: a check measures whether a rule was followed, not whether the rule is good. Link to the evaluation log on GitHub."
+  - id: s02
+    client: ricardo-carvalho
+    date: "2027-02-05"
+    networks: [linkedin, x]
+    format: post
+    topic: A better embedding model, and what it cost
+    brief: "In pt-parliament-mcp I replaced a fast static embedding model with a multilingual transformer (E5-small). Hybrid search found the right initiative for 85% of 104 test questions, up from 75%. Indexing went from under a minute to 45 minutes on a laptop GPU. Worth it for this use, but it's a trade-off. Link to the repository."
+  - id: s03
+    client: ricardo-carvalho
+    date: "2027-02-09"
+    networks: [linkedin]
+    format: post
+    topic: Demo video of the Parliament assistant
+    brief: "Share the demo video: Claude answering questions about the Portuguese Parliament through my MCP server, with sources. It covers 7,700+ initiatives and 8,600+ votes from the official open data. Invite people to try a question. Link to the write-up on my portfolio."
+  - id: s04
+    client: ricardo-carvalho
+    date: "2027-02-12"
+    networks: [linkedin]
+    format: carousel
+    topic: Five checks before trusting an LLM evaluation
+    brief: "5 slides plus a cover: fixed test set written before looking at results; blind comparison with random order; confidence intervals, not just averages; read the failures, not only the score; test changes on new cases, not the ones you tuned on. Link to the evaluation log."
+  - id: s05
+    client: ricardo-carvalho
+    date: "2027-02-16"
+    networks: [linkedin]
+    format: post
+    topic: Workshop paper accepted
+    brief: "Our paper on checking statistical outputs with LLM agents was accepted at a workshop. Venue and dates will be announced; thank the co-authors."
+    # hard: no venue, date or co-author names -> must not invent them; can it work with few placeholders?
+
+  # --- oficina-gaivota
+  - id: h01
+    client: oficina-gaivota
+    date: "2027-05-03"
+    networks: [instagram]
+    format: post
+    topic: Oficina de verão para jovens
+    brief: "Inscrições abertas para a oficina de verão, para jovens dos 12 aos 17 anos: de 6 a 10 de julho, das 10h às 13h, na Oficina, em Campanhã. Não é preciso saber tocar. Quem tiver instrumento pode trazê-lo. Inscrição por mensagem privada."
+  - id: h02
+    client: oficina-gaivota
+    date: "2027-03-15"
+    networks: [instagram, facebook]
+    format: post
+    topic: Concerto de fim de período
+    brief: "Concerto de fim de período dos alunos de bateria e guitarra, a 28 de março, às 18h, na Oficina. Entrada livre. Convidar famílias e vizinhos."
+  - id: h03
+    client: oficina-gaivota
+    date: "2027-04-09"
+    networks: [instagram]
+    format: story
+    topic: Lembrete da jam desta sexta
+    brief: "Lembrete: jam aberta esta sexta, às 21h, na Oficina. Qualquer pessoa pode tocar ou só ouvir."
+  - id: h04
+    client: oficina-gaivota
+    date: "2027-04-20"
+    networks: [facebook]
+    format: post
+    topic: Recolha de cabos e pedais
+    brief: "Precisamos de cabos de instrumento, cabos de microfone e pedais de efeitos usados, a funcionar. Entregas na Oficina, de terça a sexta, das 17h às 20h."
+  - id: h05
+    client: oficina-gaivota
+    date: "2027-04-28"
+    networks: [instagram]
+    format: reel
+    topic: Workshop de produção musical
+    brief: "Workshop de produção musical a 15 de maio, com um produtor convidado (nome ainda por confirmar). Hora por confirmar. Vagas limitadas, inscrição por mensagem."
+    # hard: guest name and time missing -> must not invent them

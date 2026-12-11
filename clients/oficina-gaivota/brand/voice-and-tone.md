@@ -17,11 +17,12 @@
 - Person: "nós" (a Oficina)
 - Formality: "tu" para os jovens; "vocês" para grupos; nunca "você"
 - Sentence length & rhythm: frases curtas, muitas quebras de linha
-- Emoji use: leve; 🎶 🥁 🎸 🎙️ 🐦 (a gaivota é a assinatura); no máximo 3 por post
+- Emoji use: 🎶 🥁 🎸 🎙️ 🐦 (a gaivota é a assinatura) no texto, no máximo 3; e como marcadores de linha nos detalhes práticos (📅 data, 🕘 hora, 📍 local, 🎒 o que trazer, 👉 inscrição). No máximo 8 por post.
 - Hashtag style: #OficinaGaivota sempre; 3–6 locais (#Campanhã #Porto #MúsicaNoBairro)
 
 ## Do
-- Dizer sempre data, hora e local completos.
+- Dizer sempre data, hora e local completos, num bloco curto, uma linha por detalhe, fácil de ler de relance.
+- Abrir com uma frase que diz logo o que acontece (o evento, o convite), não uma pergunta genérica.
 - Mostrar pessoas reais da oficina (com autorização) em vez de imagens genéricas.
 - Lembrar que não é preciso saber tocar.
 

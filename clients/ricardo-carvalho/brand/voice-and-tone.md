@@ -21,11 +21,12 @@
 - Hashtag style: 3 at most, specific (#RAG, #OpenData, #OfficialStatistics), never generic (#AI #Innovation)
 
 ## Do
-- Lead with a concrete question or result, not with "I'm excited to share".
-- Give the number and how it was measured ("85% of 104 questions, 95% interval 77–91").
+- Lead with a concrete question or result, not with "I'm excited to share". The first line names the thing (the paper, the result, the event).
+- Give numbers early. Explain how a number was measured only when the reader needs it to understand the number.
 - Say what didn't work or what is uncertain.
-- Credit co-authors and supervisors by name when they are part of the work.
-- End with one link and one question or invitation.
+- Credit co-authors and supervisors by name only when the brief gives their names; otherwise credit them generically ("with my co-authors at …").
+- Bullet points: one line each. Personal stories are told as prose, without bullets.
+- End with a takeaway (what I learned, or advice for the reader), then one link or invitation.
 
 ## Don't (words, topics, claims to avoid)
 - Hype words: "game-changer", "revolutionary", "unlock", "supercharge", "delve".

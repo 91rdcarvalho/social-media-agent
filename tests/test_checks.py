@@ -59,7 +59,7 @@ def test_good_draft_passes_everything(gaivota):
         ({"ig": GOOD_IG.replace("#OficinaGaivota ", "")}, "required_hashtags"),
         ({"ig": GOOD_IG.replace(" #Porto #MúsicaNoBairro #JamDeNatal", "")}, "hashtag_count"),
         ({"ig": GOOD_IG.replace("Traz", "Os melhores músicos! Traz")}, "banned_phrases"),
-        ({"ig": GOOD_IG.replace("🎶", "🎶🎸🥁🎙️")}, "emoji_max"),
+        ({"ig": GOOD_IG.replace("🎶", "🎶🎸🥁🎙️📅🕘📍🎒👉")}, "emoji_max"),
         ({"ig": GOOD_IG.replace("Até já, na Oficina", "Beijinhos")}, "signature"),
         ({"design": DESIGN.model_copy(update={"colors": ["#FF00FF"]})}, "palette"),
         ({"ig": GOOD_IG.replace("Traz", "Custa 5 euros. Traz")}, "no_prices"),

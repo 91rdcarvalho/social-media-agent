@@ -11,13 +11,14 @@ import json
 import random
 from pathlib import Path
 
+from rounds import round_paths
+
 from smagent.brand import load_brand
 from smagent.evaluation import load_briefs
 from smagent.models import Draft
 from smagent.render import to_markdown
 
 HERE = Path(__file__).parent
-RUN = HERE.parent / "runs" / "human"
 
 CSS = """
 body{font:15px/1.5 Inter,system-ui,sans-serif;margin:0;background:#FBFAF7;color:#1C1917}
@@ -36,7 +37,7 @@ h1{font-size:24px;margin:0 0 4px} .muted{color:#6B6560;font-size:13px}
 """
 
 JS = """
-const KEY='smagent-choices';
+const KEY='__KEY__';
 const store=JSON.parse(localStorage.getItem(KEY)||'{}');
 function save(){localStorage.setItem(KEY,JSON.stringify(store));update();}
 function update(){
@@ -61,8 +62,9 @@ update();
 """
 
 
-def main() -> None:
-    briefs = load_briefs(HERE.parent / "briefs.yaml")
+def main(round_name: str = "round1") -> None:
+    briefs_file, RUN = round_paths(round_name)
+    briefs = load_briefs(briefs_file)
     rng = random.Random(2027)
     key, cases = {}, []
     brands = {}
@@ -106,11 +108,13 @@ def main() -> None:
 which one would you publish, with fewest edits? Choices are saved in this browser as you go.</p>
 {brand_docs}
 {"".join(cases)}
-</main><script>{JS}</script></body></html>"""
+</main><script>{JS.replace("__KEY__", "smagent-choices" if round_name == "round1" else "smagent-choices-" + round_name)}</script></body></html>"""
     (RUN / "compare.html").write_text(page, encoding="utf-8")
     (RUN / "key.json").write_text(json.dumps(key, indent=1), encoding="utf-8")
     print(RUN / "compare.html")
 
 
 if __name__ == "__main__":
-    main()
+    import sys
+
+    main(*sys.argv[1:])

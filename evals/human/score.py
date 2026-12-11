@@ -9,13 +9,15 @@ import json
 import sys
 from pathlib import Path
 
+from rounds import round_paths
+
 from smagent.brand import load_brand
 from smagent.checks import run_checks
 from smagent.evaluation import bootstrap_ci, load_briefs
 from smagent.models import Draft
 
 HERE = Path(__file__).parent
-RUN = HERE.parent / "runs" / "human"
+RUN: Path
 
 
 def check_all(briefs):
@@ -34,7 +36,11 @@ def fmt(vals):
 
 
 def main() -> None:
-    briefs = load_briefs(HERE.parent / "briefs.yaml")
+    global RUN
+    args = sys.argv[1:]
+    round_name = args.pop(0) if args and args[0] in ("round1", "round2") else "round1"
+    briefs_file, RUN = round_paths(round_name)
+    briefs = load_briefs(briefs_file)
     checks = check_all(briefs)
     lines = [
         "## Code checks (all drafts)\n",
@@ -61,8 +67,8 @@ def main() -> None:
     ]
     (RUN / "check_failures.md").write_text("\n".join(details) + "\n", encoding="utf-8")
 
-    if len(sys.argv) > 1:
-        choices = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
+    if args:
+        choices = json.loads(Path(args[0]).read_text(encoding="utf-8"))
         key = json.loads((RUN / "key.json").read_text())
         rows = []
         for b in briefs:

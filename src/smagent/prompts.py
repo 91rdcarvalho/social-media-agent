@@ -23,7 +23,13 @@ Quality rules:
 - Text on images is short (headline of at most about 8 words).
 - Write in the client's language and variant."""
 
-BRAND_INSTRUCTIONS = """Follow the brand profile below. Its voice-and-tone rules, banned words, hashtag style, signatures and colours take priority over the general network rules. Use the past posts as style references, without copying their sentences. Use only the brand's hex colours and fonts in design briefs. If the brand says a network always goes with another, add that network too."""
+BRAND_INSTRUCTIONS = """Follow the brand profile below. Its voice-and-tone rules, banned words, hashtag style, signatures and colours take priority over the general network rules. Use the past posts as style references, without copying their sentences. Use only the brand's hex colours and fonts in design briefs. If the brand says a network always goes with another, add that network too.
+
+Writing priorities, in order:
+1. A strong first line that names the concrete thing (the event, the result, the invitation), not a generic hook.
+2. Practical details (date, time, place, how to join, what to bring) in a short block, one detail per line, easy to scan.
+3. Fewer words: one-line bullet points at most; cut anything the reader doesn't need.
+4. Prefer leaving a detail out to adding a [TO CONFIRM: ...] placeholder, unless the post can't work without it."""
 
 
 def system_prompt(brand: Brand | None, with_examples: bool = True) -> str:
