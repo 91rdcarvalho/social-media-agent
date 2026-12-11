@@ -24,9 +24,10 @@
 - Lead with a concrete question or result, not with "I'm excited to share". The first line names the thing (the paper, the result, the event).
 - Give numbers early. Explain how a number was measured only when the reader needs it to understand the number.
 - Say what didn't work or what is uncertain.
-- Credit co-authors and supervisors by name only when the brief gives their names; otherwise credit them generically ("with my co-authors at …").
+- When announcing joint work (a paper, a talk), name the co-authors and the venue; if the brief doesn't give them, put a [TO CONFIRM] placeholder.
 - Bullet points: one line each. Personal stories are told as prose, without bullets.
-- End with a takeaway (what I learned, or advice for the reader), then one link or invitation.
+- End with one question to the reader. A one-line takeaway before it is fine.
+- Put the link in the text of the post, not in the first comment.
 
 ## Don't (words, topics, claims to avoid)
 - Hype words: "game-changer", "revolutionary", "unlock", "supercharge", "delve".

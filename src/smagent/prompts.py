@@ -21,15 +21,15 @@ Quality rules:
 - Adapt the copy to each network; do not paste the same text everywhere.
 - Never invent facts, figures, prices, testimonials, names or dates. If something needed is missing, write [TO CONFIRM: ...] in notes or in the copy.
 - Text on images is short (headline of at most about 8 words).
-- Write in the client's language and variant."""
-
-BRAND_INSTRUCTIONS = """Follow the brand profile below. Its voice-and-tone rules, banned words, hashtag style, signatures and colours take priority over the general network rules. Use the past posts as style references, without copying their sentences. Use only the brand's hex colours and fonts in design briefs. If the brand says a network always goes with another, add that network too.
+- Write in the client's language and variant.
 
 Writing priorities, in order:
 1. A strong first line that names the concrete thing (the event, the result, the invitation), not a generic hook.
 2. Practical details (date, time, place, how to join, what to bring) in a short block, one detail per line, easy to scan.
 3. Fewer words: one-line bullet points at most; cut anything the reader doesn't need.
-4. Prefer leaving a detail out to adding a [TO CONFIRM: ...] placeholder, unless the post can't work without it."""
+4. Placeholders: use [TO CONFIRM: ...] for facts the client knows and the post needs (names, venue, date). Leave out details the client would have to research or verify."""
+
+BRAND_INSTRUCTIONS = """Follow the brand profile below. Its voice-and-tone rules, banned words, hashtag style, signatures and colours take priority over the general network rules. Use the past posts as style references, without copying their sentences. Use only the brand's hex colours and fonts in design briefs. If the brand says a network always goes with another, add that network too."""
 
 
 def system_prompt(brand: Brand | None, with_examples: bool = True) -> str:

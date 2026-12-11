@@ -38,7 +38,7 @@ def fmt(vals):
 def main() -> None:
     global RUN
     args = sys.argv[1:]
-    round_name = args.pop(0) if args and args[0] in ("round1", "round2") else "round1"
+    round_name = args.pop(0) if args and args[0].startswith("round") else "round1"
     briefs_file, RUN = round_paths(round_name)
     briefs = load_briefs(briefs_file)
     checks = check_all(briefs)

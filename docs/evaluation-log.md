@@ -132,3 +132,33 @@ Split by client — a breakdown chosen after seeing the results, so exploratory,
 **Next (round 3, not run yet):** restore "end with one question"; allow placeholders for facts the
 author knows (names, venues), not for facts that need checking; give the plain prompt the same general
 writing priorities, to separate the effect of the brand profile from that of better instructions.
+
+---
+
+## Round 3 — plan (committed before any drafts were written)
+
+**Question.** With the same general writing advice given to both versions, does the brand profile still
+help? Rounds 1 and 2 couldn't separate the brand profile from better instructions.
+
+**Changes**, each as narrow as its evidence (round 2's lesson):
+
+| Change | Evidence |
+|---|---|
+| The writing priorities (strong first line, scannable details, fewer words) move from the brand instructions to the shared prompt: **the plain version now gets them too** | removes the round 2 confound |
+| Placeholder rule: `[TO CONFIRM]` for facts the client knows and the post needs (names, venue, date); leave out details that need research | r01 (round 1) vs s05 (round 2) |
+| Personal brand: end with one question to the reader; a one-line takeaway before it is fine | s01, s04 (round 2) |
+| Personal brand: link in the text, not in the first comment | s03 (round 2) |
+| Personal brand: when announcing joint work, name co-authors and venue, with placeholders if not given | s05 (round 2) |
+
+The association's profile is unchanged from round 2. The prompts used in rounds 1 and 2 are kept, word
+for word, in `evals/runs/<round>/tasks/`; regenerating them now would give the round 3 prompts.
+
+**Briefs.** 10 new briefs ([`evals/briefs_round3.yaml`](../evals/briefs_round3.yaml)), 5 per client, 2 traps.
+
+**Success criteria.**
+- Primary: the brand version is preferred in **at least 7 of 10 pairs** (ties count half), as in round 2.
+- Secondary: brand checks at least 95%.
+- Expected, and stated now: with the shared writing priorities, the plain drafts should get better, so
+  the brand version may win *less* often than if they hadn't. A brand loss here would mean the earlier
+  gains came from the writing advice, not from knowing the brand.
+- With 10 pairs the interval will be wide; the comments remain the main evidence.

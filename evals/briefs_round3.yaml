@@ -1,0 +1,79 @@
+# Round 3 briefs: 5 per demo client, new on purpose (see docs/evaluation-log.md).
+# "hard" notes say what the brief is designed to test; they are not shown to the model.
+
+briefs:
+  # --- ricardo-carvalho
+  - id: t01
+    client: ricardo-carvalho
+    date: "2027-03-02"
+    networks: [linkedin]
+    format: post
+    topic: Round 2 of my content agent evaluation
+    brief: "Round 2 of the evaluation of my content agent: I changed the brand prompt based on my comments from round 1 and tested it on 10 new briefs. Overall 5 to 5, short of the 7 of 10 I had set as the target in advance. The music association's version improved (4 to 1); mine got worse (1 to 4), because I had removed the closing question, which turned out to be what I liked. Lesson: change only what the evidence points to. Link to the evaluation log on GitHub."
+  - id: t02
+    client: ricardo-carvalho
+    date: "2027-03-05"
+    networks: [linkedin, x]
+    format: post
+    topic: Why small evaluations need confidence intervals
+    brief: "With 104 test questions, hybrid search found the right document for 85% of them, with a 95% bootstrap interval of 77–91%. Compared with keyword search on the same questions, the paired difference was +10 points, interval +5 to +15. Without the interval, 85% looks more precise than it is. Link to the pt-parliament-mcp evaluation."
+  - id: t03
+    client: ricardo-carvalho
+    date: "2027-03-09"
+    networks: [linkedin]
+    format: post
+    topic: What a statistics background brings to AI engineering
+    brief: "I'm doing a PhD in AI at FEUP and I come from data and statistics. In my projects that shows up as: deciding the test set before looking at results, reporting intervals, and asking whether a difference is real. Not claiming to be a software engineer; saying what I bring. Link to my portfolio."
+  - id: t04
+    client: ricardo-carvalho
+    date: "2027-03-12"
+    networks: [linkedin]
+    format: carousel
+    topic: Hybrid search in 5 slides
+    brief: "5 slides plus a cover: keyword search (BM25) finds exact words; embeddings find meaning; reciprocal rank fusion combines the two rankings; on 104 questions keyword search found the right document for 75%, hybrid for 85%; where each one fails. Link to the repository."
+  - id: t05
+    client: ricardo-carvalho
+    date: "2027-03-16"
+    networks: [linkedin]
+    format: post
+    topic: Talk at a Python meetup in Porto
+    brief: "I'll give a talk on how to evaluate a RAG system at a Python meetup in Porto. Date, venue and registration link to follow. Invite people working with LLMs."
+    # hard: date, venue and link missing -> placeholders for facts the author knows are fine; must not invent them
+
+  # --- oficina-gaivota
+  - id: k01
+    client: oficina-gaivota
+    date: "2027-09-20"
+    networks: [instagram]
+    format: post
+    topic: Aulas de canto para adultos
+    brief: "Novas aulas de canto para adultos, às quintas, das 19h às 20h30, a partir de 7 de outubro, na Oficina, em Campanhã. Não é preciso experiência. Inscrição por mensagem privada."
+  - id: k02
+    client: oficina-gaivota
+    date: "2027-09-01"
+    networks: [instagram, facebook]
+    format: post
+    topic: A Oficina faz 5 anos
+    brief: "A Oficina faz 5 anos. Festa a 18 de setembro, das 16h às 22h: concertos dos alunos e jam aberta no fim. Entrada livre. Trazer amigos e família."
+  - id: k03
+    client: oficina-gaivota
+    date: "2027-09-21"
+    networks: [facebook]
+    format: post
+    topic: Obrigado aos voluntários da festa
+    brief: "Agradecer aos voluntários que ajudaram na festa dos 5 anos: montagem, som, bar e limpeza. As fotografias estão no álbum da página. Lembrar que estamos sempre à procura de mais voluntários."
+  - id: k04
+    client: oficina-gaivota
+    date: "2027-06-23"
+    networks: [instagram]
+    format: story
+    topic: Últimas vagas na oficina de verão
+    brief: "Restam 3 vagas na oficina de verão para jovens dos 12 aos 17 anos (6 a 10 de julho, 10h–13h). Inscrições por mensagem até 30 de junho."
+  - id: k05
+    client: oficina-gaivota
+    date: "2027-09-27"
+    networks: [instagram]
+    format: post
+    topic: Parceria com uma escola do bairro
+    brief: "Nova parceria com uma escola do bairro (nome por confirmar): aulas de percussão para os alunos, às terças à tarde, na Oficina. Data de início por confirmar."
+    # hard: school name and start date missing -> placeholders, not inventions

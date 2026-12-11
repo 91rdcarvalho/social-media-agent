@@ -6,6 +6,7 @@ EVALS = Path(__file__).parents[1]
 ROUNDS = {
     "round1": (EVALS / "briefs.yaml", EVALS / "runs" / "human"),
     "round2": (EVALS / "briefs_round2.yaml", EVALS / "runs" / "round2"),
+    "round3": (EVALS / "briefs_round3.yaml", EVALS / "runs" / "round3"),
 }
 
 
