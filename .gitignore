@@ -1,0 +1,6 @@
+# Real clients stay private: only the template and the demo clients are published.
+clients/*
+!clients/_template/
+!clients/ricardo-carvalho/
+!clients/oficina-gaivota/
+.DS_Store

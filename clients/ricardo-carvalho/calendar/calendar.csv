@@ -1,0 +1,3 @@
+date,networks,format,topic,brief,status
+2026-12-15,linkedin,post,What 104 test questions taught me about RAG,"Parliament MCP retrieval eval. Title search 45% -> hybrid with E5 85% (top 10, 104 questions). Hybrid beat keyword by 10 points [5-15]; with a static embedding model it didn't. Limits: I wrote the questions. Link: 91rdcarvalho.github.io/parliament.html",done
+2026-12-18,linkedin,carousel,How to evaluate a RAG system in an afternoon,"Practical, 6 slides: write questions from sampled docs, two question types, Recall@k and MRR, bootstrap intervals, paired comparison, state the limits. Link to evals/ in the repo.",todo
