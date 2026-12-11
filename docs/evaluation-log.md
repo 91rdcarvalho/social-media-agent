@@ -162,3 +162,35 @@ for word, in `evals/runs/<round>/tasks/`; regenerating them now would give the r
   the brand version may win *less* often than if they hadn't. A brand loss here would mean the earlier
   gains came from the writing advice, not from knowing the brand.
 - With 10 pairs the interval will be wide; the comments remain the main evidence.
+
+## Round 3 — results (2026-12-11)
+
+| | Plain (with writing priorities) | Brand |
+|---|---|---|
+| Code checks passed | 71% [67–76] | 98% [94–100] |
+| Preferred in the blind comparison | 4 | 6 |
+
+Brand win rate 0.60 [0.30–0.90]: 3 to 2 for each client. **The primary criterion (at least 7 of 10) was
+not met, by one pair.** The secondary one (brand checks at least 95%) was met.
+
+**What it shows.** With the same writing advice on both sides, the brand version still won more often
+than it lost, for both clients. So the brand profile seems to add something beyond general writing
+advice, but 10 pairs can't show it: the interval includes 0.5.
+
+**No comments this round**, so the reasons can't be read from the judge. What can be measured:
+- The personal-brand changes were followed: the brand drafts ended with a question in 5 of 5 (plain 3 of
+  5) and put the link in the text; the plain drafts suggested the first comment in 5 of 5.
+- Flagged numbers: k01 "7/10" is a date (a false alarm). t03 says 85% "can mean anything from the high
+  70s to the low 90s": a correct reading of the real interval (77–91) from the pt-parliament evaluation,
+  but that interval wasn't in this brief. True, but not traceable to the inputs, which is exactly what the
+  check is for.
+
+**Across the three rounds.** The rounds used different prompts and briefs, so their win rates aren't
+pooled. The trend in the judge's preference — 7 of 20, 5 of 10, 6 of 10 — is what to expect when the
+first version of a brand profile has some wrong rules and the comments are used to fix them. The more
+general lessons are above: checks measure compliance, not rule quality; make changes as narrow as the
+evidence; and separate general writing advice from brand knowledge before crediting the brand.
+
+**Not done.** A larger round (30+ pairs) or a second judge would be needed to say whether the brand
+profile really helps. That would take more of the author's time, not more cost, so it's a choice, not a
+blocker.

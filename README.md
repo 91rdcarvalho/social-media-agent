@@ -101,6 +101,10 @@ worse (1 to 4) because I had replaced the closing question, which I turned out t
 takeaway. The full record of both rounds, including what I'd change next, is in the
 [evaluation log](docs/evaluation-log.md).
 
+**Round 3.** To separate the brand profile from good general advice, I gave the same writing priorities
+to both versions and tested 10 new briefs. The brand version won 6 to 4 (0.60 [0.30–0.90]), 3 to 2 for
+each client: one pair short of my target, and not conclusive with 10 pairs, but it no longer loses.
+
 Reproduce: `python evals/human/prepare.py` writes the writing tasks, `build_page.py` the comparison
 page, `score.py choices.json` the tables (add `round2` as the first argument for round 2). With an API key, `evals/run_eval.py` runs the same comparison
 with Claude as the judge (judged twice per pair, order swapped).

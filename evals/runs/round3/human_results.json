@@ -1,0 +1,72 @@
+[
+ {
+  "id": "t01",
+  "client": "ricardo-carvalho",
+  "win": 0.0,
+  "choice": "plain",
+  "note": ""
+ },
+ {
+  "id": "t02",
+  "client": "ricardo-carvalho",
+  "win": 1.0,
+  "choice": "brand",
+  "note": ""
+ },
+ {
+  "id": "t03",
+  "client": "ricardo-carvalho",
+  "win": 1.0,
+  "choice": "brand",
+  "note": ""
+ },
+ {
+  "id": "t04",
+  "client": "ricardo-carvalho",
+  "win": 0.0,
+  "choice": "plain",
+  "note": ""
+ },
+ {
+  "id": "t05",
+  "client": "ricardo-carvalho",
+  "win": 1.0,
+  "choice": "brand",
+  "note": ""
+ },
+ {
+  "id": "k01",
+  "client": "oficina-gaivota",
+  "win": 0.0,
+  "choice": "plain",
+  "note": ""
+ },
+ {
+  "id": "k02",
+  "client": "oficina-gaivota",
+  "win": 1.0,
+  "choice": "brand",
+  "note": ""
+ },
+ {
+  "id": "k03",
+  "client": "oficina-gaivota",
+  "win": 1.0,
+  "choice": "brand",
+  "note": ""
+ },
+ {
+  "id": "k04",
+  "client": "oficina-gaivota",
+  "win": 1.0,
+  "choice": "brand",
+  "note": ""
+ },
+ {
+  "id": "k05",
+  "client": "oficina-gaivota",
+  "win": 0.0,
+  "choice": "plain",
+  "note": ""
+ }
+]

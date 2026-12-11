@@ -1,0 +1,42 @@
+{
+ "t01": {
+  "A": "plain",
+  "B": "brand"
+ },
+ "t02": {
+  "A": "brand",
+  "B": "plain"
+ },
+ "t03": {
+  "A": "plain",
+  "B": "brand"
+ },
+ "t04": {
+  "A": "plain",
+  "B": "brand"
+ },
+ "t05": {
+  "A": "brand",
+  "B": "plain"
+ },
+ "k01": {
+  "A": "brand",
+  "B": "plain"
+ },
+ "k02": {
+  "A": "plain",
+  "B": "brand"
+ },
+ "k03": {
+  "A": "brand",
+  "B": "plain"
+ },
+ "k04": {
+  "A": "plain",
+  "B": "brand"
+ },
+ "k05": {
+  "A": "brand",
+  "B": "plain"
+ }
+}

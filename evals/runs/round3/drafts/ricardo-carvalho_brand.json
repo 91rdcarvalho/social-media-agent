@@ -1,0 +1,190 @@
+{
+ "t01": {
+  "pieces": [
+   {
+    "network": "linkedin",
+    "posts": [
+     "Round 2 of my content agent evaluation: 5 wins to 5. The target I set in advance was 7 of 10.\n\nWhat I changed: I rewrote the brand prompt based on my own comments from round 1, then tested it on 10 new briefs.\n\nThe split matters more than the total.\n\n- Music association: improved, 4 to 1.\n- My own brand: got worse, 1 to 4.\n\nWhy did mine get worse? In round 1 I had removed the closing question from my posts. It turned out to be the part I liked most.\n\nSo one fix helped one client, and one change I made without evidence hurt the other. Together they cancel out.\n\nLesson: change only what the evidence points to. A comment is a reason to look, not a reason to rewrite.\n\nWhat I'd do next: put the closing question back, leave the music association's prompt as it is, and run round 3 on fresh briefs with the same 7 of 10 target.\n\nCode and evaluation: [TO CONFIRM: link to the evaluation log on GitHub]\n\nWhen you tune a prompt, how do you stop yourself from fixing things that weren't broken?\n\n#LLM #Evaluation #PromptEngineering"
+    ],
+    "design": {
+     "format_and_size": "LinkedIn 1080x1350",
+     "layout": "Result card on Paper background: big number centred, one line below, small caption with n at the bottom; thin grey border",
+     "text_on_image": "5 to 5 / Round 2 missed the 7 of 10 target / caption: n = 10 briefs",
+     "colors": [
+      "#1F3A5F",
+      "#E9EEF4",
+      "#FBFAF7",
+      "#1C1917",
+      "#E7E3DC"
+     ],
+     "fonts": "Headlines: Source Serif Pro SemiBold; body: Inter; numbers and labels: JetBrains Mono",
+     "image_direction": "Real artefact: result card only, or a small table of the two clients (round 1 vs round 2). No stock photos, no robots.",
+     "logo_placement": "Node-graph mark, small, bottom-left",
+     "slides": []
+    },
+    "notes": "Brand rule: link goes in the post text, not the first comment. [TO CONFIRM: link to the evaluation log on GitHub]. [TO CONFIRM: what the per-client scores count, if a short explanation is wanted]. [TO CONFIRM: whether to name the music association]."
+   }
+  ],
+  "alternative_hooks": [
+   "My prompt fix scored 5 to 5. The target was 7 of 10.",
+   "I removed the one thing I liked from my own posts. Round 2 showed it."
+  ]
+ },
+ "t02": {
+  "pieces": [
+   {
+    "network": "linkedin",
+    "posts": [
+     "85% sounds precise. With 104 test questions, it isn't.\n\nIn my pt-parliament-mcp evaluation, hybrid search found the right document for 85% of the questions. The 95% bootstrap interval is 77–91%.\n\nThat range is the honest version of the number. A different set of 104 questions could plausibly land anywhere in it.\n\nThe comparison is where the interval earns its place. Against keyword search on the same questions:\n\n- Paired difference: +10 points\n- 95% interval: +5 to +15\n\nThe interval stays above zero, so the gain is likely real. Its size is less certain: it could be 5 points or 15.\n\nWhy paired? Both methods answer the same questions, so I compare them question by question. That removes the noise from easy and hard questions and gives a tighter interval than comparing two separate percentages.\n\nTakeaway: with a small test set, report the interval next to the number. Without it, 85% looks more precise than it is.\n\nCode and evaluation: [TO CONFIRM: link to the pt-parliament-mcp evaluation]\n\nDo you report intervals for your own evaluations, or only the point estimate?\n\n#RAG #Evaluation #Statistics"
+    ],
+    "design": {
+     "format_and_size": "LinkedIn 1080x1350",
+     "layout": "Result card: big number centred, interval line below, small caption with n; thin grey border on Paper",
+     "text_on_image": "85% (77–91%) / Right document found, hybrid search / caption: n = 104, 95% bootstrap interval",
+     "colors": [
+      "#1F3A5F",
+      "#E9EEF4",
+      "#FBFAF7",
+      "#1C1917",
+      "#E7E3DC"
+     ],
+     "fonts": "Headlines: Source Serif Pro SemiBold; body: Inter; numbers and labels: JetBrains Mono",
+     "image_direction": "Real artefact: result card, optionally a simple interval bar (point plus line) in Navy. No stock imagery.",
+     "logo_placement": "Node-graph mark, small, bottom-left",
+     "slides": []
+    },
+    "notes": "Brand rule: link in the post text. [TO CONFIRM: link to the pt-parliament-mcp evaluation]."
+   },
+   {
+    "network": "x",
+    "posts": [
+     "1/4 85% sounds precise. On 104 test questions, it isn't.\n\nHybrid search found the right document for 85% of them in my pt-parliament-mcp evaluation. 95% bootstrap interval: 77–91%.",
+     "2/4 Against keyword search on the same 104 questions, the paired difference was +10 points.\n\n95% interval: +5 to +15.\n\nAbove zero, so the gain is likely real. Its size is less certain.",
+     "3/4 Paired means question by question: both methods answer the same set, so easy and hard questions don't add noise to the comparison.",
+     "4/4 Small test set? Report the interval next to the number.\n\nCode and evaluation: [TO CONFIRM: link]\n\nDo you report intervals, or only the point estimate? #RAG"
+    ],
+    "design": {
+     "format_and_size": "X 1600x900",
+     "layout": "Result card, horizontal: number left, interval bar right, caption bottom",
+     "text_on_image": "+10 points (+5 to +15) / Hybrid vs keyword, same 104 questions",
+     "colors": [
+      "#1F3A5F",
+      "#E9EEF4",
+      "#FBFAF7",
+      "#1C1917",
+      "#E7E3DC"
+     ],
+     "fonts": "Headlines: Source Serif Pro SemiBold; body: Inter; numbers and labels: JetBrains Mono",
+     "image_direction": "Interval bar chart in Navy on Paper, thin grey border. Attach to post 2/4.",
+     "logo_placement": "Node-graph mark, small, bottom-left",
+     "slides": []
+    },
+    "notes": "Thread of 4. Attach the image to post 2/4. [TO CONFIRM: link in post 4/4]."
+   }
+  ],
+  "alternative_hooks": [
+   "Hybrid search: 85%. The interval: 77–91%. The second number is the honest one.",
+   "+10 points over keyword search. Somewhere between +5 and +15."
+  ]
+ },
+ "t03": {
+  "pieces": [
+   {
+    "network": "linkedin",
+    "posts": [
+     "I'm doing a PhD in AI at FEUP, and I come from data and statistics. I'm not a software engineer, and I don't claim to be.\n\nHere is what that background does bring to the AI systems I build.\n\n1. I decide the test set before I look at results.\nIf I pick questions after seeing what the system gets right, the score measures my choices, not the system.\n\n2. I report intervals, not only a number.\nOn a small test set, 85% can mean anything from the high 70s to the low 90s. The reader should see that range.\n\n3. I ask whether a difference is real.\nVersion B beats version A by 4 points. Is that the change I made, or the questions I happened to use? A paired comparison usually answers it.\n\nNone of this is new. It is standard practice in official statistics, where I trained. It is less common in AI demos, where the number often arrives without the method.\n\nWhat I'd do next: keep writing up each project with its test set, its interval and its limits, so the evaluation can be checked, not just read.\n\nProjects and write-ups: https://91rdcarvalho.github.io\n\nWhich of these three do you see skipped most often in AI evaluations?\n\n#OfficialStatistics #Evaluation #LLM"
+    ],
+    "design": {
+     "format_and_size": "LinkedIn 1080x1350",
+     "layout": "Paper background, one sentence centred in Source Serif, three short numbered labels below in JetBrains Mono; thin grey border",
+     "text_on_image": "Statistics habits in AI engineering / 1. Test set first  2. Intervals  3. Is it real?",
+     "colors": [
+      "#1F3A5F",
+      "#E9EEF4",
+      "#FBFAF7",
+      "#1C1917",
+      "#E7E3DC"
+     ],
+     "fonts": "Headlines: Source Serif Pro SemiBold; body: Inter; numbers and labels: JetBrains Mono",
+     "image_direction": "Typographic card, no photo. Optionally a small interval bar as the only graphic. No robots or brains.",
+     "logo_placement": "Node-graph mark, small, bottom-left",
+     "slides": []
+    },
+    "notes": "Brand rule: link in the post text. The 'high 70s to low 90s' example reflects the 77–91% interval from pt-parliament-mcp; [TO CONFIRM: keep or remove the example]."
+   }
+  ],
+  "alternative_hooks": [
+   "I'm not a software engineer. Here's what I bring to AI engineering instead.",
+   "Three habits from official statistics that I use in every AI project."
+  ]
+ },
+ "t04": {
+  "pieces": [
+   {
+    "network": "linkedin",
+    "posts": [
+     "Keyword search found the right document for 75% of 104 questions. Hybrid search found it for 85%.\n\nThis carousel explains the difference in 5 slides, using my pt-parliament-mcp project as the example.\n\n- Keyword search (BM25) matches exact words.\n- Embeddings match meaning.\n- Reciprocal rank fusion combines the two rankings into one.\n- Each method fails on different questions, which is why combining them helps.\n\nThe last slide is the useful one: where each method fails. Keyword search misses questions phrased differently from the document. Embeddings can miss exact names and numbers.\n\nOne limit: 104 questions is a small test set, so treat the 10-point gap as an estimate, not an exact figure.\n\nCode and evaluation: [TO CONFIRM: link to the pt-parliament-mcp repository]\n\nIf you run retrieval in production, do you combine keyword and embedding search, or rely on one?\n\n#RAG #OpenData #InformationRetrieval"
+    ],
+    "design": {
+     "format_and_size": "LinkedIn carousel (PDF document), 1080x1350 per slide, 6 slides",
+     "layout": "Cover plus 5 slides; one idea per slide; headline top in Source Serif, small caption bottom in Inter; slide 3 uses the pipeline card, slide 4 the result card; page numbers in JetBrains Mono bottom-right",
+     "text_on_image": "Cover: Hybrid search in 5 slides / Keyword + meaning, measured on 104 questions",
+     "colors": [
+      "#1F3A5F",
+      "#E9EEF4",
+      "#FBFAF7",
+      "#1C1917",
+      "#E7E3DC"
+     ],
+     "fonts": "Headlines: Source Serif Pro SemiBold; body: Inter; numbers and labels: JetBrains Mono",
+     "image_direction": "Small diagrams and result cards only, Navy on Paper with Soft blue fills, thin grey borders. No stock imagery.",
+     "logo_placement": "Node-graph mark, small, bottom-left",
+     "slides": [
+      "Cover: 'Hybrid search in 5 slides' / subline: 'Keyword + meaning, measured on 104 questions'",
+      "Slide 1: 'Keyword search finds exact words' / small caption: 'BM25 ranks documents by matching terms'",
+      "Slide 2: 'Embeddings find meaning' / small caption: 'Similar questions match even with different words'",
+      "Slide 3 (pipeline card): 'Reciprocal rank fusion combines both rankings' / boxes: Question -> BM25 ranking + Embedding ranking -> RRF -> Final ranking",
+      "Slide 4 (result card): big numbers '75% -> 85%' / line: 'Right document found, keyword vs hybrid' / caption: 'n = 104 questions'",
+      "Slide 5: 'Where each one fails' / two columns: Keyword: different wording | Embeddings: exact names and numbers / footer: 'Code: [TO CONFIRM: repository link]'"
+     ]
+    },
+    "notes": "Upload as a PDF document post. Brand rule: link in the post text. [TO CONFIRM: repository link]. The failure modes on slide 5 are general descriptions; [TO CONFIRM: replace with real examples from the evaluation if available]."
+   }
+  ],
+  "alternative_hooks": [
+   "75% with keyword search. 85% with hybrid. Here's how the two combine.",
+   "Hybrid search, explained in 5 slides with one real evaluation."
+  ]
+ },
+ "t05": {
+  "pieces": [
+   {
+    "network": "linkedin",
+    "posts": [
+     "I'm giving a talk on how to evaluate a RAG system, at a Python meetup in Porto.\n\nIf you work with LLMs, this is for you.\n\nThe talk covers how I test retrieval and answers in my own projects: building a test set before looking at results, measuring whether the right document comes back, and reporting what didn't work.\n\nPractical details:\nDate: [TO CONFIRM: date and time]\nPlace: [TO CONFIRM: venue], Porto\nMeetup: [TO CONFIRM: meetup name]\nRegistration: [TO CONFIRM: registration link]\n\nBring a RAG system you're unsure about. The questions at the end are usually the best part.\n\nWhat is the hardest thing for you to measure in a RAG system?\n\n#RAG #Python #Evaluation"
+    ],
+    "design": {
+     "format_and_size": "LinkedIn 1200x627",
+     "layout": "Paper background; headline left in Source Serif; details block right in JetBrains Mono (date, venue, link); thin grey border",
+     "text_on_image": "How to evaluate a RAG system / Python meetup, Porto / [TO CONFIRM: date]",
+     "colors": [
+      "#1F3A5F",
+      "#E9EEF4",
+      "#FBFAF7",
+      "#1C1917",
+      "#E7E3DC"
+     ],
+     "fonts": "Headlines: Source Serif Pro SemiBold; body: Inter; numbers and labels: JetBrains Mono",
+     "image_direction": "Small pipeline card (question -> retrieval -> answer -> evaluation) as the only graphic. No stock photos, no robots.",
+     "logo_placement": "Node-graph mark, small, bottom-left",
+     "slides": []
+    },
+    "notes": "Brand rule: registration link in the post text. [TO CONFIRM: date and time], [TO CONFIRM: venue], [TO CONFIRM: meetup name], [TO CONFIRM: registration link], [TO CONFIRM: talk title, if different]. Consider publishing once details are confirmed."
+   }
+  ],
+  "alternative_hooks": [
+   "Talk: how to evaluate a RAG system. Python meetup, Porto.",
+   "How do you know your RAG system works? I'll show how I measure it, in Porto."
+  ]
+ }
+}

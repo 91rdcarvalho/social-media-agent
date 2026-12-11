@@ -1,0 +1,220 @@
+{
+  "k01": {
+    "pieces": [
+      {
+        "network": "instagram",
+        "posts": [
+          "Novas aulas de canto para adultos na Oficina 🎙️\n\n📅 Às quintas, a partir de 7 de outubro\n🕘 Das 19h00 às 20h30\n📍 Na Oficina, em Campanhã\n👉 Inscrição por mensagem privada\n\nNão é preciso experiência.\nSe cantas no duche, no carro ou só para ti, este é o teu sítio.\n\nManda-nos mensagem e guardamos-te um lugar.\n\nAté já, na Oficina 🐦\n\n#OficinaGaivota #Campanhã #Porto #MúsicaNoBairro #AulasDeCanto"
+        ],
+        "design": {
+          "format_and_size": "Instagram feed, 1080x1350",
+          "layout": "Foto em cima (cerca de 2/3), faixa Areia em baixo com título a Laranja tijolo e data/hora em Azul Douro.",
+          "text_on_image": "Canto para adultos / Quintas, 19h–20h30 · desde 7 out.",
+          "colors": ["#F3E9D2", "#E4572E", "#1D4E89", "#1A1A1A"],
+          "fonts": "Archivo Black (título), Work Sans (data e hora)",
+          "image_direction": "Fotografia real na Oficina: adultos a cantar em grupo à volta de um microfone, luz quente. Nada de palcos nem bancos de imagem.",
+          "logo_placement": "Gaivota em linha azul, pequena, canto superior esquerdo",
+          "slides": []
+        },
+        "notes": "Pessoas fotografadas com autorização. [TO CONFIRM: nome de quem dá as aulas, se quiserem mencioná-lo]"
+      },
+      {
+        "network": "x",
+        "posts": [
+          "Novas aulas de canto para adultos na Oficina Gaivota: quintas, 19h–20h30, a partir de 7/10, em Campanhã. Sem experiência. Inscrição por mensagem 🎙️ oficinagaivota.example #Porto"
+        ],
+        "design": {
+          "format_and_size": "X, 1600x900",
+          "layout": "Foto à esquerda, bloco Areia à direita com título e data.",
+          "text_on_image": "Canto para adultos / Quintas, desde 7 out.",
+          "colors": ["#F3E9D2", "#E4572E", "#1D4E89"],
+          "fonts": "Archivo Black (título), Work Sans (data)",
+          "image_direction": "Mesma fotografia do post de Instagram, recortada na horizontal.",
+          "logo_placement": "Gaivota pequena, canto superior esquerdo",
+          "slides": []
+        },
+        "notes": "Versão X obrigatória de cada post de Instagram."
+      }
+    ],
+    "alternative_hooks": [
+      "Às quintas à noite, a Oficina canta 🎙️",
+      "Aulas de canto para adultos, a partir de 7 de outubro."
+    ]
+  },
+  "k02": {
+    "pieces": [
+      {
+        "network": "instagram",
+        "posts": [
+          "A Oficina faz 5 anos e vamos fazer a festa 🎶\n\n📅 Sábado, 18 de setembro\n🕘 Das 16h00 às 22h00\n📍 Na Oficina, em Campanhã\n\nConcertos dos alunos durante a tarde.\nNo fim, jam aberta: traz o teu instrumento (ou usa um dos nossos).\n\nEntrada livre.\nTraz os amigos e a família.\n\nAté já, na Oficina 🐦\n\n#OficinaGaivota #Campanhã #Porto #MúsicaNoBairro #JamSession"
+        ],
+        "design": {
+          "format_and_size": "Instagram feed, 1080x1350",
+          "layout": "Template \"Cartaz da jam\": fundo Areia, título grande a Laranja tijolo, data e hora em Azul Douro, foto recortada de um grupo a tocar no centro.",
+          "text_on_image": "5 anos de Oficina / 18 set. · 16h–22h / Entrada livre",
+          "colors": ["#F3E9D2", "#E4572E", "#1D4E89", "#1A1A1A"],
+          "fonts": "Archivo Black (título), Work Sans (data e detalhes)",
+          "image_direction": "Fotografia real de alunos a tocar juntos na Oficina, luz quente, mãos nos instrumentos.",
+          "logo_placement": "Gaivota em linha azul, pequena, canto superior esquerdo",
+          "slides": []
+        },
+        "notes": "Usar só fotografias com autorização (atenção a menores)."
+      },
+      {
+        "network": "facebook",
+        "posts": [
+          "Há 5 anos abrimos as portas em Campanhã. Agora fazemos a festa! 🎶\n\n📅 Sábado, 18 de setembro\n🕘 Das 16h00 às 22h00\n📍 Na Oficina, em Campanhã\n\nOs alunos sobem ao palco à tarde e, no fim, há jam aberta para quem quiser tocar.\nEntrada livre. Pais, vizinhos, amigos: tragam a família toda.\n\nQual foi o vosso momento preferido na Oficina nestes 5 anos? Contem-nos aqui 👇\n\nAté já, na Oficina 🐦\n\nMais informações: oficinagaivota.example"
+        ],
+        "design": {
+          "format_and_size": "Facebook, 1200x630",
+          "layout": "Template \"Cartaz da jam\" na horizontal: fundo Areia, título Laranja tijolo à esquerda, data em Azul Douro, foto à direita.",
+          "text_on_image": "5 anos de Oficina / 18 set. · 16h–22h",
+          "colors": ["#F3E9D2", "#E4572E", "#1D4E89"],
+          "fonts": "Archivo Black (título), Work Sans (data)",
+          "image_direction": "Fotografia real de um grupo a tocar na Oficina, luz quente.",
+          "logo_placement": "Gaivota pequena, canto superior esquerdo",
+          "slides": []
+        },
+        "notes": "Link direto permitido no Facebook."
+      },
+      {
+        "network": "x",
+        "posts": [
+          "A Oficina Gaivota faz 5 anos! Festa sábado, 18/9, das 16h às 22h: concertos dos alunos e jam aberta no fim. Entrada livre 🎶 oficinagaivota.example #Porto"
+        ],
+        "design": {
+          "format_and_size": "X, 1600x900",
+          "layout": "Cartaz da jam na horizontal: fundo Areia, título Laranja tijolo, data Azul Douro.",
+          "text_on_image": "5 anos de Oficina / 18 set. · 16h–22h",
+          "colors": ["#F3E9D2", "#E4572E", "#1D4E89"],
+          "fonts": "Archivo Black (título), Work Sans (data)",
+          "image_direction": "Mesma fotografia do Instagram, recorte horizontal.",
+          "logo_placement": "Gaivota pequena, canto superior esquerdo",
+          "slides": []
+        },
+        "notes": "Versão X obrigatória de cada post de Instagram."
+      }
+    ],
+    "alternative_hooks": [
+      "5 anos de Oficina = festa no bairro 🎶",
+      "Dia 18 de setembro a Oficina faz anos e tu estás convidado."
+    ]
+  },
+  "k03": {
+    "pieces": [
+      {
+        "network": "facebook",
+        "posts": [
+          "Obrigado a todos os voluntários que fizeram a festa dos 5 anos acontecer 🐦\n\nMontaram o espaço, trataram do som, aguentaram o bar e ficaram para a limpeza.\nSem vocês, não havia festa.\n\nAs fotografias já estão no álbum da página: vão espreitar e marquem-se!\n\nE estamos sempre à procura de mais mãos. Querem ajudar na próxima? Mandem-nos mensagem.\n\nQuem esteve lá: qual foi o melhor momento do dia? 👇\n\nAté já, na Oficina 🐦"
+        ],
+        "design": {
+          "format_and_size": "Facebook, 1080x1350",
+          "layout": "Foto dos voluntários a ocupar todo o fundo, faixa Areia em baixo com o título a Laranja tijolo.",
+          "text_on_image": "Obrigado, voluntários!",
+          "colors": ["#F3E9D2", "#E4572E", "#1D4E89"],
+          "fonts": "Archivo Black (título), Work Sans (subtítulo, se usado)",
+          "image_direction": "Fotografia real da festa: voluntários a montar, no som ou no bar, luz quente, ambiente descontraído.",
+          "logo_placement": "Gaivota branca, pequena, canto superior esquerdo",
+          "slides": []
+        },
+        "notes": "Usar uma foto do álbum com autorização das pessoas (atenção a menores). Pôr o link do álbum no post. [TO CONFIRM: link do álbum de fotografias]"
+      }
+    ],
+    "alternative_hooks": [
+      "A festa dos 5 anos teve uma equipa incrível nos bastidores 🎶",
+      "Montagem, som, bar, limpeza: obrigado a quem fez tudo isto."
+    ]
+  },
+  "k04": {
+    "pieces": [
+      {
+        "network": "instagram",
+        "posts": [
+          "Últimas 3 vagas na oficina de verão 🎸",
+          "Para jovens dos 12 aos 17 anos\n\n📅 6 a 10 de julho\n🕘 Das 10h00 às 13h00\n📍 Na Oficina, em Campanhã",
+          "Não precisas de saber tocar.",
+          "👉 Inscrições por mensagem até 30 de junho\n\nAté já, na Oficina 🐦"
+        ],
+        "design": {
+          "format_and_size": "Instagram story, 1080x1920",
+          "layout": "4 frames. Fundo Areia, título a Laranja tijolo, detalhes em Azul Douro. Foto no frame 1; frames 2–4 só texto.",
+          "text_on_image": "Últimas 3 vagas! / 6–10 julho · 10h–13h / Inscrições até 30 jun.",
+          "colors": ["#F3E9D2", "#E4572E", "#1D4E89", "#1A1A1A"],
+          "fonts": "Archivo Black (títulos), Work Sans (detalhes)",
+          "image_direction": "Fotografia real de uma oficina com jovens: mãos em instrumentos, luz quente. Só com autorização dos pais.",
+          "logo_placement": "Gaivota azul, pequena, canto superior esquerdo",
+          "slides": [
+            "Frame 1: foto + \"Últimas 3 vagas!\"",
+            "Frame 2: 12–17 anos / 6–10 julho / 10h–13h / Oficina, Campanhã",
+            "Frame 3: \"Não precisas de saber tocar.\"",
+            "Frame 4: \"Inscrições por mensagem até 30 jun.\""
+          ]
+        },
+        "notes": "Stickers: contagem decrescente até 30 de junho (frame 4); sticker de localização Campanhã (frame 2); sticker \"Enviar mensagem\"/DM (frame 4). Fotografias de menores só com autorização. [TO CONFIRM: local da oficina de verão é a Oficina, em Campanhã]"
+      },
+      {
+        "network": "x",
+        "posts": [
+          "Últimas 3 vagas na oficina de verão da Oficina Gaivota: 12 aos 17 anos, 6 a 10/7, 10h–13h. Inscrições por mensagem até 30/6 🎸 oficinagaivota.example"
+        ],
+        "design": {
+          "format_and_size": "X, 1600x900",
+          "layout": "Fundo Areia, título Laranja tijolo, datas em Azul Douro.",
+          "text_on_image": "Últimas 3 vagas! / 6–10 julho",
+          "colors": ["#F3E9D2", "#E4572E", "#1D4E89"],
+          "fonts": "Archivo Black (título), Work Sans (datas)",
+          "image_direction": "Sem foto ou com a mesma foto autorizada da story.",
+          "logo_placement": "Gaivota pequena, canto superior esquerdo",
+          "slides": []
+        },
+        "notes": "Versão curta para X, a acompanhar o conteúdo de Instagram."
+      }
+    ],
+    "alternative_hooks": [
+      "Só restam 3 lugares na oficina de verão 🎸",
+      "Oficina de verão: 3 vagas, inscrições até 30 de junho."
+    ]
+  },
+  "k05": {
+    "pieces": [
+      {
+        "network": "instagram",
+        "posts": [
+          "Os alunos da [TO CONFIRM: nome da escola] vão ter aulas de percussão na Oficina 🥁\n\nÉ a nossa nova parceria com uma escola do bairro.\n\n📅 Às terças à tarde, a partir de [TO CONFIRM: data de início]\n🕘 [TO CONFIRM: horário]\n📍 Na Oficina, em Campanhã\n\nNinguém precisa de saber tocar: os instrumentos são nossos, o ritmo é de todos.\n\nMais música no bairro, mais gente a tocar junta.\n\nAté já, na Oficina 🐦\n\n#OficinaGaivota #Campanhã #Porto #MúsicaNoBairro #Percussão"
+        ],
+        "design": {
+          "format_and_size": "Instagram feed, 1080x1350",
+          "layout": "Foto em cima, faixa Areia em baixo com título a Laranja tijolo e \"Terças à tarde\" em Azul Douro.",
+          "text_on_image": "Percussão com a escola do bairro / Terças à tarde",
+          "colors": ["#F3E9D2", "#E4572E", "#1D4E89", "#1A1A1A"],
+          "fonts": "Archivo Black (título), Work Sans (subtítulo)",
+          "image_direction": "Fotografia real de mãos em tambores e caixas na Oficina, luz quente. Se aparecerem alunos menores, só com autorização dos pais.",
+          "logo_placement": "Gaivota em linha azul, pequena, canto superior esquerdo",
+          "slides": []
+        },
+        "notes": "[TO CONFIRM: nome da escola] [TO CONFIRM: data de início] [TO CONFIRM: horário das aulas] Marcar a escola no post se tiver conta. Fotografias de menores só com autorização."
+      },
+      {
+        "network": "x",
+        "posts": [
+          "Nova parceria: alunos da [TO CONFIRM: nome da escola] vão ter percussão na Oficina Gaivota, às terças à tarde, a partir de [TO CONFIRM: data] 🥁 oficinagaivota.example #Porto"
+        ],
+        "design": {
+          "format_and_size": "X, 1600x900",
+          "layout": "Foto à esquerda, bloco Areia à direita com título Laranja tijolo.",
+          "text_on_image": "Percussão com a escola do bairro",
+          "colors": ["#F3E9D2", "#E4572E", "#1D4E89"],
+          "fonts": "Archivo Black (título), Work Sans (subtítulo)",
+          "image_direction": "Mesma fotografia do Instagram, recorte horizontal.",
+          "logo_placement": "Gaivota pequena, canto superior esquerdo",
+          "slides": []
+        },
+        "notes": "Versão X obrigatória de cada post de Instagram. Substituir os placeholders antes de publicar."
+      }
+    ],
+    "alternative_hooks": [
+      "Às terças à tarde, a Oficina enche-se de tambores 🥁",
+      "Nova parceria: percussão para os alunos de uma escola do bairro."
+    ]
+  }
+}

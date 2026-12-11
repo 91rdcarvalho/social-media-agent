@@ -1,0 +1,175 @@
+{
+ "t01": {
+  "pieces": [
+   {
+    "network": "linkedin",
+    "posts": [
+     "Round 2 of my content agent evaluation: 5 to 5. My target was 7 of 10.\n\nWhat I changed: I rewrote the brand prompt based on my comments from round 1, then tested it on 10 new briefs.\n\nThe result was mixed:\n- Music association: improved, 4 to 1\n- My own brand: got worse, 1 to 4\n\nWhy mine got worse: I had removed the closing question. It turned out that was the part I liked.\n\nSo my round 1 comments pushed me to change more than the evidence supported. I fixed things that weren't broken.\n\nThe lesson for round 3: change only what the evidence points to.\n\nSetting the 7 of 10 target before running it helped. Without it, 5 to 5 would have been easy to call \"good enough\".\n\nThe full evaluation log is on GitHub (link in the first comment).\n\nWhat would you change first: the prompt, or the way I judge the outputs?\n\n#AIEngineering #LLM #Evaluation #PromptEngineering"
+    ],
+    "design": {
+     "format_and_size": "LinkedIn 1200x627",
+     "layout": "Large score '5 to 5' centered, small line underneath with the target",
+     "text_on_image": "5 to 5 / Target was 7 of 10 / Round 2 results",
+     "colors": [
+      "#1F3A5F",
+      "#F5F5F0",
+      "#E07A2E"
+     ],
+     "fonts": "Inter Bold for headlines, Inter Regular for body",
+     "image_direction": "Clean typographic card, no photo; optional simple scoreboard graphic",
+     "logo_placement": "No logo; small name 'Ricardo Carvalho' bottom-left [TO CONFIRM: personal logo or headshot]",
+     "slides": []
+    },
+    "notes": "Post the GitHub evaluation log link in the first comment. [TO CONFIRM: URL of the evaluation log]"
+   }
+  ],
+  "alternative_hooks": [
+   "I changed my brand prompt after round 1. My own posts got worse.",
+   "5 to 5. Short of the 7 of 10 I set in advance. Here's what round 2 taught me."
+  ]
+ },
+ "t02": {
+  "pieces": [
+   {
+    "network": "linkedin",
+    "posts": [
+     "85% sounds precise. With 104 test questions, it isn't.\n\nIn my pt-parliament-mcp evaluation, hybrid search found the right document for 85% of the questions.\n\nThe 95% bootstrap interval: 77% to 91%.\n\nThat range is the honest answer. With 104 questions, a few lucky or unlucky ones move the number a lot.\n\nThe comparison that matters:\n- Hybrid vs keyword search, same questions\n- Paired difference: +10 points\n- 95% interval: +5 to +15\n\nThe interval stays above zero. So the improvement is likely real, even if its exact size is uncertain.\n\nSmall evaluations are fine. Reporting them without intervals is what misleads.\n\nIf you report retrieval or RAG results, do you include intervals?\n\nFull evaluation in the first comment.\n\n#RAG #Evaluation #Statistics #LLM #InformationRetrieval"
+    ],
+    "design": {
+     "format_and_size": "LinkedIn 1080x1350",
+     "layout": "Big '85%' on top, interval bar 77-91% beneath it, small caption at bottom",
+     "text_on_image": "85% (77–91%) / Without the interval, it looks more precise",
+     "colors": [
+      "#1F3A5F",
+      "#F5F5F0",
+      "#E07A2E"
+     ],
+     "fonts": "Inter Bold for headlines, Inter Regular for body",
+     "image_direction": "Simple horizontal interval chart with a dot at 85% and whiskers to 77 and 91; flat style",
+     "logo_placement": "No logo; small name 'Ricardo Carvalho' bottom-left [TO CONFIRM: personal logo or headshot]",
+     "slides": []
+    },
+    "notes": "Link to the pt-parliament-mcp evaluation in the first comment. [TO CONFIRM: URL]"
+   },
+   {
+    "network": "x",
+    "posts": [
+     "Hybrid search found the right document for 85% of 104 questions.\n\n95% bootstrap interval: 77–91%.\n\nVs keyword search, paired difference +10 points (+5 to +15).\n\nWithout the interval, 85% looks more precise than it is.\n\n[link] #RAG"
+    ],
+    "design": {
+     "format_and_size": "X 1600x900",
+     "layout": "Headline left, interval chart right",
+     "text_on_image": "85% means 77–91% here",
+     "colors": [
+      "#1F3A5F",
+      "#F5F5F0",
+      "#E07A2E"
+     ],
+     "fonts": "Inter Bold for headlines, Inter Regular for body",
+     "image_direction": "Same interval chart as LinkedIn, landscape crop",
+     "logo_placement": "No logo; small name 'Ricardo Carvalho' bottom-left [TO CONFIRM: personal logo or headshot]",
+     "slides": []
+    },
+    "notes": "Replace [link] with the pt-parliament-mcp evaluation URL. [TO CONFIRM: URL]"
+   }
+  ],
+  "alternative_hooks": [
+   "Hybrid search: 85%. Or anywhere from 77% to 91%.",
+   "With 104 questions, report the interval, not just the number."
+  ]
+ },
+ "t03": {
+  "pieces": [
+   {
+    "network": "linkedin",
+    "posts": [
+     "I'm doing a PhD in AI at FEUP, and I come from data and statistics, not software engineering.\n\nI won't claim to be a software engineer. But here's what a statistics background brings to AI projects.\n\nIn my work it shows up in three habits:\n\n- Deciding the test set before looking at results\n- Reporting intervals, not just a single number\n- Asking whether a difference is real before calling it an improvement\n\nNone of this is fancy. It's what stops an evaluation from telling you what you hoped to hear.\n\nLLM projects make it easy to tweak, rerun and keep the best-looking score. These habits are the brake.\n\nYou can see them in practice in my projects. Portfolio link in the first comment.\n\nIf you work on AI evaluation, which of these do you see skipped most often?\n\n#AIEngineering #Statistics #MachineLearning #LLM #PhD"
+    ],
+    "design": {
+     "format_and_size": "LinkedIn 1080x1350",
+     "layout": "Headline at top, three short lines as a checklist below",
+     "text_on_image": "What statistics brings to AI / Test set first / Intervals / Is it real?",
+     "colors": [
+      "#1F3A5F",
+      "#F5F5F0",
+      "#E07A2E"
+     ],
+     "fonts": "Inter Bold for headlines, Inter Regular for body",
+     "image_direction": "Typographic checklist card; optional professional photo of Ricardo [TO CONFIRM: photo]",
+     "logo_placement": "No logo; small name 'Ricardo Carvalho' bottom-left [TO CONFIRM: personal logo or headshot]",
+     "slides": []
+    },
+    "notes": "Portfolio link in the first comment. [TO CONFIRM: portfolio URL]"
+   }
+  ],
+  "alternative_hooks": [
+   "I'm not a software engineer. Here's what I bring to AI engineering instead.",
+   "Three statistics habits I use in every AI project."
+  ]
+ },
+ "t04": {
+  "pieces": [
+   {
+    "network": "linkedin",
+    "posts": [
+     "Hybrid search in 5 slides: keyword search, embeddings, and how to combine them.\n\nI built it for my pt-parliament-mcp project. On 104 test questions:\n- Keyword search found the right document for 75%\n- Hybrid search found it for 85%\n\nThe carousel covers:\n1. BM25: finds exact words\n2. Embeddings: find meaning\n3. Reciprocal rank fusion: merges the two rankings\n4. The results\n5. Where each one fails\n\nSwipe through, and the code is in the repository (link in the first comment).\n\nWhich retrieval setup are you using in your RAG system?\n\n#RAG #HybridSearch #InformationRetrieval #LLM"
+    ],
+    "design": {
+     "format_and_size": "LinkedIn carousel (PDF document), 1080x1350 per slide",
+     "layout": "One idea per slide: headline top, one simple diagram or number centered, slide number bottom-right",
+     "text_on_image": "Cover: Hybrid search in 5 slides",
+     "colors": [
+      "#1F3A5F",
+      "#F5F5F0",
+      "#E07A2E"
+     ],
+     "fonts": "Inter Bold for headlines, Inter Regular for body",
+     "image_direction": "Flat diagrams: word-matching icons for BM25, points in space for embeddings, two lists merging for RRF, bar pair 75% vs 85%",
+     "logo_placement": "No logo; small name 'Ricardo Carvalho' bottom-left [TO CONFIRM: personal logo or headshot]",
+     "slides": [
+      "Cover: Hybrid search in 5 slides",
+      "1. Keyword search (BM25) finds exact words",
+      "2. Embeddings find meaning",
+      "3. Reciprocal rank fusion combines both rankings",
+      "4. On 104 questions: keyword 75%, hybrid 85%",
+      "5. Where each one fails [TO CONFIRM: failure examples from the repo]"
+     ]
+    },
+    "notes": "Upload as a PDF document carousel. Repository link in the first comment. [TO CONFIRM: repository URL] [TO CONFIRM: concrete failure examples for slide 5]"
+   }
+  ],
+  "alternative_hooks": [
+   "Keyword search: 75%. Hybrid search: 85%. Here's how it works.",
+   "BM25 finds words. Embeddings find meaning. Use both."
+  ]
+ },
+ "t05": {
+  "pieces": [
+   {
+    "network": "linkedin",
+    "posts": [
+     "I'm giving a talk on how to evaluate a RAG system at a Python meetup in Porto.\n\nIf you're building with LLMs, this one is for you.\n\nWhat: How to evaluate a RAG system\nWhere: [TO CONFIRM: venue], Porto\nWhen: [TO CONFIRM: date and time]\nRegister: [TO CONFIRM: registration link]\n\nI'll cover how I test whether a RAG system actually finds the right information, from my own projects.\n\nWorking with LLMs in Porto? Come along, and tag someone who should be there.\n\n#Python #RAG #LLM #Porto #Meetup"
+    ],
+    "design": {
+     "format_and_size": "LinkedIn 1200x627",
+     "layout": "Title top, date and venue lines below, small meetup name bottom",
+     "text_on_image": "How to evaluate a RAG system / Python meetup, Porto / [TO CONFIRM: date]",
+     "colors": [
+      "#1F3A5F",
+      "#F5F5F0",
+      "#E07A2E"
+     ],
+     "fonts": "Inter Bold for headlines, Inter Regular for body",
+     "image_direction": "Clean event card; optional photo of Ricardo speaking [TO CONFIRM: photo]",
+     "logo_placement": "No logo; small name 'Ricardo Carvalho' bottom-left [TO CONFIRM: personal logo or headshot]",
+     "slides": []
+    },
+    "notes": "Registration link in the first comment once available. [TO CONFIRM: meetup name, date, time, venue, registration link]"
+   }
+  ],
+  "alternative_hooks": [
+   "Evaluating a RAG system: my talk at a Python meetup in Porto.",
+   "Building with LLMs in Porto? I'm talking RAG evaluation soon."
+  ]
+ }
+}
