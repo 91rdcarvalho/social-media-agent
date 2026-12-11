@@ -84,6 +84,14 @@ the fewest edits.
 better to read: I preferred the plain version slightly more often, though with 20 pairs the interval
 includes "no difference". Length doesn't explain it (I picked the shorter draft in 13 of 19). Following
 a brand's rules and writing a good post are different things, and the profile only guarantees the first.
+
+**Why** ([my comments, grouped](evals/runs/human/analysis.md)): the most common reasons for a choice
+were a better opening line and practical details that are easy to scan. The brand profile asked for
+neither. Worse, one of its rules was wrong: it capped the association's emojis at 3, so its drafts never
+used them as markers for date and place, which is what I liked in the plain ones. And two of my own
+voice rules (name co-authors; explain how numbers were measured) made drafts that needed checking before
+posting. The code checks enforced those rules perfectly, which is the lesson: a check only measures
+compliance with a rule, not whether the rule is good.
 Limits: one judge, who knows both brands (so the comparison isn't fully blind), and 20 pairs.
 
 Reproduce: `python evals/human/prepare.py` writes the writing tasks, `build_page.py` the comparison
