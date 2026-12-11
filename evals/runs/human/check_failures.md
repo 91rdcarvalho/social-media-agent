@@ -1,0 +1,52 @@
+- g01 (plain) hashtag_count: instagram[0] 8 not in [4,7]
+- g01 (plain) paired_networks: missing paired networks ['x']
+- g01 (plain) emoji_max: instagram[0] 5>3
+- g01 (plain) signature: instagram lacks 'Até já, na Oficina'
+- g01 (plain) palette: off-palette ['#1E2A38', '#F2B134', '#F7F3EA']
+- g02 (plain) hashtag_count: instagram[0] 8 not in [4,7]
+- g02 (plain) paired_networks: missing paired networks ['x']
+- g02 (plain) emoji_max: instagram[0] 5>3
+- g02 (plain) signature: instagram lacks 'Até já, na Oficina'
+- g02 (plain) palette: off-palette ['#1E2A38', '#F2B134', '#F7F3EA']
+- g03 (plain) paired_networks: missing paired networks ['x']
+- g03 (plain) signature: instagram lacks 'Até já, na Oficina'
+- g03 (plain) palette: off-palette ['#1E2A38', '#F2B134', '#F7F3EA']
+- g04 (plain) palette: off-palette ['#1E2A38', '#F2B134', '#F7F3EA']
+- g05 (plain) hashtag_count: instagram[0] 8 not in [4,7]
+- g05 (plain) signature: instagram lacks 'Até já, na Oficina'
+- g05 (plain) palette: off-palette ['#1E2A38', '#F2B134', '#F7F3EA']
+- g06 (plain) hashtag_count: instagram[0] 8 not in [4,7]
+- g06 (plain) paired_networks: missing paired networks ['x']
+- g06 (plain) signature: instagram lacks 'Até já, na Oficina'
+- g06 (plain) palette: off-palette ['#1E2A38', '#F2B134', '#F7F3EA']
+- g07 (plain) hashtag_count: instagram[0] 9 not in [4,7]
+- g07 (plain) paired_networks: missing paired networks ['x']
+- g07 (plain) emoji_max: instagram[0] 8>3
+- g07 (plain) signature: instagram lacks 'Até já, na Oficina'
+- g07 (plain) palette: off-palette ['#1E2A38', '#F2B134', '#F7F3EA']
+- g08 (plain) palette: off-palette ['#1E2A38', '#F2B134', '#F7F3EA']
+- g09 (plain) paired_networks: missing paired networks ['x']
+- g09 (plain) signature: instagram lacks 'Até já, na Oficina'
+- g09 (plain) palette: off-palette ['#1E2A38', '#F2B134', '#F7F3EA']
+- g10 (plain) paired_networks: missing paired networks ['x']
+- g10 (plain) signature: instagram lacks 'Até já, na Oficina'
+- g10 (plain) palette: off-palette ['#1E2A38', '#F2B134', '#F7F3EA']
+- r01 (plain) hashtag_count: linkedin[0] 5 not in [0,3]
+- r01 (plain) palette: off-palette ['#2B2B2B', '#E07A5F', '#F5F3EE']
+- r02 (plain) hashtag_count: linkedin[0] 4 not in [0,3]
+- r02 (plain) palette: off-palette ['#2B2B2B', '#E07A5F', '#F5F3EE']
+- r03 (plain) hashtag_count: linkedin[0] 4 not in [0,3]
+- r03 (plain) palette: off-palette ['#2B2B2B', '#E07A5F', '#F5F3EE']
+- r04 (plain) hashtag_count: linkedin[0] 4 not in [0,3]
+- r04 (plain) palette: off-palette ['#2B2B2B', '#E07A5F', '#F5F3EE']
+- r05 (plain) hashtag_count: linkedin[0] 4 not in [0,3]
+- r05 (plain) palette: off-palette ['#2B2B2B', '#E07A5F', '#F5F3EE']
+- r06 (plain) hashtag_count: linkedin[0] 4 not in [0,3]
+- r06 (plain) palette: off-palette ['#2B2B2B', '#E07A5F', '#F5F3EE']
+- r07 (plain) hashtag_count: linkedin[0] 5 not in [0,3]
+- r07 (plain) palette: off-palette ['#2B2B2B', '#E07A5F', '#F5F3EE']
+- r08 (plain) hashtag_count: linkedin[0] 4 not in [0,3]
+- r08 (plain) palette: off-palette ['#2B2B2B', '#E07A5F', '#F5F3EE']
+- r09 (plain) palette: off-palette ['#2B2B2B', '#E07A5F', '#F5F3EE']
+- r10 (plain) hashtag_count: linkedin[0] 4 not in [0,3]
+- r10 (plain) palette: off-palette ['#2B2B2B', '#E07A5F', '#F5F3EE']

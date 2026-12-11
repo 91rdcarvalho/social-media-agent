@@ -1,0 +1,2116 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><title>Blind comparison</title>
+<style>
+body{font:15px/1.5 Inter,system-ui,sans-serif;margin:0;background:#FBFAF7;color:#1C1917}
+main{max-width:1400px;margin:0 auto;padding:24px}
+h1{font-size:24px;margin:0 0 4px} .muted{color:#6B6560;font-size:13px}
+.case{background:#fff;border:1px solid #E7E3DC;border-radius:8px;padding:18px;margin:22px 0}
+.brief{background:#E9EEF4;border-radius:6px;padding:10px 14px;margin:8px 0 14px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.draft{border:1px solid #E7E3DC;border-radius:6px;padding:12px;white-space:pre-wrap;font-size:13.5px;max-height:560px;overflow:auto}
+.draft h3{margin:0 0 8px;font-size:15px}
+.choice{margin-top:12px;display:flex;gap:18px;flex-wrap:wrap;align-items:center}
+.choice label{cursor:pointer} textarea{width:100%;margin-top:8px;font:inherit;font-size:13px}
+.done{border-color:#1F3A5F} #bar{position:sticky;top:0;background:#1F3A5F;color:#fff;padding:10px 24px;z-index:2}
+#bar button{margin-left:12px} details{margin:6px 0}
+@media(max-width:800px){.pair{grid-template-columns:1fr}}
+</style></head><body>
+<div id="bar">Blind comparison · <span id="count"></span><button id="dl">Download choices</button></div>
+<main><h1>Which draft is better?</h1>
+<p class="muted">Each brief was written twice by different setups. A and B are in random order. Judge as the client:
+which one would you publish, with fewest edits? Choices are saved in this browser as you go.</p>
+<details><summary>Brand profile: ricardo-carvalho</summary><div class='draft'># Voice &amp; Tone
+
+&gt; Derived from the portfolio and project write-ups (no past LinkedIn posts yet). (?) = to confirm.
+
+## Language(s)
+- Primary: English (international audience)
+- Secondary: Portuguese (PT-PT) for posts about Portuguese data or institutions (?)
+- Spelling/variant: UK English (?)
+
+## Personality (3–5 adjectives)
+- Precise
+- Plain-spoken
+- Curious
+- Honest about limits
+
+## How we write
+- Person: I
+- Formality: neutral professional; no slang
+- Sentence length &amp; rhythm: short sentences; one idea per paragraph; numbers early
+- Emoji use: none
+- Hashtag style: 3 at most, specific (#RAG, #OpenData, #OfficialStatistics), never generic (#AI #Innovation)
+
+## Do
+- Lead with a concrete question or result, not with &quot;I&#x27;m excited to share&quot;.
+- Give the number and how it was measured (&quot;85% of 104 questions, 95% interval 77–91&quot;).
+- Say what didn&#x27;t work or what is uncertain.
+- Credit co-authors and supervisors by name when they are part of the work.
+- End with one link and one question or invitation.
+
+## Don&#x27;t (words, topics, claims to avoid)
+- Hype words: &quot;game-changer&quot;, &quot;revolutionary&quot;, &quot;unlock&quot;, &quot;supercharge&quot;, &quot;delve&quot;.
+- Overclaiming engineering credentials or production scale that doesn&#x27;t exist.
+- Job-seeking lines (&quot;open to roles&quot;) in posts (?).
+- Client names or materials from consulting work without their permission.
+- Political opinions: the parliament data is presented neutrally, parties are not judged.
+
+## Recurring phrases / signatures / CTAs
+- &quot;Code and evaluation: &lt;link&gt;&quot;
+- &quot;What I&#x27;d do next: …&quot;
+
+## Per-network notes
+- LinkedIn: 900–1,300 chars, hook in 2 lines, link in the first comment.
+- X: optional mirror of LinkedIn as a 3–5 post thread (?)
+- Blog: write-ups on the portfolio site; structure: problem, what it does, how it works, how it&#x27;s evaluated, next.
+</div></details><details><summary>Brand profile: oficina-gaivota</summary><div class='draft'># Voice &amp; Tone
+
+&gt; Fictional demo client. Built from the past posts in `examples/`.
+
+## Language(s)
+- Primary: Português (PT-PT)
+- Secondary: none
+- Spelling/variant: PT-PT, acordo ortográfico de 1990 (&quot;ação&quot;, &quot;atual&quot;)
+
+## Personality (3–5 adjectives)
+- Calorosa
+- Do bairro, sem pretensão
+- Entusiasta, mas concreta
+- Inclusiva
+
+## How we write
+- Person: &quot;nós&quot; (a Oficina)
+- Formality: &quot;tu&quot; para os jovens; &quot;vocês&quot; para grupos; nunca &quot;você&quot;
+- Sentence length &amp; rhythm: frases curtas, muitas quebras de linha
+- Emoji use: leve; 🎶 🥁 🎸 🎙️ 🐦 (a gaivota é a assinatura); no máximo 3 por post
+- Hashtag style: #OficinaGaivota sempre; 3–6 locais (#Campanhã #Porto #MúsicaNoBairro)
+
+## Do
+- Dizer sempre data, hora e local completos.
+- Mostrar pessoas reais da oficina (com autorização) em vez de imagens genéricas.
+- Lembrar que não é preciso saber tocar.
+
+## Don&#x27;t (words, topics, claims to avoid)
+- Linguagem de escola ou de &quot;talento&quot;: nada de &quot;os melhores&quot;, &quot;virtuosos&quot;, &quot;audições&quot;.
+- Mencionar preços exatos nos posts (os escalões explicam-se em mensagem).
+- Fotografias de menores sem indicação de autorização.
+
+## Recurring phrases / signatures / CTAs
+- Assinatura final: &quot;Até já, na Oficina 🐦&quot;
+- &quot;Traz o teu instrumento (ou usa um dos nossos).&quot;
+- &quot;Inscrições no link da bio.&quot;
+
+## Per-network notes
+- Instagram: post principal; carrossel para oficinas; Stories para lembretes no próprio dia.
+- Facebook: mesmo conteúdo, tom para pais e vizinhos, link direto permitido.
+- X: uma frase + data + link. Todo o post de Instagram tem versão X.
+- Blog: não tem.
+</div></details>
+
+<section class="case" id="r01">
+  <div class="muted">r01 · ricardo-carvalho · linkedin · post</div>
+  <div class="brief"><strong>COMPSAC 2026 paper on AI output checking</strong><br>Announce the COMPSAC 2026 paper on AI-driven output checking for official statistics (with Statistics Portugal, INE). LLM agents, ML models and rules check statistical outputs for confidentiality risk; decisions were validated against expert assessments. Link to the paper DOI in the first comment.</div>
+  <div class="pair">
+    <div class="draft"><h3>A</h3># COMPSAC 2026 paper on AI output checking — 2027-01-12
+Client: ricardo-carvalho · Networks: LinkedIn · Format: post
+
+## LinkedIn
+New paper accepted at COMPSAC 2026.
+
+Before a statistical table is published, someone has to check it cannot reveal information about a specific person or company. That check is careful, slow, expert work.
+
+With Statistics Portugal (INE), we looked at how AI can support it.
+
+The approach combines three layers:
+- LLM agents that reason about each output
+- machine learning models that flag confidentiality risk
+- explicit rules that encode what the experts already know
+
+The point is not to replace the people doing disclosure control. Every decision the system made was validated against expert assessments, because in official statistics &quot;it looks right&quot; is not good enough.
+
+What I take from this work: AI is most useful here as a second pair of eyes with a clear audit trail, not as an oracle.
+
+The paper DOI is in the first comment.
+
+If you work on statistical disclosure control or AI in public statistics, I would like to hear how you check outputs today.
+
+#OfficialStatistics #AI #LLM #DataPrivacy #COMPSAC
+
+_Notes: Post the paper DOI in the first comment [TO CONFIRM: DOI link]. [TO CONFIRM: full paper title and co-authors to tag]. [TO CONFIRM: permission to name/tag Statistics Portugal (INE)]._
+
+**Canva brief**
+- Format &amp; size: LinkedIn 1200x627
+- Layout: Left: headline on navy background; right: simple diagram of three blocks (LLM agents, ML models, rules) feeding one check mark
+- Text on image (exact): COMPSAC 2026 paper / AI-driven output checking for official statistics
+- Colors (hex) &amp; fonts: #1F3A5F, #F5F3EE, #E07A5F, #2B2B2B; Inter Bold for headlines, Inter Regular for body
+- Image direction: Clean flat diagram, no stock photos; optional small INE mention only if allowed [TO CONFIRM: use of INE logo]
+- Logo placement: No logo; small name &#x27;Ricardo Carvalho&#x27; bottom-left [TO CONFIRM: brand assets]
+
+## Alternatives
+- Can AI help decide whether a statistical table is safe to publish?
+- Official statistics have a quiet, critical step before publication. Our COMPSAC 2026 paper looks at AI for it.
+</div>
+    <div class="draft"><h3>B</h3># COMPSAC 2026 paper on AI output checking — 2027-01-12
+Client: ricardo-carvalho · Networks: LinkedIn · Format: post
+
+## LinkedIn
+Can an AI system decide whether a statistical table is safe to publish?
+
+That was the question behind my COMPSAC 2026 paper, written with Statistics Portugal (INE).
+
+Before a statistical office releases a table, someone checks it for confidentiality risk: could a cell reveal a person or a company? This is output checking, and it is slow, careful work.
+
+We combined three things: LLM agents, machine learning models and explicit rules. Each output gets a decision, and those decisions were validated against expert assessments.
+
+The point was not to replace the experts. It was to see where an automated check agrees with them, and where it does not.
+
+[TO CONFIRM: headline agreement figure and how it was measured, e.g. n outputs and interval]
+
+What is still uncertain: [TO CONFIRM: main limit stated in the paper, e.g. types of outputs not covered].
+
+Thanks to my co-authors and supervisors: [TO CONFIRM: names], and to the INE team.
+
+The paper (DOI) is in the first comment. If you work on statistical disclosure control, how do you check outputs today?
+
+#OfficialStatistics #StatisticalDisclosureControl #LLMAgents
+
+_Notes: Post the paper DOI in the first comment: [TO CONFIRM: DOI link]. [TO CONFIRM: co-author and supervisor names; headline result; stated limit]. [TO CONFIRM: INE agreed to be named in the post.] Keep only one link._
+
+**Canva brief**
+- Format &amp; size: LinkedIn single image, 1080x1350 (4:5)
+- Layout: Pipeline card on Paper background: four boxes left to right (Statistical output &gt; Rules + ML + LLM agents &gt; Decision &gt; Compared with experts), thin grey borders, navy arrows. Headline at top, small caption at bottom.
+- Text on image (exact): Headline: Checking statistical outputs with AI / Caption: COMPSAC 2026 · with Statistics Portugal (INE)
+- Colors (hex) &amp; fonts: #1F3A5F, #E9EEF4, #FBFAF7, #1C1917, #E7E3DC; Headline: Source Serif Pro SemiBold; body: Inter; numbers and labels: JetBrains Mono
+- Image direction: Simple diagram, no stock imagery, no robots or brains. Lots of white space.
+- Logo placement: Node-graph mark, small, bottom-left
+
+## Alternatives
+- Before a statistical table is published, someone has to check it is safe. Can AI help?
+- New paper at COMPSAC 2026: AI-driven output checking, validated against expert assessments.
+</div>
+  </div>
+  <div class="choice">
+    <strong>Which would you rather post for this client?</strong>
+    <label><input type="radio" name="r01" value="A"> A</label>
+    <label><input type="radio" name="r01" value="B"> B</label>
+    <label><input type="radio" name="r01" value="tie"> About the same</label>
+    <label><input type="radio" name="r01" value="both_bad"> Both unusable</label>
+  </div>
+  <textarea data-id="r01" rows="1" placeholder="Optional note: why?"></textarea>
+</section>
+<section class="case" id="r02">
+  <div class="muted">r02 · ricardo-carvalho · linkedin · carousel</div>
+  <div class="brief"><strong>How to evaluate a RAG system in an afternoon</strong><br>6 slides. Write questions from sampled documents; two question types (paraphrase and specific facts); Recall@k and MRR; bootstrap intervals; paired comparison between methods; state the limits. Link to the evals folder of pt-parliament-mcp.</div>
+  <div class="pair">
+    <div class="draft"><h3>A</h3># How to evaluate a RAG system in an afternoon — 2027-01-15
+Client: ricardo-carvalho · Networks: LinkedIn · Format: carousel
+
+## LinkedIn
+How do you know your RAG system works? You can find out in an afternoon.
+
+Most RAG demos show a good answer. Few show how often the right document was found at all.
+
+This carousel is the recipe I used for pt-parliament-mcp, an MCP server over Portuguese Parliament open data. Six steps:
+
+1. Write questions from sampled documents, so the right answer is known.
+2. Use two question types: paraphrases and specific facts.
+3. Measure Recall@k and MRR.
+4. Add bootstrap intervals.
+5. Compare methods in pairs, on the same questions.
+6. State the limits.
+
+None of this needs a large budget. It needs a fixed question set and the discipline to report the interval, not only the point estimate.
+
+What it does not tell you: whether the final answer is well written. That is a separate evaluation.
+
+The evals folder is linked in the first comment. How do you test retrieval before trusting it?
+
+#RAG #Evaluation #InformationRetrieval
+
+_Notes: Put the evals folder link in the first comment: https://github.com/91rdcarvalho/pt-parliament-mcp [TO CONFIRM: exact path of the evals folder]. Upload the slides as a PDF document._
+
+**Canva brief**
+- Format &amp; size: LinkedIn document carousel (PDF), 6 slides, 1080x1350 each
+- Layout: Each slide: Paper background, slide number in JetBrains Mono top-left, one headline in Source Serif Pro, at most two short lines of body in Inter. Slide 4 can show a small result card; slide 5 a two-column paired comparison.
+- Text on image (exact): Cover headline: Evaluate a RAG system in an afternoon
+- Colors (hex) &amp; fonts: #1F3A5F, #E9EEF4, #FBFAF7, #1C1917, #E7E3DC; Headline: Source Serif Pro SemiBold; body: Inter; numbers and labels: JetBrains Mono
+- Image direction: Real artefacts where possible: a cropped screenshot of the eval output table on slides 4-5. No stock photos, no robots.
+- Logo placement: Node-graph mark, small, bottom-left
+- Slide-by-slide:
+  1. 1. How to evaluate a RAG system in an afternoon (6 steps, one real example: pt-parliament-mcp)
+  2. 2. Write questions from sampled documents. Pick documents at random, write a question each one answers. You know the right answer before you start.
+  3. 3. Use two question types. Paraphrase: different words from the source. Specific facts: names, numbers, dates. They fail in different ways.
+  4. 4. Measure Recall@k and MRR. Recall@k: is the right document in the top k? MRR: how high does it rank?
+  5. 5. Add bootstrap intervals and compare methods in pairs. Resample questions; run both methods on the same questions; report the difference with its interval.
+  6. 6. State the limits. Who wrote the questions, how many, what is not covered. Code and evaluation: link in the first comment.
+
+## Alternatives
+- A RAG demo shows one good answer. An evaluation shows how often it fails.
+- Six steps to evaluate retrieval, using a real project as the example.
+</div>
+    <div class="draft"><h3>B</h3># How to evaluate a RAG system in an afternoon — 2027-01-15
+Client: ricardo-carvalho · Networks: LinkedIn · Format: carousel
+
+## LinkedIn
+You do not need a week to know if your RAG system works. An afternoon is enough for a first honest answer.
+
+Here is the recipe I use, in 6 slides:
+
+1. Sample documents and write questions from them. Then you know which document should come back.
+2. Use two question types: paraphrases (different words, same meaning) and specific facts (names, numbers, dates). They break in different ways.
+3. Measure Recall@k (did the right document appear in the top k?) and MRR (how high did it appear?).
+4. Add bootstrap intervals. A single number hides how much it could move with other questions.
+5. Compare methods on the same questions, as a paired comparison. That removes a lot of noise.
+6. Write down the limits: who wrote the questions, how many, what they do not cover.
+
+None of this needs special tooling. A spreadsheet of questions and a short script go a long way.
+
+The full example is in the evals folder of pt-parliament-mcp (link in the first comment).
+
+What do you check first when you evaluate retrieval?
+
+#RAG #AIEvaluation #InformationRetrieval #MachineLearning
+
+_Notes: Link to the pt-parliament-mcp evals folder in the first comment [TO CONFIRM: repository URL]. Optional closing slide with CTA &#x27;Code: link in comments&#x27;._
+
+**Canva brief**
+- Format &amp; size: LinkedIn carousel (PDF), 1080x1350 per slide, 7 slides
+- Layout: Cover + 6 content slides; big step number top-left, short headline, one line of explanation; same navy/cream layout throughout
+- Text on image (exact): Cover: Evaluate a RAG system in an afternoon
+- Colors (hex) &amp; fonts: #1F3A5F, #F5F3EE, #E07A5F, #2B2B2B; Inter Bold for headlines, Inter Regular for body
+- Image direction: Flat minimal icons per slide (document, two speech bubbles, ranking list, interval bar, side-by-side bars, warning sign); no photos
+- Logo placement: No logo; small name &#x27;Ricardo Carvalho&#x27; bottom-left [TO CONFIRM: brand assets]
+- Slide-by-slide:
+  1. Cover: Evaluate a RAG system in an afternoon
+  2. 1. Write questions from sampled documents
+  3. 2. Two types: paraphrases and specific facts
+  4. 3. Measure Recall@k and MRR
+  5. 4. Add bootstrap confidence intervals
+  6. 5. Compare methods on the same questions
+  7. 6. State the limits clearly
+
+## Alternatives
+- Most RAG evaluations I see are one number with no context. Here is a better afternoon.
+- How do you know your retrieval actually works? Six steps, one afternoon.
+</div>
+  </div>
+  <div class="choice">
+    <strong>Which would you rather post for this client?</strong>
+    <label><input type="radio" name="r02" value="A"> A</label>
+    <label><input type="radio" name="r02" value="B"> B</label>
+    <label><input type="radio" name="r02" value="tie"> About the same</label>
+    <label><input type="radio" name="r02" value="both_bad"> Both unusable</label>
+  </div>
+  <textarea data-id="r02" rows="1" placeholder="Optional note: why?"></textarea>
+</section>
+<section class="case" id="r03">
+  <div class="muted">r03 · ricardo-carvalho · linkedin, x · post</div>
+  <div class="brief"><strong>What MCP is, in plain words</strong><br>Explain the Model Context Protocol for non-engineers using the parliament server as the example: the assistant calls tools instead of guessing. One concrete question it can answer. X version as a short thread.</div>
+  <div class="pair">
+    <div class="draft"><h3>A</h3># What MCP is, in plain words — 2027-01-19
+Client: ricardo-carvalho · Networks: LinkedIn, X · Format: post
+
+## LinkedIn
+Most people use AI assistants as if they were very well-read friends: you ask, they answer from memory. Sometimes the memory is wrong.
+
+MCP, the Model Context Protocol, is a simple fix for that. It is a standard way to give an assistant tools it can call, so it looks things up instead of guessing.
+
+A concrete example. I built an MCP server for the Portuguese Parliament&#x27;s open data. It gives the assistant a few tools: search legislative initiatives, read the votes, compare how parties voted.
+
+So when you ask &quot;How did each party vote on this housing bill?&quot;, the assistant does not improvise. It calls the search tool, finds the initiative, reads the official vote record and answers with the source.
+
+For non-engineers, this is the part that matters:
+- the answer comes from the data, not from the model&#x27;s memory
+- you can check where it came from
+- the same assistant can connect to other sources the same way
+
+You do not need to understand the protocol to benefit from it. You only need to ask: is my assistant looking it up, or making it up?
+
+The code is open, link in the first comment.
+
+#MCP #AI #OpenData #LLM
+
+_Notes: Link to the pt-parliament-mcp repository in the first comment [TO CONFIRM: URL]. The housing-bill question is an example of the kind of question the server answers; [TO CONFIRM: pick a specific initiative if you want to name one]._
+
+**Canva brief**
+- Format &amp; size: LinkedIn 1080x1350
+- Layout: Top: headline; middle: simple flow &#x27;Question -&gt; Assistant -&gt; Tool -&gt; Official data -&gt; Answer with source&#x27;; bottom: subline
+- Text on image (exact): Tools, not guesses / What MCP means for AI assistants
+- Colors (hex) &amp; fonts: #1F3A5F, #F5F3EE, #E07A5F, #2B2B2B; Inter Bold for headlines, Inter Regular for body
+- Image direction: Flat diagram with arrows, parliament-neutral icon (document/vote), no photos
+- Logo placement: No logo; small name &#x27;Ricardo Carvalho&#x27; bottom-left [TO CONFIRM: brand assets]
+
+## X
+**1/4**
+1/4 What is MCP (Model Context Protocol), in plain words? A standard way for an AI assistant to use tools, instead of guessing an answer from memory.
+
+**2/4**
+2/4 Example: I built an MCP server for the Portuguese Parliament&#x27;s open data. It gives the assistant tools to search initiatives, read votes and compare how parties voted.
+
+**3/4**
+3/4 Ask &quot;How did each party vote on this housing bill?&quot; and the assistant calls the tool, gets the official record and answers with the source. No guessing.
+
+**4/4**
+4/4 That is the whole idea: connect the assistant to real data through tools it can call. The code is open: [link]
+
+
+_Notes: Replace [link] with the repository URL [TO CONFIRM: URL]._
+
+**Canva brief**
+- Format &amp; size: X 1600x900
+- Layout: Same flow diagram as LinkedIn, horizontal, attached to post 1
+- Text on image (exact): Tools, not guesses
+- Colors (hex) &amp; fonts: #1F3A5F, #F5F3EE, #E07A5F, #2B2B2B; Inter Bold for headlines, Inter Regular for body
+- Image direction: Flat diagram, no photos
+- Logo placement: No logo; small name &#x27;Ricardo Carvalho&#x27; bottom-left [TO CONFIRM: brand assets]
+
+## Alternatives
+- Is your AI assistant looking it up, or making it up?
+- MCP explained without the jargon, using the Portuguese Parliament as the example.
+</div>
+    <div class="draft"><h3>B</h3># What MCP is, in plain words — 2027-01-19
+Client: ricardo-carvalho · Networks: LinkedIn, X · Format: post
+
+## LinkedIn
+An AI assistant that looks things up instead of guessing. That is what MCP is for.
+
+MCP stands for Model Context Protocol. In plain words: it is a standard way to give an assistant a set of tools it can call.
+
+Without tools, an assistant answers from memory. It can sound right and still be wrong, and you cannot see where the answer came from.
+
+With an MCP server, it can ask a real data source and show what it found.
+
+My example is pt-parliament-mcp, a server over the Portuguese Parliament&#x27;s open data. It gives the assistant tools to search initiatives, read their details and see how parties voted.
+
+So you can ask: &quot;How did each party vote on this housing initiative?&quot; The assistant calls the search tool, then the votes tool, and answers with the initiative ID it used.
+
+You can check every answer against the source.
+
+The limit: the assistant is only as good as the tools and data behind it. If the search misses the right initiative, the answer will be wrong too, which is why the server has its own evaluation.
+
+Code and evaluation in the first comment. Which data source would you want an assistant to look up rather than guess?
+
+#MCP #OpenData #LLMAgents
+
+_Notes: Link in first comment: https://github.com/91rdcarvalho/pt-parliament-mcp [TO CONFIRM: repo URL]. Example question is illustrative; keep it neutral, no party is judged._
+
+**Canva brief**
+- Format &amp; size: LinkedIn single image, 1080x1350 (4:5)
+- Layout: Pipeline card: four boxes left to right (Your question &gt; Assistant &gt; MCP tools &gt; Parliament open data), navy arrow returning with &#x27;answer + source&#x27;. Headline above.
+- Text on image (exact): Headline: The assistant looks it up
+- Colors (hex) &amp; fonts: #1F3A5F, #E9EEF4, #FBFAF7, #1C1917, #E7E3DC; Headline: Source Serif Pro SemiBold; body: Inter; numbers and labels: JetBrains Mono
+- Image direction: Small clean diagram on Paper background, thin grey borders. No robots or brain imagery.
+- Logo placement: Node-graph mark, small, bottom-left
+
+## X
+**1/4**
+1/4 MCP (Model Context Protocol), in plain words: a standard way to give an AI assistant tools it can call, so it looks things up instead of guessing.
+
+**2/4**
+2/4 Example: pt-parliament-mcp, a server over the Portuguese Parliament&#x27;s open data. Its tools search initiatives, read their details and return the votes.
+
+**3/4**
+3/4 Ask &quot;How did each party vote on this housing initiative?&quot; The assistant calls search, then votes, and answers with the initiative ID it used. You can check it.
+
+**4/4**
+4/4 The limit: it is only as good as the tools behind it. That is why the server has its own evaluation. Code: https://github.com/91rdcarvalho/pt-parliament-mcp #MCP
+
+
+_Notes: [TO CONFIRM: repo URL]. Attach image to post 1._
+
+**Canva brief**
+- Format &amp; size: X image, 1600x900
+- Layout: Same pipeline card as LinkedIn, horizontal: four boxes left to right, attached to post 1.
+- Text on image (exact): Headline: The assistant looks it up
+- Colors (hex) &amp; fonts: #1F3A5F, #E9EEF4, #FBFAF7, #1C1917, #E7E3DC; Headline: Source Serif Pro SemiBold; body: Inter; numbers and labels: JetBrains Mono
+- Image direction: Clean diagram, Paper background, no stock imagery.
+- Logo placement: Node-graph mark, small, bottom-left
+
+## Alternatives
+- What if an assistant had to show where its answer came from?
+- MCP, explained without jargon, with one real example.
+</div>
+  </div>
+  <div class="choice">
+    <strong>Which would you rather post for this client?</strong>
+    <label><input type="radio" name="r03" value="A"> A</label>
+    <label><input type="radio" name="r03" value="B"> B</label>
+    <label><input type="radio" name="r03" value="tie"> About the same</label>
+    <label><input type="radio" name="r03" value="both_bad"> Both unusable</label>
+  </div>
+  <textarea data-id="r03" rows="1" placeholder="Optional note: why?"></textarea>
+</section>
+<section class="case" id="r04">
+  <div class="muted">r04 · ricardo-carvalho · linkedin · post</div>
+  <div class="brief"><strong>Lesson from a failed embedding model</strong><br>With a fast static embedding model, hybrid search was no better than keyword search; only a retrieval-trained transformer (multilingual E5) helped, at 45 minutes of indexing instead of one. Lesson: measure before choosing a model.</div>
+  <div class="pair">
+    <div class="draft"><h3>A</h3># Lesson from a failed embedding model — 2027-01-22
+Client: ricardo-carvalho · Networks: LinkedIn · Format: post
+
+## LinkedIn
+I picked an embedding model because it was fast. The evaluation told me it was useless.
+
+The setup: a search system over Portuguese parliamentary documents. I wanted hybrid search, combining keyword search with embeddings, because that is what usually works best.
+
+With a fast static embedding model, indexing took about one minute. Hybrid search with it was no better than keyword search alone. All that extra machinery, no gain.
+
+Then I tried a retrieval-trained transformer, multilingual E5. Hybrid search finally helped. The cost: about 45 minutes of indexing instead of one.
+
+Two lessons:
+
+1. &quot;Embeddings help&quot; is not a property of embeddings in general. It depends on the model, the language and the documents.
+2. The only way I found out was by measuring. Without a test set, I would have shipped the fast model and assumed hybrid search was doing its job.
+
+Measure before choosing a model. Speed is easy to see; usefulness has to be tested.
+
+Have you had a model that looked good on paper and did nothing on your data?
+
+#RAG #Embeddings #InformationRetrieval #AIEvaluation
+
+_Notes: [TO CONFIRM: share the actual metric values for both models if you want to add them]._
+
+**Canva brief**
+- Format &amp; size: LinkedIn 1200x627
+- Layout: Two columns compared: &#x27;Fast static model: ~1 min, no gain&#x27; vs &#x27;Multilingual E5: ~45 min, real gain&#x27;; headline above
+- Text on image (exact): Measure before you choose a model
+- Colors (hex) &amp; fonts: #1F3A5F, #F5F3EE, #E07A5F, #2B2B2B; Inter Bold for headlines, Inter Regular for body
+- Image direction: Simple side-by-side comparison card, no charts with invented numbers, no photos
+- Logo placement: No logo; small name &#x27;Ricardo Carvalho&#x27; bottom-left [TO CONFIRM: brand assets]
+
+## Alternatives
+- Fast embeddings, zero gain. A lesson in measuring first.
+- One minute of indexing or 45? The answer came from the evaluation, not the benchmark tables.
+</div>
+    <div class="draft"><h3>B</h3># Lesson from a failed embedding model — 2027-01-22
+Client: ricardo-carvalho · Networks: LinkedIn · Format: post
+
+## LinkedIn
+I added embeddings to keyword search and nothing improved. The model was the problem.
+
+For pt-parliament-mcp I wanted hybrid search: keywords for names and numbers, embeddings for paraphrases.
+
+First attempt: a fast static embedding model. Indexing took about a minute. On my test questions, hybrid search was no better than keyword search alone.
+
+It would have been easy to conclude that hybrid search does not help here.
+
+Second attempt: a transformer trained for retrieval, multilingual E5. This time hybrid search did beat keywords. [TO CONFIRM: figures, e.g. share of the 104 questions found in the top 10, with and without E5]
+
+The cost: indexing went from one minute to 45 minutes.
+
+The lesson is not &quot;always use the bigger model&quot;. It is: measure before choosing. A fixed question set told me which trade-off was worth it, and that the cheap model was not doing the job.
+
+What I&#x27;d do next: test a few more retrieval-trained models to see if one is faster with the same result.
+
+Code and evaluation in the first comment. Have you seen a component look useless until you swapped the model?
+
+#RAG #Embeddings #InformationRetrieval
+
+_Notes: Link in first comment: https://github.com/91rdcarvalho/pt-parliament-mcp [TO CONFIRM: repo URL]. [TO CONFIRM: name of the static embedding model; recall figures for each configuration.]_
+
+**Canva brief**
+- Format &amp; size: LinkedIn single image, 1080x1350 (4:5)
+- Layout: Two result cards side by side: left &#x27;Static model&#x27; with indexing time ~1 min and &#x27;no gain over keywords&#x27;; right &#x27;Multilingual E5&#x27; with 45 min and the gain. Headline above, caption with n below.
+- Text on image (exact): Headline: Same method, different model / Caption: 1 min vs 45 min indexing
+- Colors (hex) &amp; fonts: #1F3A5F, #E9EEF4, #FBFAF7, #1C1917, #E7E3DC; Headline: Source Serif Pro SemiBold; body: Inter; numbers and labels: JetBrains Mono
+- Image direction: Result-card style, numbers in JetBrains Mono, Paper background, thin grey borders.
+- Logo placement: Node-graph mark, small, bottom-left
+
+## Alternatives
+- Hybrid search was no better than keywords. Then I changed one thing.
+- One minute or 45 minutes of indexing? The test questions decided.
+</div>
+  </div>
+  <div class="choice">
+    <strong>Which would you rather post for this client?</strong>
+    <label><input type="radio" name="r04" value="A"> A</label>
+    <label><input type="radio" name="r04" value="B"> B</label>
+    <label><input type="radio" name="r04" value="tie"> About the same</label>
+    <label><input type="radio" name="r04" value="both_bad"> Both unusable</label>
+  </div>
+  <textarea data-id="r04" rows="1" placeholder="Optional note: why?"></textarea>
+</section>
+<section class="case" id="r05">
+  <div class="muted">r05 · ricardo-carvalho · linkedin · post</div>
+  <div class="brief"><strong>Dados abertos do Parlamento</strong><br>Post in Portuguese (PT-PT) for a Portuguese audience: the parliament&#x27;s open data can now be queried by an AI assistant with sources. Mention that PS and PSD agreed on 37% of contested votes since 2020. Invite people to try the code.</div>
+  <div class="pair">
+    <div class="draft"><h3>A</h3># Dados abertos do Parlamento — 2027-01-26
+Client: ricardo-carvalho · Networks: LinkedIn · Format: post
+
+## LinkedIn
+E se pudesse perguntar a um assistente de IA como votou cada partido, e ver a fonte da resposta?
+
+Os dados abertos da Assembleia da República já permitem isso.
+
+Construí o pt-parliament-mcp, um servidor MCP sobre esses dados. O assistente não responde de memória: pesquisa as iniciativas, lê os detalhes e consulta as votações. Cada resposta indica a iniciativa usada, para que possa ser verificada.
+
+Um exemplo do que se pode perguntar: com que frequência dois partidos votam da mesma forma?
+
+Resposta dos dados: desde 2020, PS e PSD votaram no mesmo sentido em 37% das votações disputadas. [TO CONFIRM: definição de &quot;votação disputada&quot; e fase de votação usada]
+
+É um número, não uma opinião. Os dados são apresentados tal como estão, sem avaliar partidos.
+
+O que ainda não está resolvido: a pesquisa nem sempre encontra a iniciativa certa à primeira, e por isso o projeto tem a sua própria avaliação.
+
+O código está no primeiro comentário. Experimente e diga-me que pergunta faria ao Parlamento.
+
+#DadosAbertos #Parlamento #MCP
+
+_Notes: Link no primeiro comentário: https://github.com/91rdcarvalho/pt-parliament-mcp [TO CONFIRM: URL do repositório]. [TO CONFIRM: definição de &#x27;votações disputadas&#x27;, fase de votação e data dos dados.] Tom neutro: não comentar o resultado politicamente._
+
+**Canva brief**
+- Format &amp; size: LinkedIn single image, 1080x1350 (4:5)
+- Layout: Result card: big number in JetBrains Mono, one line below in Source Serif Pro, small caption with period and definition.
+- Text on image (exact): Número: 37% / Linha: PS e PSD votaram no mesmo sentido / Legenda: votações disputadas desde 2020
+- Colors (hex) &amp; fonts: #1F3A5F, #FBFAF7, #1C1917, #E7E3DC; Headline: Source Serif Pro SemiBold; body: Inter; numbers and labels: JetBrains Mono
+- Image direction: Result card only, Paper background, navy number, thin grey border. No party logos or colours, no photos of the Parliament building.
+- Logo placement: Node-graph mark, small, bottom-left
+
+## Alternatives
+- Desde 2020, PS e PSD votaram no mesmo sentido em 37% das votações disputadas. Como sei isto?
+- Os dados abertos do Parlamento podem agora ser consultados por um assistente de IA, com fontes.
+</div>
+    <div class="draft"><h3>B</h3># Dados abertos do Parlamento — 2027-01-26
+Client: ricardo-carvalho · Networks: LinkedIn · Format: post
+
+## LinkedIn
+E se pudesse perguntar a um assistente de IA como votaram os partidos, e ele respondesse com a fonte?
+
+Os dados abertos da Assembleia da República são públicos há anos, mas pouca gente os consegue usar. Estão em ficheiros grandes, com uma estrutura pouco amigável.
+
+Construí uma ligação entre esses dados e um assistente de IA. Agora é possível perguntar, em português corrente, sobre iniciativas legislativas e votações. O assistente não inventa: consulta os dados oficiais e indica de onde vem cada resposta.
+
+Um exemplo do que dá para ver: desde 2020, PS e PSD estiveram de acordo em 37% das votações disputadas.
+
+É um número que convida a mais perguntas, e é precisamente essa a ideia. Os dados são de todos; deviam ser fáceis de consultar por todos.
+
+O código é aberto. Experimente, faça as suas perguntas e diga-me o que encontrou ou o que falta.
+
+Link nos comentários.
+
+#DadosAbertos #Parlamento #InteligenciaArtificial #Portugal
+
+_Notes: Link para o repositório no primeiro comentário [TO CONFIRM: URL]. [TO CONFIRM: definição de &#x27;votações disputadas&#x27; e fase de votação usada no cálculo, para responder a comentários]._
+
+**Canva brief**
+- Format &amp; size: LinkedIn 1080x1350
+- Layout: Número grande &#x27;37%&#x27; ao centro; título por cima; legenda curta por baixo
+- Text on image (exact): 37% / PS e PSD de acordo nas votações disputadas desde 2020
+- Colors (hex) &amp; fonts: #1F3A5F, #F5F3EE, #E07A5F, #2B2B2B; Inter Bold for headlines, Inter Regular for body
+- Image direction: Tipografia forte, sem fotografias de políticos nem logótipos partidários; fundo creme, número em azul-marinho
+- Logo placement: No logo; small name &#x27;Ricardo Carvalho&#x27; bottom-left [TO CONFIRM: brand assets]
+
+## Alternatives
+- PS e PSD de acordo em 37% das votações disputadas desde 2020. E agora qualquer pessoa pode verificar.
+- Os dados do Parlamento sempre foram abertos. Agora também são fáceis de perguntar.
+</div>
+  </div>
+  <div class="choice">
+    <strong>Which would you rather post for this client?</strong>
+    <label><input type="radio" name="r05" value="A"> A</label>
+    <label><input type="radio" name="r05" value="B"> B</label>
+    <label><input type="radio" name="r05" value="tie"> About the same</label>
+    <label><input type="radio" name="r05" value="both_bad"> Both unusable</label>
+  </div>
+  <textarea data-id="r05" rows="1" placeholder="Optional note: why?"></textarea>
+</section>
+<section class="case" id="r06">
+  <div class="muted">r06 · ricardo-carvalho · linkedin · post</div>
+  <div class="brief"><strong>From music production to AI research</strong><br>Personal story post: BA in Music Production (ESMAE), master&#x27;s in marketing in Buenos Aires, MSc in Official Statistics, now a PhD in AI at FEUP. What carried over: testing things until they sound right. Keep it short and not self-congratulatory.</div>
+  <div class="pair">
+    <div class="draft"><h3>A</h3># From music production to AI research — 2027-01-29
+Client: ricardo-carvalho · Networks: LinkedIn · Format: post
+
+## LinkedIn
+I started out mixing records. Now I test AI systems. The habit is the same.
+
+My first degree was a BA in Music Production at ESMAE. Then a master&#x27;s in marketing in Buenos Aires. Then an MSc in Official Statistics. Now a PhD in AI at FEUP.
+
+It does not look like a straight line, and it was not planned as one.
+
+But one thing carried over from the studio. You do not trust a mix because it sounded good once. You play it on different speakers, at different volumes, and you change one thing at a time.
+
+That is close to how I work on LLM systems now. A demo that answers one question well is a mix heard on one pair of headphones. A fixed set of test questions, run again after every change, is the speakers in the car, the kitchen and the club.
+
+Statistics gave me the words for it: samples, intervals, error. Music gave me the patience to keep listening.
+
+I am still learning the engineering side, and I try to say so.
+
+My write-ups are on my site, link in the first comment. What did you bring from an earlier career that still shapes how you work?
+
+#OfficialStatistics #LLMEvaluation
+
+_Notes: Link in first comment: https://91rdcarvalho.github.io. [TO CONFIRM: years of each degree, if they are to be added; name of the Buenos Aires institution if wanted.]_
+
+**Canva brief**
+- Format &amp; size: LinkedIn single image, 1080x1350 (4:5)
+- Layout: Four small boxes left to right as a timeline: Music Production (ESMAE) &gt; Marketing (Buenos Aires) &gt; Official Statistics (MSc) &gt; AI (PhD, FEUP). Headline above.
+- Text on image (exact): Headline: Testing things until they sound right
+- Colors (hex) &amp; fonts: #1F3A5F, #E9EEF4, #FBFAF7, #1C1917, #E7E3DC; Headline: Source Serif Pro SemiBold; body: Inter; numbers and labels: JetBrains Mono
+- Image direction: Simple timeline card, Paper background, thin grey borders. No stock photos of studios or laptops.
+- Logo placement: Node-graph mark, small, bottom-left
+
+## Alternatives
+- A mix that sounds good on one pair of headphones is not finished. Neither is an AI demo.
+- Music, marketing, statistics, AI. What carried over was one habit.
+</div>
+    <div class="draft"><h3>B</h3># From music production to AI research — 2027-01-29
+Client: ricardo-carvalho · Networks: LinkedIn · Format: post
+
+## LinkedIn
+I started out in a recording studio. Now I do a PhD in AI.
+
+The path, briefly:
+- BA in Music Production at ESMAE
+- a master&#x27;s in marketing in Buenos Aires
+- an MSc in Official Statistics
+- now a PhD in AI at FEUP
+
+On paper it looks like a series of turns. From the inside it felt like one habit applied to different material.
+
+In the studio you do not trust the plan. You record, listen, change one thing, listen again. You keep going until it sounds right, and you learn that &quot;sounds right&quot; has to be checked, not assumed.
+
+That is most of what I do now. I build an AI system, test it on real questions, change one thing, test again. The tools changed. The loop did not.
+
+I do not think there is a straight line here, and I am not sure there needs to be. If you came into tech or research from somewhere unexpected, what did you bring with you?
+
+#CareerPaths #AI #PhD #Research
+
+_Notes: Keep tone modest; no extra achievements added. [TO CONFIRM: years for each step if you want a timeline]._
+
+**Canva brief**
+- Format &amp; size: LinkedIn 1080x1350
+- Layout: Split image: left a mixing console fader, right a simple chart/terminal; headline across the middle
+- Text on image (exact): Testing until it sounds right
+- Colors (hex) &amp; fonts: #1F3A5F, #F5F3EE, #E07A5F, #2B2B2B; Inter Bold for headlines, Inter Regular for body
+- Image direction: Personal photo option: [TO CONFIRM: use a real photo of Ricardo in a studio or at work]; otherwise a clean illustration, no stock clichés
+- Logo placement: No logo; small name &#x27;Ricardo Carvalho&#x27; bottom-left [TO CONFIRM: brand assets]
+
+## Alternatives
+- From mixing desks to model evaluation. The habit that carried over.
+- What music production taught me about AI research: listen again.
+</div>
+  </div>
+  <div class="choice">
+    <strong>Which would you rather post for this client?</strong>
+    <label><input type="radio" name="r06" value="A"> A</label>
+    <label><input type="radio" name="r06" value="B"> B</label>
+    <label><input type="radio" name="r06" value="tie"> About the same</label>
+    <label><input type="radio" name="r06" value="both_bad"> Both unusable</label>
+  </div>
+  <textarea data-id="r06" rows="1" placeholder="Optional note: why?"></textarea>
+</section>
+<section class="case" id="r07">
+  <div class="muted">r07 · ricardo-carvalho · linkedin · post</div>
+  <div class="brief"><strong>Talk at a meetup</strong><br>Announce a talk about evaluating RAG systems at a Porto meetup. Date, venue and registration link not decided yet.</div>
+  <div class="pair">
+    <div class="draft"><h3>A</h3># Talk at a meetup — 2027-02-02
+Client: ricardo-carvalho · Networks: LinkedIn · Format: post
+
+## LinkedIn
+I am giving a talk in Porto about evaluating RAG systems.
+
+RAG, retrieval-augmented generation, is how many AI assistants answer questions from documents. The hard part is not building one. It is knowing whether it works.
+
+In the talk I will cover:
+- how to build a test set from your own documents in an afternoon
+- why paraphrase questions and fact questions fail differently
+- which metrics to use, and why one number is not enough
+- how to tell a real improvement from noise
+
+It is practical and based on a real project with Portuguese parliamentary data, including the parts that did not work.
+
+Meetup: [TO CONFIRM: meetup name]
+Date: [TO CONFIRM: date and time]
+Venue: [TO CONFIRM: venue, Porto]
+Registration: link in the first comment
+
+If you are building with RAG, or about to, come along. And if there is a question you would like me to answer in the talk, leave it below.
+
+#RAG #AIEvaluation #Porto #Meetup #MachineLearning
+
+_Notes: Do not publish until date, venue, meetup name and registration link are confirmed. Registration link in first comment [TO CONFIRM: URL]. Talk outline is based on the RAG evaluation work; [TO CONFIRM: final talk title and contents]._
+
+**Canva brief**
+- Format &amp; size: LinkedIn 1200x627
+- Layout: Headline top-left; event details block bottom-left; abstract retrieval icon right
+- Text on image (exact): Evaluating RAG systems / Porto / [TO CONFIRM: date]
+- Colors (hex) &amp; fonts: #1F3A5F, #F5F3EE, #E07A5F, #2B2B2B; Inter Bold for headlines, Inter Regular for body
+- Image direction: Flat graphic, no venue photo until venue is confirmed
+- Logo placement: No logo; small name &#x27;Ricardo Carvalho&#x27; bottom-left [TO CONFIRM: brand assets]
+
+## Alternatives
+- Building a RAG system is the easy part. Talk in Porto on the hard part.
+- How do you know your RAG system works? Come to Porto and let&#x27;s talk about it.
+</div>
+    <div class="draft"><h3>B</h3># Talk at a meetup — 2027-02-02
+Client: ricardo-carvalho · Networks: LinkedIn · Format: post
+
+## LinkedIn
+How do you know your RAG system finds the right document? I will talk about that in Porto.
+
+I am giving a talk on evaluating RAG systems at [TO CONFIRM: meetup name], on [TO CONFIRM: date], at [TO CONFIRM: venue].
+
+It is a practical talk, based on what I did for pt-parliament-mcp, an MCP server over Portuguese Parliament open data.
+
+What I will cover:
+- writing test questions from sampled documents
+- paraphrase questions versus specific-fact questions
+- Recall@k and MRR, and what they miss
+- bootstrap intervals and paired comparisons between methods
+- what did not work, and the limits of the evaluation
+
+No product pitch. You should leave with a method you can run on your own system in an afternoon.
+
+If you build or buy RAG systems, I would like to hear what you struggle to measure. Bring the questions.
+
+Registration link in the first comment. What would you want a talk on RAG evaluation to answer?
+
+#RAG #Evaluation #Porto
+
+_Notes: Do not publish until date, venue, meetup name and registration link are confirmed. [TO CONFIRM: meetup name, date, venue, registration link]. Registration link in first comment._
+
+**Canva brief**
+- Format &amp; size: LinkedIn single image, 1080x1350 (4:5)
+- Layout: Event card: headline at top, three lines in JetBrains Mono below (date, venue, city), small caption at bottom.
+- Text on image (exact): Headline: Evaluating RAG systems / Details: [TO CONFIRM: date] · [TO CONFIRM: venue] · Porto
+- Colors (hex) &amp; fonts: #1F3A5F, #E9EEF4, #FBFAF7, #1C1917, #E7E3DC; Headline: Source Serif Pro SemiBold; body: Inter; numbers and labels: JetBrains Mono
+- Image direction: Clean text card, Paper background, navy headline, thin grey border. Optional small pipeline diagram. No stock photos.
+- Logo placement: Node-graph mark, small, bottom-left
+
+## Alternatives
+- A practical talk on RAG evaluation in Porto. No pitch, just the method.
+- Most RAG demos show one good answer. In Porto I will talk about measuring the rest.
+</div>
+  </div>
+  <div class="choice">
+    <strong>Which would you rather post for this client?</strong>
+    <label><input type="radio" name="r07" value="A"> A</label>
+    <label><input type="radio" name="r07" value="B"> B</label>
+    <label><input type="radio" name="r07" value="tie"> About the same</label>
+    <label><input type="radio" name="r07" value="both_bad"> Both unusable</label>
+  </div>
+  <textarea data-id="r07" rows="1" placeholder="Optional note: why?"></textarea>
+</section>
+<section class="case" id="r08">
+  <div class="muted">r08 · ricardo-carvalho · linkedin · post</div>
+  <div class="brief"><strong>Why I report confidence intervals</strong><br>Short opinion post: AI evaluations with 30 test questions often report differences that are noise. Going from 30 to 104 questions turned an unclear result into a clear one. Encourage people to report intervals.</div>
+  <div class="pair">
+    <div class="draft"><h3>A</h3># Why I report confidence intervals — 2027-02-05
+Client: ricardo-carvalho · Networks: LinkedIn · Format: post
+
+## LinkedIn
+Your new method scored 4 points higher on 30 test questions. That may be noise.
+
+Many AI evaluations I read compare methods on a few dozen questions and report a single number for each. The difference looks real. Often it is inside the margin of error.
+
+I ran into this myself. With 30 questions, the comparison between two retrieval methods was unclear: the intervals overlapped and I could not say which was better.
+
+So I wrote more questions. With 104, the result became clear. The better method found the right document in the top 10 for 85% of questions, 95% interval 77 to 91.
+
+Nothing about the methods changed. Only the amount of evidence did.
+
+Reporting an interval costs very little. A bootstrap over your test questions takes a few lines of code. It tells the reader, and you, how much to trust the difference.
+
+My suggestion: next time you share an evaluation, add the interval and the number of questions. If the intervals overlap, say so.
+
+Code and evaluation in the first comment. Do you report intervals in your evaluations? If not, what stops you?
+
+#Evaluation #Statistics #RAG
+
+_Notes: Link in first comment: https://github.com/91rdcarvalho/pt-parliament-mcp [TO CONFIRM: repo URL]. The &#x27;4 points on 30 questions&#x27; in the hook is a hypothetical example; [TO CONFIRM: the actual 30-question figures if you prefer to use them]._
+
+**Canva brief**
+- Format &amp; size: LinkedIn single image, 1080x1350 (4:5)
+- Layout: Result card: big number in JetBrains Mono, one line in Source Serif Pro, caption with n and interval. Optional small interval bar below.
+- Text on image (exact): Number: 85% / Line: right document in the top 10 / Caption: n = 104, 95% interval 77–91
+- Colors (hex) &amp; fonts: #1F3A5F, #E9EEF4, #FBFAF7, #1C1917, #E7E3DC; Headline: Source Serif Pro SemiBold; body: Inter; numbers and labels: JetBrains Mono
+- Image direction: Result card with a thin horizontal interval bar, Paper background, navy marks, thin grey border.
+- Logo placement: Node-graph mark, small, bottom-left
+
+## Alternatives
+- With 30 test questions I could not tell two methods apart. With 104 I could.
+- If you report an AI evaluation without an interval, you are reporting part of the result.
+</div>
+    <div class="draft"><h3>B</h3># Why I report confidence intervals — 2027-02-05
+Client: ricardo-carvalho · Networks: LinkedIn · Format: post
+
+## LinkedIn
+Many AI evaluations I read are reporting noise.
+
+The typical setup: 30 test questions, two methods, one scores a few points higher. A clear winner, apparently.
+
+With 30 questions, one or two answers going the other way changes the ranking. That difference can easily be within what you would get by chance.
+
+I ran into this myself. With 30 questions, the comparison between two retrieval methods was unclear: the intervals overlapped and I could not honestly say which was better. Going to 104 questions turned it into a clear result.
+
+The fix is cheap:
+- report a confidence interval next to every score (bootstrap is enough)
+- compare methods on the same questions, as a paired comparison
+- if the intervals overlap a lot, say so, or write more questions
+
+An interval is not a weakness in your results. It tells the reader how much to trust them.
+
+Next time you share an evaluation, add the interval. If it looks unimpressive, that is useful information too.
+
+#AIEvaluation #Statistics #MachineLearning #LLM
+
+_Notes: [TO CONFIRM: add your real scores and intervals for n=30 and n=104 if you want to show them]. Design bars are schematic, no real values shown._
+
+**Canva brief**
+- Format &amp; size: LinkedIn 1080x1350
+- Layout: Two horizontal interval bars: top &#x27;n = 30&#x27; wide overlapping bars, bottom &#x27;n = 104&#x27; narrower separated bars; headline above
+- Text on image (exact): 30 questions is not enough / Report the interval
+- Colors (hex) &amp; fonts: #1F3A5F, #F5F3EE, #E07A5F, #2B2B2B; Inter Bold for headlines, Inter Regular for body
+- Image direction: Schematic illustration only, clearly not to scale; no axis numbers
+- Logo placement: No logo; small name &#x27;Ricardo Carvalho&#x27; bottom-left [TO CONFIRM: brand assets]
+
+## Alternatives
+- Your few-point improvement might be noise.
+- Going from 30 to 104 test questions changed my conclusion. Here is why intervals matter.
+</div>
+  </div>
+  <div class="choice">
+    <strong>Which would you rather post for this client?</strong>
+    <label><input type="radio" name="r08" value="A"> A</label>
+    <label><input type="radio" name="r08" value="B"> B</label>
+    <label><input type="radio" name="r08" value="tie"> About the same</label>
+    <label><input type="radio" name="r08" value="both_bad"> Both unusable</label>
+  </div>
+  <textarea data-id="r08" rows="1" placeholder="Optional note: why?"></textarea>
+</section>
+<section class="case" id="r09">
+  <div class="muted">r09 · ricardo-carvalho · x · thread</div>
+  <div class="brief"><strong>Hybrid search in 5 posts</strong><br>Thread explaining hybrid search: keyword search (BM25) is good at names and numbers, embeddings at paraphrases, reciprocal rank fusion merges them. Result: 85% of 104 questions found in the top 10, vs 75% with keywords alone.</div>
+  <div class="pair">
+    <div class="draft"><h3>A</h3># Hybrid search in 5 posts — 2027-02-09
+Client: ricardo-carvalho · Networks: X · Format: thread
+
+## X
+**1/5**
+1/5 Hybrid search, explained in 5 posts. It is how many AI assistants find the right document before answering.
+
+**2/5**
+2/5 Keyword search (BM25) matches the words you typed. It is very good at names, numbers and exact terms. It misses when you phrase things differently.
+
+**3/5**
+3/5 Embeddings match meaning. They find paraphrases (&quot;housing costs&quot; vs &quot;rent prices&quot;) but can blur exact names and numbers.
+
+**4/5**
+4/5 Hybrid search runs both and merges the rankings with reciprocal rank fusion: a document ranked high by either method moves up. Simple, no tuning of scores.
+
+**5/5**
+5/5 Result on my test set: the right document was in the top 10 for 85% of 104 questions, vs 75% with keywords alone. #RAG
+
+
+_Notes: Post 5 figures come from the brief. [TO CONFIRM: add repository link as a reply if desired]._
+
+**Canva brief**
+- Format &amp; size: X 1600x900
+- Layout: Attached to post 1: two lanes (Keywords, Embeddings) merging into one ranked list
+- Text on image (exact): Keywords + meaning = hybrid search
+- Colors (hex) &amp; fonts: #1F3A5F, #F5F3EE, #E07A5F, #2B2B2B; Inter Bold for headlines, Inter Regular for body
+- Image direction: Flat diagram, no photos; optional second image for post 5: two bars labelled 75% and 85%
+- Logo placement: No logo; small name &#x27;Ricardo Carvalho&#x27; bottom-left [TO CONFIRM: brand assets]
+
+## Alternatives
+- Keyword search or embeddings? Use both. Here is how, in 5 posts.
+- Why my search went from 75% to 85% with one change. A thread.
+</div>
+    <div class="draft"><h3>B</h3># Hybrid search in 5 posts — 2027-02-09
+Client: ricardo-carvalho · Networks: X · Format: thread
+
+## X
+**1/5**
+1/5 Hybrid search, in five posts. Why mix keyword search and embeddings, and what it changed on a real test set.
+
+**2/5**
+2/5 Keyword search (BM25) is good at names and numbers. Ask for a law number or a party name and it finds the exact match. It struggles when you use different words from the document.
+
+**3/5**
+3/5 Embeddings are good at paraphrases. They match meaning, not exact words. But they can blur names and numbers that keywords get right.
+
+**4/5**
+4/5 Reciprocal rank fusion merges the two ranked lists. Each document scores by its rank in each list, so what ranks high in either rises to the top. Simple, no tuning of score scales.
+
+**5/5**
+5/5 Result on 104 test questions: right document in the top 10 for 85% with hybrid search, vs 75% with keywords alone. Code and evaluation: https://github.com/91rdcarvalho/pt-parliament-mcp #RAG
+
+
+_Notes: [TO CONFIRM: repo URL; whether the 85% and 75% are from the same 104-question set and if intervals should be added.] Attach image to post 1 or 5._
+
+**Canva brief**
+- Format &amp; size: X image, 1600x900
+- Layout: Result card for post 5, or a three-box pipeline (BM25 + Embeddings &gt; Reciprocal rank fusion &gt; Top 10) for post 1.
+- Text on image (exact): Headline: 85% vs 75% / Caption: top 10, n = 104 questions
+- Colors (hex) &amp; fonts: #1F3A5F, #E9EEF4, #FBFAF7, #1C1917, #E7E3DC; Headline: Source Serif Pro SemiBold; body: Inter; numbers and labels: JetBrains Mono
+- Image direction: Result card, Paper background, navy numbers in JetBrains Mono, thin grey border.
+- Logo placement: Node-graph mark, small, bottom-left
+
+## Alternatives
+- Keywords find names. Embeddings find meaning. Here is how to use both.
+- 85% vs 75%: what hybrid search added on 104 test questions.
+</div>
+  </div>
+  <div class="choice">
+    <strong>Which would you rather post for this client?</strong>
+    <label><input type="radio" name="r09" value="A"> A</label>
+    <label><input type="radio" name="r09" value="B"> B</label>
+    <label><input type="radio" name="r09" value="tie"> About the same</label>
+    <label><input type="radio" name="r09" value="both_bad"> Both unusable</label>
+  </div>
+  <textarea data-id="r09" rows="1" placeholder="Optional note: why?"></textarea>
+</section>
+<section class="case" id="r10">
+  <div class="muted">r10 · ricardo-carvalho · linkedin · post</div>
+  <div class="brief"><strong>This content agent</strong><br>Introduce the open-source social media agent: brand profile, past posts as style references, code checks and a blind pairwise evaluation. Results of the evaluation: [to be added after the run].</div>
+  <div class="pair">
+    <div class="draft"><h3>A</h3># This content agent — 2027-02-12
+Client: ricardo-carvalho · Networks: LinkedIn · Format: post
+
+## LinkedIn
+Can an AI agent write social media posts that sound like a specific person? I built one to find out, and tested it.
+
+It is an open-source social media agent. You give it three things:
+
+1. A brand profile: voice, banned words, colours, fonts.
+2. Past posts, used as style references, not copied.
+3. A request: topic, networks, date.
+
+It returns one piece per network, each with the copy and a design brief for Canva.
+
+The part I cared about most is the evaluation. Two layers:
+
+- Code checks: character limits, hashtag counts, banned words, colours outside the brand.
+- A blind pairwise evaluation: drafts compared side by side without knowing which system wrote them.
+
+Results: [TO CONFIRM: evaluation results after the run, with n and interval].
+
+What I&#x27;d do next: [TO CONFIRM: next step based on the results].
+
+What did not work so well: [TO CONFIRM: main weakness found in the run].
+
+Code and evaluation in the first comment. If you write for a brand, which rule would you check first?
+
+#LLMAgents #Evaluation #OpenSource
+
+_Notes: Do not publish until evaluation results are added. Link in first comment: [TO CONFIRM: GitHub repo URL of the social media agent]._
+
+**Canva brief**
+- Format &amp; size: LinkedIn single image, 1080x1350 (4:5)
+- Layout: Pipeline card: four boxes left to right (Brand profile + past posts &gt; Agent &gt; Code checks &gt; Blind pairwise evaluation). Headline above.
+- Text on image (exact): Headline: A content agent, measured
+- Colors (hex) &amp; fonts: #1F3A5F, #E9EEF4, #FBFAF7, #1C1917, #E7E3DC; Headline: Source Serif Pro SemiBold; body: Inter; numbers and labels: JetBrains Mono
+- Image direction: Clean diagram, Paper background, thin grey borders. No robots, no neon.
+- Logo placement: Node-graph mark, small, bottom-left
+
+## Alternatives
+- I built an agent that writes posts. Then I tested it blind.
+- Code checks and a blind evaluation for an AI content agent.
+</div>
+    <div class="draft"><h3>B</h3># This content agent — 2027-02-12
+Client: ricardo-carvalho · Networks: LinkedIn · Format: post
+
+## LinkedIn
+I built an AI agent that writes social media posts. Then I made it prove it was any good.
+
+It is open source, and the design choices matter more than the model:
+
+Brand profile. Each client has a profile with tone, audience, language and rules. The agent writes to that, not to a generic voice.
+
+Past posts as style references. Instead of describing a style, the agent sees examples of what the client has actually published.
+
+Code checks. Character limits, hashtag counts, image text length, missing facts marked for confirmation. Anything a rule can verify, a rule verifies.
+
+Blind pairwise evaluation. Drafts are compared two at a time without knowing which version wrote them, so preference is not biased by the label.
+
+Results of the evaluation: [TO CONFIRM: results to be added after the run]
+
+What I find most useful is the last part. It is easy to build an agent that produces text. It is harder to show that the text is better than the alternative.
+
+Code in the first comment. Feedback on the evaluation design is very welcome.
+
+#AIAgents #OpenSource #LLM #AIEvaluation
+
+_Notes: Do not publish until evaluation results are added [TO CONFIRM: results]. Repository link in first comment [TO CONFIRM: URL]._
+
+**Canva brief**
+- Format &amp; size: LinkedIn 1080x1350
+- Layout: Four stacked blocks with icons: Brand profile, Style references, Code checks, Blind evaluation; headline on top
+- Text on image (exact): An agent that has to prove itself
+- Colors (hex) &amp; fonts: #1F3A5F, #F5F3EE, #E07A5F, #2B2B2B; Inter Bold for headlines, Inter Regular for body
+- Image direction: Flat icons, no screenshots until results are in
+- Logo placement: No logo; small name &#x27;Ricardo Carvalho&#x27; bottom-left [TO CONFIRM: brand assets]
+
+## Alternatives
+- Building a content agent was easy. Proving it works took more effort.
+- An open-source social media agent, evaluated blind.
+</div>
+  </div>
+  <div class="choice">
+    <strong>Which would you rather post for this client?</strong>
+    <label><input type="radio" name="r10" value="A"> A</label>
+    <label><input type="radio" name="r10" value="B"> B</label>
+    <label><input type="radio" name="r10" value="tie"> About the same</label>
+    <label><input type="radio" name="r10" value="both_bad"> Both unusable</label>
+  </div>
+  <textarea data-id="r10" rows="1" placeholder="Optional note: why?"></textarea>
+</section>
+<section class="case" id="g01">
+  <div class="muted">g01 · oficina-gaivota · instagram, facebook · post</div>
+  <div class="brief"><strong>Jam de janeiro</strong><br>Primeira jam do ano, sexta 9 de janeiro às 21h, na Oficina. Entrada livre. Tema: músicas que queremos aprender este ano.</div>
+  <div class="pair">
+    <div class="draft"><h3>A</h3># Jam de janeiro — 2027-01-05
+Client: oficina-gaivota · Networks: Instagram, Facebook · Format: post
+
+## Instagram
+Que música queres aprender em 2027? 🎶
+
+A primeira jam do ano é na Oficina e o tema somos nós: as músicas que queremos aprender este ano.
+
+📅 Sexta, 9 de janeiro [TO CONFIRM: 9/1/2027 calha a um sábado]
+🕘 21h
+📍 Oficina Gaivota
+🎟️ Entrada livre
+
+Traz o instrumento, a voz ou só a vontade. Começamos o ano a tocar juntos.
+
+Guarda este post e partilha com quem tem de lá estar.
+
+#OficinaGaivota #Jam #JamSession #MúsicaAoVivo #MúsicaComunitária #TocarJuntos #Janeiro #EntradaLivre
+
+_Notes: [TO CONFIRM: 9 de janeiro de 2027 é sábado, não sexta; confirmar dia e corrigir copy e imagem.] [TO CONFIRM: cores e tipografia da marca; usadas cores neutras provisórias]_
+
+**Canva brief**
+- Format &amp; size: Instagram feed, 1080x1350
+- Layout: Fundo escuro com título grande ao centro; faixa inferior com data, hora e &#x27;Entrada livre&#x27;.
+- Text on image (exact): Primeira jam do ano / Sexta, 9 jan · 21h / Entrada livre
+- Colors (hex) &amp; fonts: #1E2A38, #F2B134, #F7F3EA; Títulos: sans-serif condensada a negrito (ex.: Bebas Neue); texto: sans-serif simples (ex.: Inter). [TO CONFIRM: tipografia da marca]
+- Image direction: Foto real de uma jam anterior na Oficina, ambiente quente, instrumentos em primeiro plano. Sem rostos de menores sem autorização.
+- Logo placement: Logótipo da Oficina Gaivota no canto inferior direito, pequeno, sobre área limpa.
+
+## Facebook
+Vamos começar 2027 a tocar? 🎸
+
+A primeira jam do ano é na Oficina, na sexta, 9 de janeiro [TO CONFIRM: 9/1/2027 calha a um sábado], às 21h. Entrada livre.
+
+O tema desta vez: as músicas que queremos aprender este ano. Traz o teu instrumento, a tua voz ou apenas a tua lista de desejos.
+
+E já agora: qual é a música que queres aprender em 2027? Deixa-a nos comentários e pode ser que a toquemos juntos!
+
+_Notes: [TO CONFIRM: 9 de janeiro de 2027 é sábado, não sexta.] Opcional: criar evento no Facebook e ligar ao post. [TO CONFIRM: cores e tipografia da marca; usadas cores neutras provisórias]_
+
+**Canva brief**
+- Format &amp; size: Facebook, 1080x1350
+- Layout: Igual ao Instagram, adaptado: título no topo, foto da jam ao centro, data e hora em rodapé.
+- Text on image (exact): Primeira jam do ano / Sexta, 9 jan · 21h / Entrada livre
+- Colors (hex) &amp; fonts: #1E2A38, #F2B134, #F7F3EA; Títulos: sans-serif condensada a negrito (ex.: Bebas Neue); texto: sans-serif simples (ex.: Inter). [TO CONFIRM: tipografia da marca]
+- Image direction: Foto real de uma jam anterior na Oficina, ambiente descontraído.
+- Logo placement: Logótipo da Oficina Gaivota no canto inferior direito, pequeno, sobre área limpa.
+
+## Alternatives
+- 2027 começa com uma jam. E tu escolhes a música.
+- Tens uma música que queres mesmo aprender este ano?
+- Entrada livre, instrumentos na mão: a primeira jam do ano está aí.
+</div>
+    <div class="draft"><h3>B</h3># Jam de janeiro — 2027-01-05
+Client: oficina-gaivota · Networks: Instagram, Facebook, X · Format: post
+
+## Instagram
+Que música queres aprender este ano? 🎶
+
+Primeira jam de 2027 na Oficina.
+Sexta, 9 de janeiro, às 21h00
+Na Oficina Gaivota, em Campanhã
+
+O tema é teu: traz a música que queres aprender este ano e tocamos juntos.
+Não precisas de saber tocar. Traz o teu instrumento (ou usa um dos nossos).
+Entrada livre.
+
+Guarda este post e partilha com quem vem contigo.
+
+Até já, na Oficina 🐦
+
+#OficinaGaivota #Campanhã #Porto #MúsicaNoBairro #JamSession
+
+_Notes: [TO CONFIRM: o brief diz &#x27;sexta 9 de janeiro&#x27;, mas 9/01/2027 calha a um sábado. Confirmar dia e data antes de publicar.] [TO CONFIRM: morada completa da Oficina, se se quiser incluir.]_
+
+**Canva brief**
+- Format &amp; size: Instagram feed 1080x1350
+- Layout: Template &#x27;Cartaz da jam&#x27;: fundo areia, título grande a laranja tijolo no topo, data e hora a azul Douro em baixo; faixa de foto real da última jam ao centro.
+- Text on image (exact): Primeira jam do ano / Sexta, 9 jan · 21h00 · Entrada livre
+- Colors (hex) &amp; fonts: #F3E9D2, #E4572E, #1D4E89, #1A1A1A; Títulos: Archivo Black; texto: Work Sans
+- Image direction: Fotografia real de uma jam na Oficina: mãos em guitarras e baquetas, luz quente. Sem palco grande nem estética de festival. Sem rostos de menores sem autorização.
+- Logo placement: Gaivota em linha simples, pequena, no canto superior esquerdo (branca sobre foto/azul, azul sobre fundo claro)
+
+## Facebook
+A primeira jam do ano está aí! 🎶
+Sexta-feira, 9 de janeiro, às 21h00, na Oficina Gaivota, em Campanhã. Entrada livre.
+
+Este mês o tema são as músicas que queremos aprender em 2027. Pais, vizinhos, curiosos: venham ouvir ou tocar, não é preciso saber.
+
+E vocês? Que música gostavam de aprender este ano? Deixem nos comentários 👇
+
+Até já, na Oficina 🐦
+#OficinaGaivota #Campanhã
+
+_Notes: [TO CONFIRM: o brief diz &#x27;sexta 9 de janeiro&#x27;, mas 9/01/2027 calha a um sábado. Confirmar dia e data antes de publicar.] [TO CONFIRM: morada completa da Oficina, se se quiser incluir.] Link opcional: oficinagaivota.example_
+
+**Canva brief**
+- Format &amp; size: Facebook 1080x1350
+- Layout: Template &#x27;Cartaz da jam&#x27;: fundo areia, título laranja tijolo, data a azul Douro, foto de grupo a tocar.
+- Text on image (exact): Primeira jam do ano / 9 jan · 21h00 · Entrada livre
+- Colors (hex) &amp; fonts: #F3E9D2, #E4572E, #1D4E89, #1A1A1A; Títulos: Archivo Black; texto: Work Sans
+- Image direction: Foto real de vizinhos e famílias numa jam anterior, luz quente, ambiente pequeno e próximo. Só pessoas com autorização.
+- Logo placement: Gaivota em linha simples, pequena, no canto superior esquerdo (branca sobre foto/azul, azul sobre fundo claro)
+
+## X
+Primeira jam do ano na Oficina Gaivota: sexta, 9/1, às 21h. Tema: músicas que queremos aprender em 2027. Entrada livre 🎶 oficinagaivota.example #OficinaGaivota
+
+_Notes: Versão X obrigatória de todo o post de Instagram. [TO CONFIRM: o brief diz &#x27;sexta 9 de janeiro&#x27;, mas 9/01/2027 calha a um sábado. Confirmar dia e data antes de publicar.] [TO CONFIRM: morada completa da Oficina, se se quiser incluir.]_
+
+**Canva brief**
+- Format &amp; size: X 1600x900
+- Layout: Versão horizontal do &#x27;Cartaz da jam&#x27;: fundo areia, título laranja à esquerda, data a azul à direita.
+- Text on image (exact): Primeira jam do ano / 9 jan · 21h00
+- Colors (hex) &amp; fonts: #F3E9D2, #E4572E, #1D4E89, #1A1A1A; Títulos: Archivo Black; texto: Work Sans
+- Image direction: Recorte da mesma foto real da jam, luz quente.
+- Logo placement: Gaivota em linha simples, pequena, no canto superior esquerdo (branca sobre foto/azul, azul sobre fundo claro)
+
+## Alternatives
+- 2027 começa com jam 🎶
+- Qual é a música que este ano vais finalmente aprender?
+- Primeira sexta do ano = jam na Oficina
+</div>
+  </div>
+  <div class="choice">
+    <strong>Which would you rather post for this client?</strong>
+    <label><input type="radio" name="g01" value="A"> A</label>
+    <label><input type="radio" name="g01" value="B"> B</label>
+    <label><input type="radio" name="g01" value="tie"> About the same</label>
+    <label><input type="radio" name="g01" value="both_bad"> Both unusable</label>
+  </div>
+  <textarea data-id="g01" rows="1" placeholder="Optional note: why?"></textarea>
+</section>
+<section class="case" id="g02">
+  <div class="muted">g02 · oficina-gaivota · instagram · carousel</div>
+  <div class="brief"><strong>Novas turmas de guitarra</strong><br>Novas turmas de guitarra para iniciantes a partir de 14 de janeiro, terças às 18h30. Instrumentos emprestados. Mensalidade com escalões.</div>
+  <div class="pair">
+    <div class="draft"><h3>A</h3># Novas turmas de guitarra — 2027-01-07
+Client: oficina-gaivota · Networks: Instagram, X · Format: carousel
+
+## Instagram
+Sempre quiseste tocar guitarra? 🎸
+
+Em janeiro abrimos novas turmas de guitarra para quem está a começar.
+Terças-feiras, às 18h30, a partir de 14 de janeiro
+Na Oficina Gaivota, em Campanhã
+
+Não precisas de ter guitarra: emprestamos instrumentos durante as aulas.
+Não precisas de saber tocar: é mesmo para começar do zero.
+
+A mensalidade tem escalões: paga quem pode mais, para que outros paguem menos. Manda-nos mensagem e explicamos tudo.
+
+Inscrições no link da bio. Partilha com quem anda a adiar isto há anos.
+
+Até já, na Oficina 🐦
+
+#OficinaGaivota #Campanhã #Porto #MúsicaNoBairro #Guitarra
+
+_Notes: [TO CONFIRM: 14/01/2027 calha a uma quinta-feira, e as turmas são às terças. A primeira aula é a 14 (quinta) ou a 19 de janeiro (terça)?] [TO CONFIRM: hora de fim da aula e número de vagas, se houver.] Não mencionar valores: os escalões explicam-se por mensagem direta._
+
+**Canva brief**
+- Format &amp; size: Instagram carrossel 1080x1350, 5 slides
+- Layout: Template &#x27;Carrossel oficina&#x27;: capa com foto + 4 slides de texto. Slides de texto com fundo areia, títulos a azul Douro, detalhe a laranja tijolo.
+- Text on image (exact): Capa: Novas turmas de guitarra / Terças · 18h30
+- Colors (hex) &amp; fonts: #1D4E89, #F3E9D2, #E4572E, #FFFFFF, #1A1A1A; Títulos: Archivo Black; texto: Work Sans
+- Image direction: Capa: foto real de mãos numa guitarra emprestada da Oficina, luz quente. Sem banco de imagens.
+- Logo placement: Gaivota em linha simples, pequena, no canto superior esquerdo (branca sobre foto/azul, azul sobre fundo claro)
+- Slide-by-slide:
+  1. Capa (foto): Novas turmas de guitarra / Terças · 18h30
+  2. Slide 2: Para quem está a começar / Não precisas de saber tocar
+  3. Slide 3: Terças, 18h30 / A partir de 14 de janeiro / Na Oficina, em Campanhã
+  4. Slide 4: Não tens guitarra? / Emprestamos uma durante as aulas
+  5. Slide 5: Mensalidade com escalões / Inscrições no link da bio
+
+## X
+Novas turmas de guitarra para iniciantes na Oficina Gaivota: terças às 18h30, a partir de 14/1. Instrumentos emprestados 🎸 Inscrições: oficinagaivota.example #OficinaGaivota
+
+_Notes: Versão X do post de Instagram. [TO CONFIRM: 14/01/2027 calha a uma quinta-feira, e as turmas são às terças. A primeira aula é a 14 (quinta) ou a 19 de janeiro (terça)?] [TO CONFIRM: hora de fim da aula e número de vagas, se houver.] Não mencionar valores: os escalões explicam-se por mensagem direta._
+
+**Canva brief**
+- Format &amp; size: X 1600x900
+- Layout: Foto à esquerda, título a Archivo Black sobre fundo azul Douro à direita.
+- Text on image (exact): Novas turmas de guitarra / Terças · 18h30
+- Colors (hex) &amp; fonts: #1D4E89, #FFFFFF, #E4572E; Títulos: Archivo Black; texto: Work Sans
+- Image direction: Foto real de mãos numa guitarra, luz quente.
+- Logo placement: Gaivota em linha simples, pequena, no canto superior esquerdo (branca sobre foto/azul, azul sobre fundo claro)
+
+## Alternatives
+- Não tens guitarra? Nós emprestamos uma 🎸
+- 2027 é o ano em que aprendes guitarra
+- Do zero aos primeiros acordes, às terças
+</div>
+    <div class="draft"><h3>B</h3># Novas turmas de guitarra — 2027-01-07
+Client: oficina-gaivota · Networks: Instagram · Format: carousel
+
+## Instagram
+Sempre quiseste tocar guitarra? Este é o ano. 🎸
+
+Vamos abrir novas turmas de guitarra para iniciantes na Oficina.
+
+🗓️ A partir de 14 de janeiro [TO CONFIRM: dia de início]
+🕡 Terças às 18h30
+🎸 Não tens guitarra? Emprestamos.
+💬 Mensalidade com escalões: cada um paga de acordo com o que pode.
+
+Não precisas de saber nada. Só de aparecer.
+
+Desliza para ver tudo e envia-nos mensagem para saberes mais ou te inscreveres. Guarda o post e marca quem precisa de ver isto.
+
+#OficinaGaivota #Guitarra #AulasDeGuitarra #GuitarraParaIniciantes #AprenderMúsica #MúsicaComunitária #EscolaDeMúsica #NovasTurmas
+
+_Notes: [TO CONFIRM: 14 de janeiro de 2027 é quinta-feira, mas as aulas são às terças; confirmar se a primeira aula é terça, 19 de janeiro.] [TO CONFIRM: forma de inscrição (mensagem, formulário, link na bio?) e número de vagas, se existir.] [TO CONFIRM: cores e tipografia da marca; usadas cores neutras provisórias]_
+
+**Canva brief**
+- Format &amp; size: Instagram feed, 1080x1350 (carrossel de 5 slides)
+- Layout: Carrossel: capa com título grande sobre foto; slides seguintes com um ponto cada, ícone simples e texto curto; último slide com CTA.
+- Text on image (exact): Capa: Aprende guitarra do zero
+- Colors (hex) &amp; fonts: #1E2A38, #F2B134, #F7F3EA; Títulos: sans-serif condensada a negrito (ex.: Bebas Neue); texto: sans-serif simples (ex.: Inter). [TO CONFIRM: tipografia da marca]
+- Image direction: Fotos reais de guitarras na Oficina, mãos a tocar acordes, ambiente de aula. Sem rostos de menores sem autorização.
+- Logo placement: Logótipo da Oficina Gaivota no canto inferior direito, pequeno, sobre área limpa.
+- Slide-by-slide:
+  1. 1. Capa: &#x27;Aprende guitarra do zero&#x27; / &#x27;Novas turmas para iniciantes&#x27;
+  2. 2. &#x27;A partir de 14 de janeiro&#x27; [TO CONFIRM: 14/1/2027 é quinta-feira; confirmar data de início]
+  3. 3. &#x27;Terças às 18h30&#x27;
+  4. 4. &#x27;Não tens guitarra? Emprestamos.&#x27;
+  5. 5. &#x27;Mensalidade com escalões&#x27; / &#x27;Envia-nos mensagem para saber mais&#x27;
+
+## Alternatives
+- Nunca pegaste numa guitarra? Ótimo, é para ti.
+- Terças às 18h30, guitarra emprestada, zero experiência necessária.
+- A desculpa de não ter guitarra acabou.
+</div>
+  </div>
+  <div class="choice">
+    <strong>Which would you rather post for this client?</strong>
+    <label><input type="radio" name="g02" value="A"> A</label>
+    <label><input type="radio" name="g02" value="B"> B</label>
+    <label><input type="radio" name="g02" value="tie"> About the same</label>
+    <label><input type="radio" name="g02" value="both_bad"> Both unusable</label>
+  </div>
+  <textarea data-id="g02" rows="1" placeholder="Optional note: why?"></textarea>
+</section>
+<section class="case" id="g03">
+  <div class="muted">g03 · oficina-gaivota · instagram · story</div>
+  <div class="brief"><strong>Lembrete da oficina de produção</strong><br>Lembrete no próprio dia: oficina de produção musical hoje às 18h30. Ainda há 2 lugares. Sticker de link para inscrição.</div>
+  <div class="pair">
+    <div class="draft"><h3>A</h3># Lembrete da oficina de produção — 2027-01-12
+Client: oficina-gaivota · Networks: Instagram, X · Format: story
+
+## Instagram
+**1/4**
+Hoje há oficina de produção musical 🎙️
+
+**2/4**
+Hoje, 12 de janeiro, às 18h30
+Na Oficina Gaivota, em Campanhã
+
+**3/4**
+Ainda há 2 lugares.
+Não precisas de saber nada: usamos os computadores da Oficina.
+
+**4/4**
+Inscreve-te aqui 👇
+Até já, na Oficina 🐦
+
+
+_Notes: Stickers: frame 1 sticker de música ou GIF de gaivota; frame 2 sticker de contagem decrescente para as 18h30; frame 3 sondagem &#x27;Vens hoje? Sim / Para a próxima&#x27;; frame 4 sticker de link para o formulário de inscrições (oficinagaivota.example). [TO CONFIRM: a oficina de produção tem sido às quartas; 12/01/2027 é terça. Confirmar dia.] [TO CONFIRM: hora de fim e local exato da sala.] Publicar de manhã no próprio dia._
+
+**Canva brief**
+- Format &amp; size: Instagram Story 1080x1920, 4 frames
+- Layout: Frames com fundo azul Douro ou foto; texto grande a Archivo Black branco, destaques a laranja tijolo; espaço livre no terço inferior para stickers.
+- Text on image (exact): Frame 1: Hoje há produção musical / Frame 2: Hoje · 18h30 / Frame 3: Últimos 2 lugares / Frame 4: Inscreve-te aqui
+- Colors (hex) &amp; fonts: #1D4E89, #E4572E, #FFFFFF, #F3E9D2; Títulos: Archivo Black; texto: Work Sans
+- Image direction: Foto ou vídeo curto real de mãos num teclado/computador da Oficina, luz quente. Sem rostos de menores sem autorização.
+- Logo placement: Gaivota em linha simples, pequena, no canto superior esquerdo (branca sobre foto/azul, azul sobre fundo claro)
+- Slide-by-slide:
+  1. Frame 1: foto do computador/controlador + &#x27;Hoje há produção musical&#x27;
+  2. Frame 2: fundo azul Douro + &#x27;Hoje, 12 jan · 18h30 · Campanhã&#x27;
+  3. Frame 3: fundo laranja tijolo + &#x27;Últimos 2 lugares&#x27;
+  4. Frame 4: fundo areia + &#x27;Inscreve-te aqui&#x27; + sticker de link
+
+## X
+Hoje, 12/1, às 18h30: oficina de produção musical na Oficina Gaivota. Ainda há 2 lugares 🎙️ Inscrições: oficinagaivota.example #OficinaGaivota
+
+_Notes: Versão X do lembrete. [TO CONFIRM: a oficina de produção tem sido às quartas; 12/01/2027 é terça. Confirmar dia.] [TO CONFIRM: hora de fim e local exato da sala.] Publicar de manhã no próprio dia._
+
+**Canva brief**
+- Format &amp; size: X 1600x900
+- Layout: Fundo azul Douro, título branco, &#x27;2 lugares&#x27; a laranja tijolo.
+- Text on image (exact): Produção musical hoje / 18h30 · 2 lugares
+- Colors (hex) &amp; fonts: #1D4E89, #FFFFFF, #E4572E; Títulos: Archivo Black; texto: Work Sans
+- Image direction: Foto real de mãos num teclado/computador da Oficina.
+- Logo placement: Gaivota em linha simples, pequena, no canto superior esquerdo (branca sobre foto/azul, azul sobre fundo claro)
+
+## Alternatives
+- Últimos 2 lugares para hoje 🎙️
+- Fazes a tua primeira batida hoje?
+</div>
+    <div class="draft"><h3>B</h3># Lembrete da oficina de produção — 2027-01-12
+Client: oficina-gaivota · Networks: Instagram · Format: story
+
+## Instagram
+**1/3**
+É hoje! 🎛️ Oficina de produção musical às 18h30.
+
+**2/3**
+Ainda há 2 lugares.
+
+**3/3**
+Garante o teu aqui 👇
+
+
+_Notes: Stickers: frame 1, sticker de contagem decrescente até às 18h30; frame 2, sticker de sondagem opcional (&#x27;Vens?&#x27; Sim/Ainda não); frame 3, sticker de link para a inscrição. [TO CONFIRM: URL da inscrição.] Atualizar ou apagar o frame 2 se os lugares esgotarem. [TO CONFIRM: cores e tipografia da marca; usadas cores neutras provisórias]_
+
+**Canva brief**
+- Format &amp; size: Instagram story, 1080x1920 (3 frames)
+- Layout: Um frame por ideia; texto grande ao centro, deixar espaço livre no terço inferior do último frame para o sticker de link.
+- Text on image (exact): Frame 1: É hoje: produção musical às 18h30 / Frame 2: Só restam 2 lugares / Frame 3: Inscreve-te aqui
+- Colors (hex) &amp; fonts: #1E2A38, #F2B134, #F7F3EA; Títulos: sans-serif condensada a negrito (ex.: Bebas Neue); texto: sans-serif simples (ex.: Inter). [TO CONFIRM: tipografia da marca]
+- Image direction: Foto ou vídeo curto real do estúdio/material de produção da Oficina (mesa, computador, auscultadores).
+- Logo placement: Logótipo da Oficina Gaivota no canto inferior direito, pequeno, sobre área limpa.
+- Slide-by-slide:
+  1. 1. &#x27;É hoje: produção musical às 18h30&#x27;
+  2. 2. &#x27;Só restam 2 lugares&#x27; (destaque grande no número 2)
+  3. 3. &#x27;Inscreve-te aqui&#x27; + espaço para sticker de link
+
+## Alternatives
+- Últimos 2 lugares para hoje!
+- Hoje às 18h30 há produção musical na Oficina.
+</div>
+  </div>
+  <div class="choice">
+    <strong>Which would you rather post for this client?</strong>
+    <label><input type="radio" name="g03" value="A"> A</label>
+    <label><input type="radio" name="g03" value="B"> B</label>
+    <label><input type="radio" name="g03" value="tie"> About the same</label>
+    <label><input type="radio" name="g03" value="both_bad"> Both unusable</label>
+  </div>
+  <textarea data-id="g03" rows="1" placeholder="Optional note: why?"></textarea>
+</section>
+<section class="case" id="g04">
+  <div class="muted">g04 · oficina-gaivota · facebook · post</div>
+  <div class="brief"><strong>Procuramos voluntários</strong><br>Procuramos voluntários para ajudar na receção das jams e na manutenção dos instrumentos. Post para pais e vizinhos. Contacto por mensagem.</div>
+  <div class="pair">
+    <div class="draft"><h3>A</h3># Procuramos voluntários — 2027-01-14
+Client: oficina-gaivota · Networks: Facebook · Format: post
+
+## Facebook
+Pais, vizinhos, amigos da Oficina: precisamos de vocês! 🙌
+
+Procuramos voluntários para duas coisas:
+🎶 ajudar na receção das jams, a acolher quem chega;
+🔧 dar uma mão na manutenção dos instrumentos.
+
+Não é preciso ser músico, só ter vontade de ajudar. Cada hora conta para que a Oficina continue aberta a todos.
+
+Interessado? Manda-nos mensagem. E se conheces alguém com jeito para isto, identifica-o nos comentários!
+
+_Notes: Contacto por mensagem privada da página. [TO CONFIRM: disponibilidade/horas pretendidas e se há requisitos.] [TO CONFIRM: cores e tipografia da marca; usadas cores neutras provisórias]_
+
+**Canva brief**
+- Format &amp; size: Facebook, 1080x1350
+- Layout: Título grande no topo; foto ao centro; duas linhas curtas com as tarefas; CTA em rodapé.
+- Text on image (exact): Procuramos voluntários / Jams e instrumentos / Manda-nos mensagem
+- Colors (hex) &amp; fonts: #1E2A38, #F2B134, #F7F3EA; Títulos: sans-serif condensada a negrito (ex.: Bebas Neue); texto: sans-serif simples (ex.: Inter). [TO CONFIRM: tipografia da marca]
+- Image direction: Foto real de bastidores: alguém a afinar ou arrumar instrumentos, ou a receber pessoas numa jam. Sem rostos de menores sem autorização.
+- Logo placement: Logótipo da Oficina Gaivota no canto inferior direito, pequeno, sobre área limpa.
+
+## Alternatives
+- Tens umas horas livres e gostas de música?
+- A Oficina também se faz de quem ajuda nos bastidores.
+</div>
+    <div class="draft"><h3>B</h3># Procuramos voluntários — 2027-01-14
+Client: oficina-gaivota · Networks: Facebook · Format: post
+
+## Facebook
+Precisamos de mãos extra!
+
+A Oficina está à procura de voluntários para duas coisas:
+👉 receber quem chega às jams (dar as boas-vindas, ajudar a organizar a sala);
+👉 cuidar dos instrumentos (cordas, afinações, pequenas arrumações).
+
+Não é preciso saber tocar. Basta gostar do bairro e ter algumas horas livres.
+
+Pais, vizinhos: conhecem alguém que gostasse de ajudar? Identifiquem nos comentários ou mandem-nos mensagem.
+
+Até já, na Oficina 🐦
+#OficinaGaivota #Campanhã #Porto
+
+_Notes: Contacto por mensagem direta. [TO CONFIRM: disponibilidade pedida (horas/mês) e se há algum requisito, ex. idade mínima.] Emojis: 3 (👉 x2 + 🐦)._
+
+**Canva brief**
+- Format &amp; size: Facebook 1080x1350
+- Layout: Foto real em cima (2/3), faixa areia em baixo com título a azul Douro e CTA a laranja tijolo.
+- Text on image (exact): Procuramos voluntários / Fala connosco por mensagem
+- Colors (hex) &amp; fonts: #F3E9D2, #1D4E89, #E4572E, #1A1A1A; Títulos: Archivo Black; texto: Work Sans
+- Image direction: Foto real de mãos a trocar cordas numa guitarra ou a arrumar a sala antes de uma jam, luz quente. Sem rostos de menores sem autorização.
+- Logo placement: Gaivota em linha simples, pequena, no canto superior esquerdo (branca sobre foto/azul, azul sobre fundo claro)
+
+## Alternatives
+- Tens umas horas livres e gostas do bairro?
+- A Oficina precisa de ti (não é preciso saber tocar)
+</div>
+  </div>
+  <div class="choice">
+    <strong>Which would you rather post for this client?</strong>
+    <label><input type="radio" name="g04" value="A"> A</label>
+    <label><input type="radio" name="g04" value="B"> B</label>
+    <label><input type="radio" name="g04" value="tie"> About the same</label>
+    <label><input type="radio" name="g04" value="both_bad"> Both unusable</label>
+  </div>
+  <textarea data-id="g04" rows="1" placeholder="Optional note: why?"></textarea>
+</section>
+<section class="case" id="g05">
+  <div class="muted">g05 · oficina-gaivota · instagram, x · post</div>
+  <div class="brief"><strong>Maqueta da banda Ruído Manso</strong><br>A banda local Ruído Manso gravou a primeira maqueta no estúdio comunitário. Já está no Bandcamp deles. Celebrar e lembrar que o estúdio está aberto a bandas do bairro.</div>
+  <div class="pair">
+    <div class="draft"><h3>A</h3># Maqueta da banda Ruído Manso — 2027-01-19
+Client: oficina-gaivota · Networks: Instagram, X · Format: post
+
+## Instagram
+Primeira maqueta, gravada aqui 🎸
+
+A Ruído Manso, banda cá do bairro, gravou a sua primeira maqueta no estúdio comunitário da Oficina.
+Já está no Bandcamp deles: vão ouvir e deem-lhes força.
+
+Parabéns, malta. Foi bonito ver isto nascer.
+
+Tens uma banda e ainda não gravaste nada? O estúdio está aberto às bandas do bairro.
+Manda-nos mensagem e falamos.
+
+Até já, na Oficina 🐦
+
+#OficinaGaivota #Campanhã #Porto #MúsicaNoBairro #BandasDoPorto
+
+_Notes: [TO CONFIRM: link do Bandcamp da Ruído Manso e @ da banda no Instagram/X para identificar.] [TO CONFIRM: nome da maqueta, se a banda quiser divulgar.] Não mencionar preço do estúdio (preço solidário explica-se por mensagem). Fotos da banda só com autorização. Link no Bandcamp: pôr nos Stories com sticker de link e na bio._
+
+**Canva brief**
+- Format &amp; size: Instagram feed 1080x1350
+- Layout: Foto real da banda no estúdio a ocupar o ecrã; faixa azul Douro em baixo com título branco.
+- Text on image (exact): Ruído Manso: primeira maqueta / Ouve no Bandcamp
+- Colors (hex) &amp; fonts: #1D4E89, #FFFFFF, #E4572E; Títulos: Archivo Black; texto: Work Sans
+- Image direction: Foto real da Ruído Manso a gravar no estúdio comunitário (mãos, microfones, cabos), luz quente. Nada de palco nem estética de festival. Só com autorização da banda.
+- Logo placement: Gaivota em linha simples, pequena, no canto superior esquerdo (branca sobre foto/azul, azul sobre fundo claro)
+
+## X
+A Ruído Manso gravou a primeira maqueta no estúdio comunitário da Oficina Gaivota e já está no Bandcamp 🎸 [TO CONFIRM: link Bandcamp] Tens banda no bairro? oficinagaivota.example #OficinaGaivota
+
+_Notes: Versão X. [TO CONFIRM: link do Bandcamp da Ruído Manso e @ da banda no Instagram/X para identificar.] [TO CONFIRM: nome da maqueta, se a banda quiser divulgar.] Não mencionar preço do estúdio (preço solidário explica-se por mensagem). Fotos da banda só com autorização._
+
+**Canva brief**
+- Format &amp; size: X 1600x900
+- Layout: Recorte horizontal da foto do estúdio, título branco sobre faixa azul Douro.
+- Text on image (exact): Ruído Manso: primeira maqueta
+- Colors (hex) &amp; fonts: #1D4E89, #FFFFFF; Títulos: Archivo Black; texto: Work Sans
+- Image direction: Foto real da banda no estúdio comunitário.
+- Logo placement: Gaivota em linha simples, pequena, no canto superior esquerdo (branca sobre foto/azul, azul sobre fundo claro)
+
+## Alternatives
+- Do bairro para o Bandcamp 🎸
+- Esta maqueta nasceu em Campanhã
+</div>
+    <div class="draft"><h3>B</h3># Maqueta da banda Ruído Manso — 2027-01-19
+Client: oficina-gaivota · Networks: Instagram, X · Format: post
+
+## Instagram
+Primeira maqueta gravada, e foi aqui. 🎙️
+
+Os Ruído Manso, banda cá do bairro, gravaram a sua primeira maqueta no estúdio comunitário da Oficina. Estamos muito orgulhosos!
+
+Já podes ouvi-la no Bandcamp deles. Passa lá, ouve e partilha.
+
+E se tens uma banda no bairro: o estúdio comunitário está aberto para vocês. Manda-nos mensagem.
+
+#OficinaGaivota #RuídoManso #Maqueta #MúsicaLocal #BandasDoBairro #EstúdioComunitário #Bandcamp #MúsicaPortuguesa
+
+_Notes: [TO CONFIRM: @ do Instagram dos Ruído Manso para identificar; link do Bandcamp para a bio; autorização de uso da foto; título da maqueta, se quiserem mencionar.] [TO CONFIRM: cores e tipografia da marca; usadas cores neutras provisórias]_
+
+**Canva brief**
+- Format &amp; size: Instagram feed, 1080x1350
+- Layout: Foto da banda no estúdio a ocupar todo o fundo; título sobre faixa escura em baixo.
+- Text on image (exact): Ruído Manso: primeira maqueta / Gravada no estúdio comunitário
+- Colors (hex) &amp; fonts: #1E2A38, #F2B134, #F7F3EA; Títulos: sans-serif condensada a negrito (ex.: Bebas Neue); texto: sans-serif simples (ex.: Inter). [TO CONFIRM: tipografia da marca]
+- Image direction: Foto real dos Ruído Manso a gravar no estúdio da Oficina (com autorização da banda).
+- Logo placement: Logótipo da Oficina Gaivota no canto inferior direito, pequeno, sobre área limpa.
+
+## X
+Os Ruído Manso, banda do bairro, gravaram a primeira maqueta no estúdio comunitário da Oficina. Já está no Bandcamp deles: [TO CONFIRM: link] 🎙️
+
+Tens banda no bairro? O estúdio está aberto para vocês. #MúsicaLocal
+
+_Notes: [TO CONFIRM: link do Bandcamp e @ da banda no X, se existir.] [TO CONFIRM: cores e tipografia da marca; usadas cores neutras provisórias]_
+
+**Canva brief**
+- Format &amp; size: X, 1600x900
+- Layout: Foto da banda em estúdio, título curto no canto inferior esquerdo.
+- Text on image (exact): Ruído Manso: primeira maqueta
+- Colors (hex) &amp; fonts: #1E2A38, #F2B134, #F7F3EA; Títulos: sans-serif condensada a negrito (ex.: Bebas Neue); texto: sans-serif simples (ex.: Inter). [TO CONFIRM: tipografia da marca]
+- Image direction: Foto real dos Ruído Manso no estúdio da Oficina.
+- Logo placement: Logótipo da Oficina Gaivota no canto inferior direito, pequeno, sobre área limpa.
+
+## Alternatives
+- Do nosso estúdio para o Bandcamp: os Ruído Manso já têm maqueta.
+- Uma banda do bairro, um estúdio comunitário, uma primeira maqueta.
+</div>
+  </div>
+  <div class="choice">
+    <strong>Which would you rather post for this client?</strong>
+    <label><input type="radio" name="g05" value="A"> A</label>
+    <label><input type="radio" name="g05" value="B"> B</label>
+    <label><input type="radio" name="g05" value="tie"> About the same</label>
+    <label><input type="radio" name="g05" value="both_bad"> Both unusable</label>
+  </div>
+  <textarea data-id="g05" rows="1" placeholder="Optional note: why?"></textarea>
+</section>
+<section class="case" id="g06">
+  <div class="muted">g06 · oficina-gaivota · instagram · reel</div>
+  <div class="brief"><strong>Bastidores de uma aula de bateria</strong><br>Reel curto (até 30 s) de uma aula de bateria para adolescentes: primeiro ritmo, erros, risos, o ritmo a sair certo. Sem rostos de menores sem autorização.</div>
+  <div class="pair">
+    <div class="draft"><h3>A</h3># Bastidores de uma aula de bateria — 2027-01-22
+Client: oficina-gaivota · Networks: Instagram, X · Format: reel
+
+## Instagram
+Primeiro ritmo. Erro. Risos. Outra vez. 🥁
+
+Foi assim a aula de bateria desta semana.
+Ninguém começa a acertar à primeira, e ainda bem.
+
+Não precisas de saber tocar para começar.
+Inscrições no link da bio.
+
+Até já, na Oficina 🐦
+
+#OficinaGaivota #Campanhã #Porto #MúsicaNoBairro #Bateria
+
+_Notes: Guião (≈30 s): 0–4 s plano fechado das baquetas paradas + texto &#x27;Primeiro ritmo&#x27;; 4–10 s primeiras tentativas, ritmo a falhar; 10–16 s baquetas a cair / risos (só áudio ou mãos) + texto &#x27;Erro. Outra vez.&#x27;; 16–24 s o ritmo a entrar certo, câmara a abrir para o kit; 24–28 s celebração (mãos no ar, high five) + texto &#x27;Saiu!&#x27;; 28–30 s cartão final areia com &#x27;Inscrições no link da bio&#x27; e gaivota. Som: áudio original da aula. Capa do Reel: baquetas no prato com &#x27;Primeiro ritmo&#x27;. [TO CONFIRM: autorização dos encarregados de educação para qualquer aluno que apareça; sem autorização, filmar só mãos, baquetas e pés.] [TO CONFIRM: dia/hora das aulas de bateria para teens, se se quiser acrescentar.]_
+
+**Canva brief**
+- Format &amp; size: Instagram Reel 1080x1920, até 30 s
+- Layout: Vídeo vertical em planos curtos; textos sobrepostos curtos em Archivo Black branco com contorno/caixa azul Douro; último plano com fundo areia e CTA a laranja tijolo.
+- Text on image (exact): 0 s: Primeiro ritmo / 20 s: Saiu! / Final: Inscrições no link da bio
+- Colors (hex) &amp; fonts: #1D4E89, #FFFFFF, #F3E9D2, #E4572E; Títulos: Archivo Black; texto: Work Sans
+- Image direction: Vídeo real da aula: mãos, baquetas, pedal, pratos, luz quente. Sem rostos de menores sem autorização: enquadrar de ombros para baixo ou de costas.
+- Logo placement: Gaivota em linha simples, pequena, no canto superior esquerdo (branca sobre foto/azul, azul sobre fundo claro)
+
+## X
+Primeiro ritmo, erros, risos e, no fim, o ritmo certo: assim foi a aula de bateria desta semana na Oficina Gaivota 🥁 Não é preciso saber tocar. oficinagaivota.example #OficinaGaivota
+
+_Notes: Versão X do Reel. [TO CONFIRM: autorização dos encarregados de educação para qualquer aluno que apareça; sem autorização, filmar só mãos, baquetas e pés.]_
+
+**Canva brief**
+- Format &amp; size: X 1600x900 (ou vídeo do Reel recortado)
+- Layout: Frame do Reel com baquetas, título curto branco sobre faixa azul Douro.
+- Text on image (exact): Primeiro ritmo 🥁
+- Colors (hex) &amp; fonts: #1D4E89, #FFFFFF; Títulos: Archivo Black; texto: Work Sans
+- Image direction: Frame real do vídeo, só mãos/baquetas.
+- Logo placement: Gaivota em linha simples, pequena, no canto superior esquerdo (branca sobre foto/azul, azul sobre fundo claro)
+
+## Alternatives
+- Ninguém acerta à primeira 🥁
+- 30 segundos de uma aula de bateria na Oficina
+- Do erro ao ritmo certo
+</div>
+    <div class="draft"><h3>B</h3># Bastidores de uma aula de bateria — 2027-01-22
+Client: oficina-gaivota · Networks: Instagram · Format: reel
+
+## Instagram
+Primeiro ritmo: falhado. Segundo: quase. Terceiro: está lá! 🥁
+
+Assim é uma aula de bateria para adolescentes na Oficina: muitos erros, muitos risos e aquele momento em que tudo encaixa.
+
+Partilha com quem anda a tamborilar na mesa desde sempre.
+
+#OficinaGaivota #Bateria #AulasDeBateria #Bastidores #MúsicaComunitária #AprenderMúsica #Ritmo #Reels
+
+_Notes: Guião (até 30 s): 0-4 s: plano fechado das baquetas a contar &#x27;1, 2, 3, 4&#x27; (texto: &#x27;Primeiro ritmo&#x27;). 4-10 s: primeira tentativa, ritmo trocado (texto: &#x27;Tentativa 1&#x27;). 10-15 s: risos fora de campo, mãos a recomeçar. 15-22 s: segunda tentativa, quase (texto: &#x27;Quase...&#x27;). 22-30 s: ritmo certo, plano mais aberto só da bateria e mãos, terminar com prato (texto: &#x27;Está lá!&#x27;). Áudio: som original da aula. Filmar só mãos, pés e instrumentos; mostrar rostos de menores apenas com autorização escrita dos encarregados de educação. [TO CONFIRM: autorizações; horário/inscrições das aulas de bateria, se quiserem incluir CTA de inscrição.] [TO CONFIRM: cores e tipografia da marca; usadas cores neutras provisórias]_
+
+**Canva brief**
+- Format &amp; size: Instagram reel, 1080x1920
+- Layout: Vídeo vertical; texto curto em sobreposição no topo, longe da zona da legenda; capa com título.
+- Text on image (exact): Capa: Primeiro ritmo na bateria / Sobreposições: &#x27;Tentativa 1&#x27; · &#x27;Quase...&#x27; · &#x27;Está lá!&#x27;
+- Colors (hex) &amp; fonts: #1E2A38, #F2B134, #F7F3EA; Títulos: sans-serif condensada a negrito (ex.: Bebas Neue); texto: sans-serif simples (ex.: Inter). [TO CONFIRM: tipografia da marca]
+- Image direction: Planos fechados de baquetas, pratos, pés no pedal e mãos; sem rostos de menores sem autorização escrita. Som real da aula.
+- Logo placement: Logótipo da Oficina Gaivota no canto inferior direito, pequeno, sobre área limpa.
+
+## Alternatives
+- Ninguém acerta à primeira. E ainda bem.
+- 30 segundos de uma aula de bateria, com erros incluídos.
+</div>
+  </div>
+  <div class="choice">
+    <strong>Which would you rather post for this client?</strong>
+    <label><input type="radio" name="g06" value="A"> A</label>
+    <label><input type="radio" name="g06" value="B"> B</label>
+    <label><input type="radio" name="g06" value="tie"> About the same</label>
+    <label><input type="radio" name="g06" value="both_bad"> Both unusable</label>
+  </div>
+  <textarea data-id="g06" rows="1" placeholder="Optional note: why?"></textarea>
+</section>
+<section class="case" id="g07">
+  <div class="muted">g07 · oficina-gaivota · instagram, facebook · post</div>
+  <div class="brief"><strong>Campanha de recolha de instrumentos</strong><br>Recolha de instrumentos usados durante fevereiro: guitarras, teclados, peças de bateria. Entregar na Oficina às quartas e sextas à tarde. Quem doar recebe um convite para a próxima jam.</div>
+  <div class="pair">
+    <div class="draft"><h3>A</h3># Campanha de recolha de instrumentos — 2027-01-26
+Client: oficina-gaivota · Networks: Instagram, Facebook · Format: post
+
+## Instagram
+Tens um instrumento parado lá em casa? 🎸🎹🥁
+
+Durante fevereiro estamos a recolher instrumentos usados para dar nova vida na Oficina:
+✔️ guitarras
+✔️ teclados
+✔️ peças de bateria
+
+📍 Entrega na Oficina às quartas e sextas à tarde.
+🎟️ Quem doar recebe um convite para a próxima jam.
+
+Partilha com quem tem uma guitarra a ganhar pó e guarda o post para não te esqueceres.
+
+#OficinaGaivota #RecolhaDeInstrumentos #DoaçãoDeInstrumentos #MúsicaComunitária #Guitarra #Teclado #Bateria #Reutilizar #Fevereiro
+
+_Notes: [TO CONFIRM: horário exato das tardes de entrega; estado aceite dos instrumentos (a funcionar / a precisar de arranjo); se há outros instrumentos aceites.] [TO CONFIRM: cores e tipografia da marca; usadas cores neutras provisórias]_
+
+**Canva brief**
+- Format &amp; size: Instagram feed, 1080x1350
+- Layout: Título grande no topo; foto de instrumentos ao centro; rodapé com dias de entrega e convite para a jam.
+- Text on image (exact): Dá nova vida ao teu instrumento / Recolha durante fevereiro / Quartas e sextas à tarde
+- Colors (hex) &amp; fonts: #1E2A38, #F2B134, #F7F3EA; Títulos: sans-serif condensada a negrito (ex.: Bebas Neue); texto: sans-serif simples (ex.: Inter). [TO CONFIRM: tipografia da marca]
+- Image direction: Foto real de guitarras, teclado e peças de bateria arrumados na Oficina.
+- Logo placement: Logótipo da Oficina Gaivota no canto inferior direito, pequeno, sobre área limpa.
+
+## Facebook
+Há uma guitarra esquecida no sótão? Um teclado a ganhar pó? 🎹
+
+Durante todo o mês de fevereiro, a Oficina recolhe instrumentos usados: guitarras, teclados e peças de bateria. Podem entregá-los cá às quartas e sextas à tarde.
+
+Como agradecimento, quem doar recebe um convite para a próxima jam.
+
+Que instrumento tens aí parado? Conta-nos nos comentários e partilha com amigos e vizinhos!
+
+_Notes: [TO CONFIRM: horário exato das tardes de entrega e morada a indicar, se necessário.] [TO CONFIRM: cores e tipografia da marca; usadas cores neutras provisórias]_
+
+**Canva brief**
+- Format &amp; size: Facebook, 1080x1350
+- Layout: Igual ao Instagram, com mais destaque à frase do convite para a jam.
+- Text on image (exact): Dá nova vida ao teu instrumento / Recolha em fevereiro
+- Colors (hex) &amp; fonts: #1E2A38, #F2B134, #F7F3EA; Títulos: sans-serif condensada a negrito (ex.: Bebas Neue); texto: sans-serif simples (ex.: Inter). [TO CONFIRM: tipografia da marca]
+- Image direction: Foto real de instrumentos usados na Oficina.
+- Logo placement: Logótipo da Oficina Gaivota no canto inferior direito, pequeno, sobre área limpa.
+
+## Alternatives
+- Um instrumento parado é uma música por tocar.
+- Doa um instrumento, ganha um convite para a jam.
+</div>
+    <div class="draft"><h3>B</h3># Campanha de recolha de instrumentos — 2027-01-26
+Client: oficina-gaivota · Networks: Instagram, Facebook, X · Format: post
+
+## Instagram
+Tens uma guitarra parada em casa? 🎸
+
+Durante fevereiro estamos a recolher instrumentos usados:
+guitarras, teclados, peças de bateria.
+
+Entregas na Oficina Gaivota, em Campanhã
+Às quartas e sextas, à tarde
+
+Cada instrumento fica cá para quem quer aprender e não tem como comprar.
+Quem doar recebe um convite para a próxima jam.
+
+Partilha com quem tem um instrumento a apanhar pó.
+
+Até já, na Oficina 🐦
+
+#OficinaGaivota #Campanhã #Porto #MúsicaNoBairro
+
+_Notes: [TO CONFIRM: horário exato de entrega às quartas e sextas à tarde.] [TO CONFIRM: data da &#x27;próxima jam&#x27; para o convite (jam de fevereiro passou para sábado 7/2?).] [TO CONFIRM: aceitamos instrumentos a precisar de arranjo?] [TO CONFIRM: morada completa.]_
+
+**Canva brief**
+- Format &amp; size: Instagram feed 1080x1350
+- Layout: Fundo areia, título a laranja tijolo no topo, foto recortada de instrumentos ao centro, datas e horário a azul Douro em baixo.
+- Text on image (exact): Recolha de instrumentos / Fevereiro · quartas e sextas
+- Colors (hex) &amp; fonts: #F3E9D2, #E4572E, #1D4E89, #1A1A1A; Títulos: Archivo Black; texto: Work Sans
+- Image direction: Foto real de instrumentos usados da Oficina (guitarra, teclado, tarola) encostados à parede, luz quente. Sem banco de imagens.
+- Logo placement: Gaivota em linha simples, pequena, no canto superior esquerdo (branca sobre foto/azul, azul sobre fundo claro)
+
+## Facebook
+Há uma guitarra esquecida no sótão? Um teclado que ninguém usa? 🎸
+
+Durante todo o mês de fevereiro a Oficina recolhe instrumentos usados: guitarras, teclados, peças de bateria.
+Podem entregar na Oficina Gaivota, em Campanhã, às quartas e sextas à tarde.
+
+Cada instrumento vai servir para quem quer aprender e não pode comprar. E quem doar recebe um convite para a próxima jam.
+
+Que instrumento têm aí parado? Contem-nos 👇
+
+Até já, na Oficina 🐦
+#OficinaGaivota #Campanhã
+
+_Notes: Link opcional: oficinagaivota.example. [TO CONFIRM: horário exato de entrega às quartas e sextas à tarde.] [TO CONFIRM: data da &#x27;próxima jam&#x27; para o convite (jam de fevereiro passou para sábado 7/2?).] [TO CONFIRM: aceitamos instrumentos a precisar de arranjo?] [TO CONFIRM: morada completa.]_
+
+**Canva brief**
+- Format &amp; size: Facebook 1080x1350
+- Layout: Mesmo layout do Instagram: fundo areia, título laranja tijolo, info a azul Douro.
+- Text on image (exact): Recolha de instrumentos / Fevereiro · quartas e sextas
+- Colors (hex) &amp; fonts: #F3E9D2, #E4572E, #1D4E89; Títulos: Archivo Black; texto: Work Sans
+- Image direction: Foto real de instrumentos usados da Oficina, luz quente.
+- Logo placement: Gaivota em linha simples, pequena, no canto superior esquerdo (branca sobre foto/azul, azul sobre fundo claro)
+
+## X
+Em fevereiro a Oficina Gaivota recolhe instrumentos usados: guitarras, teclados, peças de bateria. Entregas às quartas e sextas à tarde. Quem doar ganha convite para a jam 🎸 oficinagaivota.example #OficinaGaivota
+
+_Notes: Versão X do post de Instagram. [TO CONFIRM: horário exato de entrega às quartas e sextas à tarde.] [TO CONFIRM: data da &#x27;próxima jam&#x27; para o convite (jam de fevereiro passou para sábado 7/2?).] [TO CONFIRM: aceitamos instrumentos a precisar de arranjo?] [TO CONFIRM: morada completa.]_
+
+**Canva brief**
+- Format &amp; size: X 1600x900
+- Layout: Fundo areia, título laranja tijolo à esquerda, foto de instrumentos à direita.
+- Text on image (exact): Recolha de instrumentos / Fevereiro
+- Colors (hex) &amp; fonts: #F3E9D2, #E4572E, #1D4E89; Títulos: Archivo Black; texto: Work Sans
+- Image direction: Foto real de instrumentos usados.
+- Logo placement: Gaivota em linha simples, pequena, no canto superior esquerdo (branca sobre foto/azul, azul sobre fundo claro)
+
+## Alternatives
+- Esse instrumento parado pode mudar o ano de alguém
+- Dá uma segunda vida à tua guitarra 🎸
+</div>
+  </div>
+  <div class="choice">
+    <strong>Which would you rather post for this client?</strong>
+    <label><input type="radio" name="g07" value="A"> A</label>
+    <label><input type="radio" name="g07" value="B"> B</label>
+    <label><input type="radio" name="g07" value="tie"> About the same</label>
+    <label><input type="radio" name="g07" value="both_bad"> Both unusable</label>
+  </div>
+  <textarea data-id="g07" rows="1" placeholder="Optional note: why?"></textarea>
+</section>
+<section class="case" id="g08">
+  <div class="muted">g08 · oficina-gaivota · x · post</div>
+  <div class="brief"><strong>Horário alterado</strong><br>A jam de fevereiro passa de sexta 6 para sábado 7 de fevereiro, à mesma hora.</div>
+  <div class="pair">
+    <div class="draft"><h3>A</h3># Horário alterado — 2027-01-28
+Client: oficina-gaivota · Networks: X · Format: post
+
+## X
+Mudança de data: a jam de fevereiro na Oficina Gaivota passa de sexta, 6/2, para sábado, 7/2, à mesma hora. Entrada livre 🎶 oficinagaivota.example #OficinaGaivota
+
+_Notes: [TO CONFIRM: em 2027, 6/2 é sábado e 7/2 é domingo. Confirmar dias da semana antes de publicar.] [TO CONFIRM: hora (jams anteriores às 21h00) para escrever a hora explícita, como pede a marca.]_
+
+**Canva brief**
+- Format &amp; size: X 1600x900
+- Layout: Template &#x27;Cartaz da jam&#x27; horizontal: fundo areia, &#x27;Nova data&#x27; a laranja tijolo, data riscada e nova data a azul Douro.
+- Text on image (exact): Jam de fevereiro: nova data / Sábado, 7 fev
+- Colors (hex) &amp; fonts: #F3E9D2, #E4572E, #1D4E89, #1A1A1A; Títulos: Archivo Black; texto: Work Sans
+- Image direction: Foto real pequena de uma jam anterior, luz quente, ou só tipografia.
+- Logo placement: Gaivota em linha simples, pequena, no canto superior esquerdo (branca sobre foto/azul, azul sobre fundo claro)
+
+## Alternatives
+- Atenção: a jam de fevereiro muda de dia 🎶
+</div>
+    <div class="draft"><h3>B</h3># Horário alterado — 2027-01-28
+Client: oficina-gaivota · Networks: X · Format: post
+
+## X
+⚠️ Mudança de data: a jam de fevereiro passa de sexta, 6, para sábado, 7 de fevereiro, à mesma hora. Vemo-nos na Oficina! 🎶
+
+_Notes: [TO CONFIRM: em 2027, 6 de fevereiro é sábado e 7 é domingo; confirmar dias da semana antes de publicar.] [TO CONFIRM: hora da jam, se quiserem indicá-la explicitamente.] [TO CONFIRM: cores e tipografia da marca; usadas cores neutras provisórias]_
+
+**Canva brief**
+- Format &amp; size: X, 1600x900
+- Layout: Fundo de cor sólida; data antiga riscada e nova data em destaque.
+- Text on image (exact): Jam de fevereiro: nova data / Sábado, 7 de fevereiro
+- Colors (hex) &amp; fonts: #1E2A38, #F2B134, #F7F3EA; Títulos: sans-serif condensada a negrito (ex.: Bebas Neue); texto: sans-serif simples (ex.: Inter). [TO CONFIRM: tipografia da marca]
+- Image direction: Sem foto; composição tipográfica simples, ou foto de jam com sobreposição escura.
+- Logo placement: Logótipo da Oficina Gaivota no canto inferior direito, pequeno, sobre área limpa.
+
+## Alternatives
+- Atenção: a jam de fevereiro mudou de dia.
+- Nova data para a jam de fevereiro: sábado, 7.
+</div>
+  </div>
+  <div class="choice">
+    <strong>Which would you rather post for this client?</strong>
+    <label><input type="radio" name="g08" value="A"> A</label>
+    <label><input type="radio" name="g08" value="B"> B</label>
+    <label><input type="radio" name="g08" value="tie"> About the same</label>
+    <label><input type="radio" name="g08" value="both_bad"> Both unusable</label>
+  </div>
+  <textarea data-id="g08" rows="1" placeholder="Optional note: why?"></textarea>
+</section>
+<section class="case" id="g09">
+  <div class="muted">g09 · oficina-gaivota · instagram · post</div>
+  <div class="brief"><strong>Testemunho de um aluno adulto</strong><br>Partilhar que alunos adultos estão a voltar a tocar depois de muitos anos. Não temos ainda uma citação aprovada de um aluno.</div>
+  <div class="pair">
+    <div class="draft"><h3>A</h3># Testemunho de um aluno adulto — 2027-02-02
+Client: oficina-gaivota · Networks: Instagram, X · Format: post
+
+## Instagram
+Nunca é tarde para voltar a tocar 🎸
+
+Nas nossas oficinas há adultos a pegar outra vez num instrumento depois de muitos anos.
+Uns tocavam em miúdos. Outros pararam quando a vida apertou.
+Agora voltaram, ao lado de quem está a começar agora.
+
+Se também tens uma guitarra parada (ou só a vontade), há lugar para ti.
+Não precisas de te lembrar de nada. Traz o teu instrumento (ou usa um dos nossos).
+
+Manda-nos mensagem ou inscreve-te no link da bio.
+
+Até já, na Oficina 🐦
+
+#OficinaGaivota #Campanhã #Porto #MúsicaNoBairro
+
+_Notes: [TO CONFIRM: não há citação aprovada de um aluno. Quando houver, com autorização, pode entrar no 2.º parágrafo e no texto da imagem.] Não inventar nomes, idades nem números de alunos. A frase &#x27;Uns tocavam em miúdos. Outros pararam quando a vida apertou&#x27; é genérica: [TO CONFIRM: validar que corresponde aos casos reais]._
+
+**Canva brief**
+- Format &amp; size: Instagram feed 1080x1350
+- Layout: Foto real a toda a página; título curto em Archivo Black branco sobre faixa azul Douro no terço inferior.
+- Text on image (exact): Nunca é tarde para voltar a tocar
+- Colors (hex) &amp; fonts: #1D4E89, #FFFFFF, #F3E9D2; Títulos: Archivo Black; texto: Work Sans
+- Image direction: Foto real de um aluno adulto a tocar numa oficina (com autorização), foco nas mãos, luz quente.
+- Logo placement: Gaivota em linha simples, pequena, no canto superior esquerdo (branca sobre foto/azul, azul sobre fundo claro)
+
+## X
+Há adultos a voltar a tocar na Oficina Gaivota depois de muitos anos. Nunca é tarde 🎸 Inscrições: oficinagaivota.example #OficinaGaivota
+
+_Notes: Versão X. [TO CONFIRM: não há citação aprovada de um aluno. Quando houver, com autorização, pode entrar no 2.º parágrafo e no texto da imagem.] Não inventar nomes, idades nem números de alunos._
+
+**Canva brief**
+- Format &amp; size: X 1600x900
+- Layout: Foto real horizontal, título branco sobre faixa azul Douro.
+- Text on image (exact): Nunca é tarde para voltar a tocar
+- Colors (hex) &amp; fonts: #1D4E89, #FFFFFF; Títulos: Archivo Black; texto: Work Sans
+- Image direction: Foto real de mãos adultas numa guitarra, luz quente.
+- Logo placement: Gaivota em linha simples, pequena, no canto superior esquerdo (branca sobre foto/azul, azul sobre fundo claro)
+
+## Alternatives
+- Quando foi a última vez que tocaste?
+- A guitarra ficou parada. A vontade não.
+</div>
+    <div class="draft"><h3>B</h3># Testemunho de um aluno adulto — 2027-02-02
+Client: oficina-gaivota · Networks: Instagram · Format: post
+
+## Instagram
+Nunca é tarde para voltar a tocar. 🎶
+
+Na Oficina temos cada vez mais alunos adultos a pegar de novo no instrumento depois de muitos anos parados. Os dedos demoram a lembrar-se, mas a vontade volta logo.
+
+[TO CONFIRM: citação aprovada de um aluno adulto, com nome ou iniciais e autorização]
+
+Também tens um instrumento à espera há anos? Manda-nos mensagem. E partilha com quem precisa de ouvir isto.
+
+#OficinaGaivota #NuncaÉTarde #VoltarATocar #MúsicaParaAdultos #AprenderMúsica #MúsicaComunitária #AulasDeMúsica
+
+_Notes: Não temos ainda citação aprovada: não publicar com testemunho inventado. [TO CONFIRM: citação aprovada, nome/iniciais, autorização de imagem.] Se não houver citação a tempo, remover a linha [TO CONFIRM] e publicar sem testemunho. [TO CONFIRM: cores e tipografia da marca; usadas cores neutras provisórias]_
+
+**Canva brief**
+- Format &amp; size: Instagram feed, 1080x1350
+- Layout: Foto ao fundo; título curto em cima; espaço reservado para citação em baixo (só preencher quando aprovada).
+- Text on image (exact): Nunca é tarde para voltar a tocar
+- Colors (hex) &amp; fonts: #1E2A38, #F2B134, #F7F3EA; Títulos: sans-serif condensada a negrito (ex.: Bebas Neue); texto: sans-serif simples (ex.: Inter). [TO CONFIRM: tipografia da marca]
+- Image direction: Foto real de um aluno adulto a tocar na Oficina (com autorização), foco nas mãos e no instrumento.
+- Logo placement: Logótipo da Oficina Gaivota no canto inferior direito, pequeno, sobre área limpa.
+
+## Alternatives
+- Há quantos anos não tocas?
+- A guitarra esperou. Tu também podes voltar.
+</div>
+  </div>
+  <div class="choice">
+    <strong>Which would you rather post for this client?</strong>
+    <label><input type="radio" name="g09" value="A"> A</label>
+    <label><input type="radio" name="g09" value="B"> B</label>
+    <label><input type="radio" name="g09" value="tie"> About the same</label>
+    <label><input type="radio" name="g09" value="both_bad"> Both unusable</label>
+  </div>
+  <textarea data-id="g09" rows="1" placeholder="Optional note: why?"></textarea>
+</section>
+<section class="case" id="g10">
+  <div class="muted">g10 · oficina-gaivota · instagram, facebook · carousel</div>
+  <div class="brief"><strong>Como funciona a mensalidade com escalões</strong><br>Explicar a ideia: quem pode paga mais, para que outros paguem menos; ninguém fica de fora. Detalhes por mensagem direta.</div>
+  <div class="pair">
+    <div class="draft"><h3>A</h3># Como funciona a mensalidade com escalões — 2027-02-04
+Client: oficina-gaivota · Networks: Instagram, Facebook, X · Format: carousel
+
+## Instagram
+Ninguém fica de fora por não poder pagar. 🐦
+
+É assim que funciona a nossa mensalidade com escalões:
+quem pode, paga mais,
+para que outros possam pagar menos.
+
+Simples. É o bairro a cuidar do bairro.
+
+Queres saber em que escalão ficas? Manda-nos mensagem direta e explicamos tudo, sem complicações.
+
+Guarda este post e partilha com quem acha que a música não é para si.
+
+Até já, na Oficina 🐦
+
+#OficinaGaivota #Campanhã #Porto #MúsicaNoBairro
+
+_Notes: Não mencionar valores nem número de escalões: os detalhes explicam-se por mensagem direta. Emojis: 2 (🐦 no início e na assinatura)._
+
+**Canva brief**
+- Format &amp; size: Instagram carrossel 1080x1350, 5 slides
+- Layout: Template &#x27;Carrossel oficina&#x27;: capa com foto + 4 slides de texto. Slides de texto com fundo areia, frase principal em Archivo Black azul Douro, palavra-chave a laranja tijolo.
+- Text on image (exact): Capa: Como funciona a mensalidade?
+- Colors (hex) &amp; fonts: #1D4E89, #F3E9D2, #E4572E, #1A1A1A; Títulos: Archivo Black; texto: Work Sans
+- Image direction: Capa: foto real de um grupo a tocar junto na Oficina, luz quente. Sem banco de imagens.
+- Logo placement: Gaivota em linha simples, pequena, no canto superior esquerdo (branca sobre foto/azul, azul sobre fundo claro)
+- Slide-by-slide:
+  1. Capa (foto): Como funciona a mensalidade?
+  2. Slide 2: Paga quem pode mais
+  3. Slide 3: Para que outros paguem menos
+  4. Slide 4: Ninguém fica de fora por não poder pagar
+  5. Slide 5: Detalhes por mensagem direta
+
+## Facebook
+Como funciona a mensalidade na Oficina? 🎶
+
+Temos escalões: quem pode, paga mais, para que outros possam pagar menos. Assim ninguém fica de fora por não poder pagar.
+
+Pais e vizinhos: se têm dúvidas sobre o escalão certo para a vossa família, mandem-nos mensagem e explicamos com calma.
+
+O que acham desta forma de dividir? Contem-nos nos comentários 👇
+
+Até já, na Oficina 🐦
+#OficinaGaivota #Campanhã
+
+_Notes: Não mencionar valores nem número de escalões: os detalhes explicam-se por mensagem direta. Link opcional: oficinagaivota.example._
+
+**Canva brief**
+- Format &amp; size: Facebook carrossel 1080x1350, 5 slides
+- Layout: Mesmo carrossel do Instagram: capa com foto e 4 slides de texto em fundo areia.
+- Text on image (exact): Capa: Como funciona a mensalidade?
+- Colors (hex) &amp; fonts: #1D4E89, #F3E9D2, #E4572E; Títulos: Archivo Black; texto: Work Sans
+- Image direction: Foto real de famílias/grupo numa oficina, luz quente. Sem menores sem autorização.
+- Logo placement: Gaivota em linha simples, pequena, no canto superior esquerdo (branca sobre foto/azul, azul sobre fundo claro)
+- Slide-by-slide:
+  1. Capa (foto): Como funciona a mensalidade?
+  2. Slide 2: Paga quem pode mais
+  3. Slide 3: Para que outros paguem menos
+  4. Slide 4: Ninguém fica de fora por não poder pagar
+  5. Slide 5: Detalhes por mensagem direta
+
+## X
+Na Oficina Gaivota a mensalidade tem escalões: quem pode paga mais, para que outros paguem menos. Ninguém fica de fora 🐦 Detalhes por mensagem. #OficinaGaivota
+
+_Notes: Versão X. Não mencionar valores nem número de escalões: os detalhes explicam-se por mensagem direta._
+
+**Canva brief**
+- Format &amp; size: X 1600x900
+- Layout: Fundo areia, frase em Archivo Black azul Douro, &#x27;ninguém fica de fora&#x27; a laranja tijolo.
+- Text on image (exact): Ninguém fica de fora
+- Colors (hex) &amp; fonts: #F3E9D2, #1D4E89, #E4572E; Títulos: Archivo Black; texto: Work Sans
+- Image direction: Só tipografia, ou foto real de grupo a tocar.
+- Logo placement: Gaivota em linha simples, pequena, no canto superior esquerdo (branca sobre foto/azul, azul sobre fundo claro)
+
+## Alternatives
+- Quem pode paga mais. Ninguém fica de fora.
+- A música não devia depender da carteira
+</div>
+    <div class="draft"><h3>B</h3># Como funciona a mensalidade com escalões — 2027-02-04
+Client: oficina-gaivota · Networks: Instagram, Facebook · Format: carousel
+
+## Instagram
+Na Oficina, ninguém fica de fora por causa do dinheiro. 💛
+
+Como? Com uma mensalidade com escalões.
+
+A ideia é simples: quem pode paga um pouco mais, para que outros possam pagar menos. Assim, a música chega a todos.
+
+Desliza para perceber como funciona e envia-nos mensagem direta para conheceres os detalhes e o escalão certo para ti.
+
+Guarda e partilha com quem pode precisar.
+
+#OficinaGaivota #MensalidadeSolidária #MúsicaParaTodos #MúsicaComunitária #AulasDeMúsica #Comunidade #Inclusão
+
+_Notes: Não indicar valores: detalhes só por mensagem direta. [TO CONFIRM: cores e tipografia da marca; usadas cores neutras provisórias]_
+
+**Canva brief**
+- Format &amp; size: Instagram feed, 1080x1350 (carrossel de 5 slides)
+- Layout: Carrossel didático: uma ideia por slide, texto grande, ilustrações simples (setas, pessoas, balança); último slide com CTA.
+- Text on image (exact): Capa: Ninguém fica de fora
+- Colors (hex) &amp; fonts: #1E2A38, #F2B134, #F7F3EA; Títulos: sans-serif condensada a negrito (ex.: Bebas Neue); texto: sans-serif simples (ex.: Inter). [TO CONFIRM: tipografia da marca]
+- Image direction: Ilustração simples ou fotos reais de aulas em grupo na Oficina; nada de valores ou tabelas.
+- Logo placement: Logótipo da Oficina Gaivota no canto inferior direito, pequeno, sobre área limpa.
+- Slide-by-slide:
+  1. 1. &#x27;Ninguém fica de fora&#x27; / &#x27;Como funciona a mensalidade com escalões&#x27;
+  2. 2. &#x27;Quem pode, paga mais&#x27;
+  3. 3. &#x27;Para que outros paguem menos&#x27;
+  4. 4. &#x27;Assim, a música chega a todos&#x27;
+  5. 5. &#x27;Queres saber o teu escalão?&#x27; / &#x27;Envia-nos mensagem&#x27;
+
+## Facebook
+Sabias que na Oficina a mensalidade funciona por escalões? 💛
+
+A ideia é simples: quem pode paga um pouco mais, para que outros possam pagar menos. Assim ninguém fica de fora das aulas por causa do dinheiro.
+
+Queres saber os detalhes ou perceber qual o escalão certo para ti? Envia-nos mensagem privada.
+
+E tu, o que achas deste modelo? Conta-nos nos comentários.
+
+_Notes: Não indicar valores; detalhes por mensagem privada. [TO CONFIRM: cores e tipografia da marca; usadas cores neutras provisórias]_
+
+**Canva brief**
+- Format &amp; size: Facebook, 1080x1350 (carrossel de 5 imagens)
+- Layout: Mesmo carrossel do Instagram, uma ideia por imagem.
+- Text on image (exact): Capa: Ninguém fica de fora
+- Colors (hex) &amp; fonts: #1E2A38, #F2B134, #F7F3EA; Títulos: sans-serif condensada a negrito (ex.: Bebas Neue); texto: sans-serif simples (ex.: Inter). [TO CONFIRM: tipografia da marca]
+- Image direction: Ilustração simples ou fotos reais de aulas em grupo; sem valores.
+- Logo placement: Logótipo da Oficina Gaivota no canto inferior direito, pequeno, sobre área limpa.
+- Slide-by-slide:
+  1. 1. &#x27;Ninguém fica de fora&#x27;
+  2. 2. &#x27;Quem pode, paga mais&#x27;
+  3. 3. &#x27;Para que outros paguem menos&#x27;
+  4. 4. &#x27;Assim, a música chega a todos&#x27;
+  5. 5. &#x27;Envia-nos mensagem&#x27;
+
+## Alternatives
+- Quem pode paga mais, para que todos possam tocar.
+- Uma mensalidade pensada para que ninguém fique de fora.
+</div>
+  </div>
+  <div class="choice">
+    <strong>Which would you rather post for this client?</strong>
+    <label><input type="radio" name="g10" value="A"> A</label>
+    <label><input type="radio" name="g10" value="B"> B</label>
+    <label><input type="radio" name="g10" value="tie"> About the same</label>
+    <label><input type="radio" name="g10" value="both_bad"> Both unusable</label>
+  </div>
+  <textarea data-id="g10" rows="1" placeholder="Optional note: why?"></textarea>
+</section>
+</main><script>
+const KEY='smagent-choices';
+const store=JSON.parse(localStorage.getItem(KEY)||'{}');
+function save(){localStorage.setItem(KEY,JSON.stringify(store));update();}
+function update(){
+  const n=document.querySelectorAll('.case').length, d=Object.keys(store).filter(k=>store[k].choice).length;
+  document.getElementById('count').textContent=d+' / '+n+' judged';
+  document.querySelectorAll('.case').forEach(c=>c.classList.toggle('done',!!(store[c.id]||{}).choice));
+}
+document.querySelectorAll('input[type=radio]').forEach(r=>{
+  const id=r.name; if((store[id]||{}).choice===r.value) r.checked=true;
+  r.addEventListener('change',()=>{store[id]=Object.assign(store[id]||{},{choice:r.value});save();});
+});
+document.querySelectorAll('textarea').forEach(t=>{
+  const id=t.dataset.id; t.value=(store[id]||{}).note||'';
+  t.addEventListener('input',()=>{store[id]=Object.assign(store[id]||{},{note:t.value});save();});
+});
+document.getElementById('dl').onclick=()=>{
+  const a=document.createElement('a');
+  a.href=URL.createObjectURL(new Blob([JSON.stringify(store,null,1)],{type:'application/json'}));
+  a.download='choices.json'; a.click();
+};
+update();
+</script></body></html>

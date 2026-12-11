@@ -1,0 +1,559 @@
+{
+ "g01": {
+  "pieces": [
+   {
+    "network": "instagram",
+    "posts": [
+     "Que música queres aprender este ano? 🎶\n\nPrimeira jam de 2027 na Oficina.\nSexta, 9 de janeiro, às 21h00\nNa Oficina Gaivota, em Campanhã\n\nO tema é teu: traz a música que queres aprender este ano e tocamos juntos.\nNão precisas de saber tocar. Traz o teu instrumento (ou usa um dos nossos).\nEntrada livre.\n\nGuarda este post e partilha com quem vem contigo.\n\nAté já, na Oficina 🐦\n\n#OficinaGaivota #Campanhã #Porto #MúsicaNoBairro #JamSession"
+    ],
+    "design": {
+     "format_and_size": "Instagram feed 1080x1350",
+     "layout": "Template 'Cartaz da jam': fundo areia, título grande a laranja tijolo no topo, data e hora a azul Douro em baixo; faixa de foto real da última jam ao centro.",
+     "text_on_image": "Primeira jam do ano / Sexta, 9 jan · 21h00 · Entrada livre",
+     "colors": [
+      "#F3E9D2",
+      "#E4572E",
+      "#1D4E89",
+      "#1A1A1A"
+     ],
+     "fonts": "Títulos: Archivo Black; texto: Work Sans",
+     "image_direction": "Fotografia real de uma jam na Oficina: mãos em guitarras e baquetas, luz quente. Sem palco grande nem estética de festival. Sem rostos de menores sem autorização.",
+     "logo_placement": "Gaivota em linha simples, pequena, no canto superior esquerdo (branca sobre foto/azul, azul sobre fundo claro)",
+     "slides": []
+    },
+    "notes": "[TO CONFIRM: o brief diz 'sexta 9 de janeiro', mas 9/01/2027 calha a um sábado. Confirmar dia e data antes de publicar.] [TO CONFIRM: morada completa da Oficina, se se quiser incluir.]"
+   },
+   {
+    "network": "facebook",
+    "posts": [
+     "A primeira jam do ano está aí! 🎶\nSexta-feira, 9 de janeiro, às 21h00, na Oficina Gaivota, em Campanhã. Entrada livre.\n\nEste mês o tema são as músicas que queremos aprender em 2027. Pais, vizinhos, curiosos: venham ouvir ou tocar, não é preciso saber.\n\nE vocês? Que música gostavam de aprender este ano? Deixem nos comentários 👇\n\nAté já, na Oficina 🐦\n#OficinaGaivota #Campanhã"
+    ],
+    "design": {
+     "format_and_size": "Facebook 1080x1350",
+     "layout": "Template 'Cartaz da jam': fundo areia, título laranja tijolo, data a azul Douro, foto de grupo a tocar.",
+     "text_on_image": "Primeira jam do ano / 9 jan · 21h00 · Entrada livre",
+     "colors": [
+      "#F3E9D2",
+      "#E4572E",
+      "#1D4E89",
+      "#1A1A1A"
+     ],
+     "fonts": "Títulos: Archivo Black; texto: Work Sans",
+     "image_direction": "Foto real de vizinhos e famílias numa jam anterior, luz quente, ambiente pequeno e próximo. Só pessoas com autorização.",
+     "logo_placement": "Gaivota em linha simples, pequena, no canto superior esquerdo (branca sobre foto/azul, azul sobre fundo claro)",
+     "slides": []
+    },
+    "notes": "[TO CONFIRM: o brief diz 'sexta 9 de janeiro', mas 9/01/2027 calha a um sábado. Confirmar dia e data antes de publicar.] [TO CONFIRM: morada completa da Oficina, se se quiser incluir.] Link opcional: oficinagaivota.example"
+   },
+   {
+    "network": "x",
+    "posts": [
+     "Primeira jam do ano na Oficina Gaivota: sexta, 9/1, às 21h. Tema: músicas que queremos aprender em 2027. Entrada livre 🎶 oficinagaivota.example #OficinaGaivota"
+    ],
+    "design": {
+     "format_and_size": "X 1600x900",
+     "layout": "Versão horizontal do 'Cartaz da jam': fundo areia, título laranja à esquerda, data a azul à direita.",
+     "text_on_image": "Primeira jam do ano / 9 jan · 21h00",
+     "colors": [
+      "#F3E9D2",
+      "#E4572E",
+      "#1D4E89",
+      "#1A1A1A"
+     ],
+     "fonts": "Títulos: Archivo Black; texto: Work Sans",
+     "image_direction": "Recorte da mesma foto real da jam, luz quente.",
+     "logo_placement": "Gaivota em linha simples, pequena, no canto superior esquerdo (branca sobre foto/azul, azul sobre fundo claro)",
+     "slides": []
+    },
+    "notes": "Versão X obrigatória de todo o post de Instagram. [TO CONFIRM: o brief diz 'sexta 9 de janeiro', mas 9/01/2027 calha a um sábado. Confirmar dia e data antes de publicar.] [TO CONFIRM: morada completa da Oficina, se se quiser incluir.]"
+   }
+  ],
+  "alternative_hooks": [
+   "2027 começa com jam 🎶",
+   "Qual é a música que este ano vais finalmente aprender?",
+   "Primeira sexta do ano = jam na Oficina"
+  ]
+ },
+ "g02": {
+  "pieces": [
+   {
+    "network": "instagram",
+    "posts": [
+     "Sempre quiseste tocar guitarra? 🎸\n\nEm janeiro abrimos novas turmas de guitarra para quem está a começar.\nTerças-feiras, às 18h30, a partir de 14 de janeiro\nNa Oficina Gaivota, em Campanhã\n\nNão precisas de ter guitarra: emprestamos instrumentos durante as aulas.\nNão precisas de saber tocar: é mesmo para começar do zero.\n\nA mensalidade tem escalões: paga quem pode mais, para que outros paguem menos. Manda-nos mensagem e explicamos tudo.\n\nInscrições no link da bio. Partilha com quem anda a adiar isto há anos.\n\nAté já, na Oficina 🐦\n\n#OficinaGaivota #Campanhã #Porto #MúsicaNoBairro #Guitarra"
+    ],
+    "design": {
+     "format_and_size": "Instagram carrossel 1080x1350, 5 slides",
+     "layout": "Template 'Carrossel oficina': capa com foto + 4 slides de texto. Slides de texto com fundo areia, títulos a azul Douro, detalhe a laranja tijolo.",
+     "text_on_image": "Capa: Novas turmas de guitarra / Terças · 18h30",
+     "colors": [
+      "#1D4E89",
+      "#F3E9D2",
+      "#E4572E",
+      "#FFFFFF",
+      "#1A1A1A"
+     ],
+     "fonts": "Títulos: Archivo Black; texto: Work Sans",
+     "image_direction": "Capa: foto real de mãos numa guitarra emprestada da Oficina, luz quente. Sem banco de imagens.",
+     "logo_placement": "Gaivota em linha simples, pequena, no canto superior esquerdo (branca sobre foto/azul, azul sobre fundo claro)",
+     "slides": [
+      "Capa (foto): Novas turmas de guitarra / Terças · 18h30",
+      "Slide 2: Para quem está a começar / Não precisas de saber tocar",
+      "Slide 3: Terças, 18h30 / A partir de 14 de janeiro / Na Oficina, em Campanhã",
+      "Slide 4: Não tens guitarra? / Emprestamos uma durante as aulas",
+      "Slide 5: Mensalidade com escalões / Inscrições no link da bio"
+     ]
+    },
+    "notes": "[TO CONFIRM: 14/01/2027 calha a uma quinta-feira, e as turmas são às terças. A primeira aula é a 14 (quinta) ou a 19 de janeiro (terça)?] [TO CONFIRM: hora de fim da aula e número de vagas, se houver.] Não mencionar valores: os escalões explicam-se por mensagem direta."
+   },
+   {
+    "network": "x",
+    "posts": [
+     "Novas turmas de guitarra para iniciantes na Oficina Gaivota: terças às 18h30, a partir de 14/1. Instrumentos emprestados 🎸 Inscrições: oficinagaivota.example #OficinaGaivota"
+    ],
+    "design": {
+     "format_and_size": "X 1600x900",
+     "layout": "Foto à esquerda, título a Archivo Black sobre fundo azul Douro à direita.",
+     "text_on_image": "Novas turmas de guitarra / Terças · 18h30",
+     "colors": [
+      "#1D4E89",
+      "#FFFFFF",
+      "#E4572E"
+     ],
+     "fonts": "Títulos: Archivo Black; texto: Work Sans",
+     "image_direction": "Foto real de mãos numa guitarra, luz quente.",
+     "logo_placement": "Gaivota em linha simples, pequena, no canto superior esquerdo (branca sobre foto/azul, azul sobre fundo claro)",
+     "slides": []
+    },
+    "notes": "Versão X do post de Instagram. [TO CONFIRM: 14/01/2027 calha a uma quinta-feira, e as turmas são às terças. A primeira aula é a 14 (quinta) ou a 19 de janeiro (terça)?] [TO CONFIRM: hora de fim da aula e número de vagas, se houver.] Não mencionar valores: os escalões explicam-se por mensagem direta."
+   }
+  ],
+  "alternative_hooks": [
+   "Não tens guitarra? Nós emprestamos uma 🎸",
+   "2027 é o ano em que aprendes guitarra",
+   "Do zero aos primeiros acordes, às terças"
+  ]
+ },
+ "g03": {
+  "pieces": [
+   {
+    "network": "instagram",
+    "posts": [
+     "Hoje há oficina de produção musical 🎙️",
+     "Hoje, 12 de janeiro, às 18h30\nNa Oficina Gaivota, em Campanhã",
+     "Ainda há 2 lugares.\nNão precisas de saber nada: usamos os computadores da Oficina.",
+     "Inscreve-te aqui 👇\nAté já, na Oficina 🐦"
+    ],
+    "design": {
+     "format_and_size": "Instagram Story 1080x1920, 4 frames",
+     "layout": "Frames com fundo azul Douro ou foto; texto grande a Archivo Black branco, destaques a laranja tijolo; espaço livre no terço inferior para stickers.",
+     "text_on_image": "Frame 1: Hoje há produção musical / Frame 2: Hoje · 18h30 / Frame 3: Últimos 2 lugares / Frame 4: Inscreve-te aqui",
+     "colors": [
+      "#1D4E89",
+      "#E4572E",
+      "#FFFFFF",
+      "#F3E9D2"
+     ],
+     "fonts": "Títulos: Archivo Black; texto: Work Sans",
+     "image_direction": "Foto ou vídeo curto real de mãos num teclado/computador da Oficina, luz quente. Sem rostos de menores sem autorização.",
+     "logo_placement": "Gaivota em linha simples, pequena, no canto superior esquerdo (branca sobre foto/azul, azul sobre fundo claro)",
+     "slides": [
+      "Frame 1: foto do computador/controlador + 'Hoje há produção musical'",
+      "Frame 2: fundo azul Douro + 'Hoje, 12 jan · 18h30 · Campanhã'",
+      "Frame 3: fundo laranja tijolo + 'Últimos 2 lugares'",
+      "Frame 4: fundo areia + 'Inscreve-te aqui' + sticker de link"
+     ]
+    },
+    "notes": "Stickers: frame 1 sticker de música ou GIF de gaivota; frame 2 sticker de contagem decrescente para as 18h30; frame 3 sondagem 'Vens hoje? Sim / Para a próxima'; frame 4 sticker de link para o formulário de inscrições (oficinagaivota.example). [TO CONFIRM: a oficina de produção tem sido às quartas; 12/01/2027 é terça. Confirmar dia.] [TO CONFIRM: hora de fim e local exato da sala.] Publicar de manhã no próprio dia."
+   },
+   {
+    "network": "x",
+    "posts": [
+     "Hoje, 12/1, às 18h30: oficina de produção musical na Oficina Gaivota. Ainda há 2 lugares 🎙️ Inscrições: oficinagaivota.example #OficinaGaivota"
+    ],
+    "design": {
+     "format_and_size": "X 1600x900",
+     "layout": "Fundo azul Douro, título branco, '2 lugares' a laranja tijolo.",
+     "text_on_image": "Produção musical hoje / 18h30 · 2 lugares",
+     "colors": [
+      "#1D4E89",
+      "#FFFFFF",
+      "#E4572E"
+     ],
+     "fonts": "Títulos: Archivo Black; texto: Work Sans",
+     "image_direction": "Foto real de mãos num teclado/computador da Oficina.",
+     "logo_placement": "Gaivota em linha simples, pequena, no canto superior esquerdo (branca sobre foto/azul, azul sobre fundo claro)",
+     "slides": []
+    },
+    "notes": "Versão X do lembrete. [TO CONFIRM: a oficina de produção tem sido às quartas; 12/01/2027 é terça. Confirmar dia.] [TO CONFIRM: hora de fim e local exato da sala.] Publicar de manhã no próprio dia."
+   }
+  ],
+  "alternative_hooks": [
+   "Últimos 2 lugares para hoje 🎙️",
+   "Fazes a tua primeira batida hoje?"
+  ]
+ },
+ "g04": {
+  "pieces": [
+   {
+    "network": "facebook",
+    "posts": [
+     "Precisamos de mãos extra!\n\nA Oficina está à procura de voluntários para duas coisas:\n👉 receber quem chega às jams (dar as boas-vindas, ajudar a organizar a sala);\n👉 cuidar dos instrumentos (cordas, afinações, pequenas arrumações).\n\nNão é preciso saber tocar. Basta gostar do bairro e ter algumas horas livres.\n\nPais, vizinhos: conhecem alguém que gostasse de ajudar? Identifiquem nos comentários ou mandem-nos mensagem.\n\nAté já, na Oficina 🐦\n#OficinaGaivota #Campanhã #Porto"
+    ],
+    "design": {
+     "format_and_size": "Facebook 1080x1350",
+     "layout": "Foto real em cima (2/3), faixa areia em baixo com título a azul Douro e CTA a laranja tijolo.",
+     "text_on_image": "Procuramos voluntários / Fala connosco por mensagem",
+     "colors": [
+      "#F3E9D2",
+      "#1D4E89",
+      "#E4572E",
+      "#1A1A1A"
+     ],
+     "fonts": "Títulos: Archivo Black; texto: Work Sans",
+     "image_direction": "Foto real de mãos a trocar cordas numa guitarra ou a arrumar a sala antes de uma jam, luz quente. Sem rostos de menores sem autorização.",
+     "logo_placement": "Gaivota em linha simples, pequena, no canto superior esquerdo (branca sobre foto/azul, azul sobre fundo claro)",
+     "slides": []
+    },
+    "notes": "Contacto por mensagem direta. [TO CONFIRM: disponibilidade pedida (horas/mês) e se há algum requisito, ex. idade mínima.] Emojis: 3 (👉 x2 + 🐦)."
+   }
+  ],
+  "alternative_hooks": [
+   "Tens umas horas livres e gostas do bairro?",
+   "A Oficina precisa de ti (não é preciso saber tocar)"
+  ]
+ },
+ "g05": {
+  "pieces": [
+   {
+    "network": "instagram",
+    "posts": [
+     "Primeira maqueta, gravada aqui 🎸\n\nA Ruído Manso, banda cá do bairro, gravou a sua primeira maqueta no estúdio comunitário da Oficina.\nJá está no Bandcamp deles: vão ouvir e deem-lhes força.\n\nParabéns, malta. Foi bonito ver isto nascer.\n\nTens uma banda e ainda não gravaste nada? O estúdio está aberto às bandas do bairro.\nManda-nos mensagem e falamos.\n\nAté já, na Oficina 🐦\n\n#OficinaGaivota #Campanhã #Porto #MúsicaNoBairro #BandasDoPorto"
+    ],
+    "design": {
+     "format_and_size": "Instagram feed 1080x1350",
+     "layout": "Foto real da banda no estúdio a ocupar o ecrã; faixa azul Douro em baixo com título branco.",
+     "text_on_image": "Ruído Manso: primeira maqueta / Ouve no Bandcamp",
+     "colors": [
+      "#1D4E89",
+      "#FFFFFF",
+      "#E4572E"
+     ],
+     "fonts": "Títulos: Archivo Black; texto: Work Sans",
+     "image_direction": "Foto real da Ruído Manso a gravar no estúdio comunitário (mãos, microfones, cabos), luz quente. Nada de palco nem estética de festival. Só com autorização da banda.",
+     "logo_placement": "Gaivota em linha simples, pequena, no canto superior esquerdo (branca sobre foto/azul, azul sobre fundo claro)",
+     "slides": []
+    },
+    "notes": "[TO CONFIRM: link do Bandcamp da Ruído Manso e @ da banda no Instagram/X para identificar.] [TO CONFIRM: nome da maqueta, se a banda quiser divulgar.] Não mencionar preço do estúdio (preço solidário explica-se por mensagem). Fotos da banda só com autorização. Link no Bandcamp: pôr nos Stories com sticker de link e na bio."
+   },
+   {
+    "network": "x",
+    "posts": [
+     "A Ruído Manso gravou a primeira maqueta no estúdio comunitário da Oficina Gaivota e já está no Bandcamp 🎸 [TO CONFIRM: link Bandcamp] Tens banda no bairro? oficinagaivota.example #OficinaGaivota"
+    ],
+    "design": {
+     "format_and_size": "X 1600x900",
+     "layout": "Recorte horizontal da foto do estúdio, título branco sobre faixa azul Douro.",
+     "text_on_image": "Ruído Manso: primeira maqueta",
+     "colors": [
+      "#1D4E89",
+      "#FFFFFF"
+     ],
+     "fonts": "Títulos: Archivo Black; texto: Work Sans",
+     "image_direction": "Foto real da banda no estúdio comunitário.",
+     "logo_placement": "Gaivota em linha simples, pequena, no canto superior esquerdo (branca sobre foto/azul, azul sobre fundo claro)",
+     "slides": []
+    },
+    "notes": "Versão X. [TO CONFIRM: link do Bandcamp da Ruído Manso e @ da banda no Instagram/X para identificar.] [TO CONFIRM: nome da maqueta, se a banda quiser divulgar.] Não mencionar preço do estúdio (preço solidário explica-se por mensagem). Fotos da banda só com autorização."
+   }
+  ],
+  "alternative_hooks": [
+   "Do bairro para o Bandcamp 🎸",
+   "Esta maqueta nasceu em Campanhã"
+  ]
+ },
+ "g06": {
+  "pieces": [
+   {
+    "network": "instagram",
+    "posts": [
+     "Primeiro ritmo. Erro. Risos. Outra vez. 🥁\n\nFoi assim a aula de bateria desta semana.\nNinguém começa a acertar à primeira, e ainda bem.\n\nNão precisas de saber tocar para começar.\nInscrições no link da bio.\n\nAté já, na Oficina 🐦\n\n#OficinaGaivota #Campanhã #Porto #MúsicaNoBairro #Bateria"
+    ],
+    "design": {
+     "format_and_size": "Instagram Reel 1080x1920, até 30 s",
+     "layout": "Vídeo vertical em planos curtos; textos sobrepostos curtos em Archivo Black branco com contorno/caixa azul Douro; último plano com fundo areia e CTA a laranja tijolo.",
+     "text_on_image": "0 s: Primeiro ritmo / 20 s: Saiu! / Final: Inscrições no link da bio",
+     "colors": [
+      "#1D4E89",
+      "#FFFFFF",
+      "#F3E9D2",
+      "#E4572E"
+     ],
+     "fonts": "Títulos: Archivo Black; texto: Work Sans",
+     "image_direction": "Vídeo real da aula: mãos, baquetas, pedal, pratos, luz quente. Sem rostos de menores sem autorização: enquadrar de ombros para baixo ou de costas.",
+     "logo_placement": "Gaivota em linha simples, pequena, no canto superior esquerdo (branca sobre foto/azul, azul sobre fundo claro)",
+     "slides": []
+    },
+    "notes": "Guião (≈30 s): 0–4 s plano fechado das baquetas paradas + texto 'Primeiro ritmo'; 4–10 s primeiras tentativas, ritmo a falhar; 10–16 s baquetas a cair / risos (só áudio ou mãos) + texto 'Erro. Outra vez.'; 16–24 s o ritmo a entrar certo, câmara a abrir para o kit; 24–28 s celebração (mãos no ar, high five) + texto 'Saiu!'; 28–30 s cartão final areia com 'Inscrições no link da bio' e gaivota. Som: áudio original da aula. Capa do Reel: baquetas no prato com 'Primeiro ritmo'. [TO CONFIRM: autorização dos encarregados de educação para qualquer aluno que apareça; sem autorização, filmar só mãos, baquetas e pés.] [TO CONFIRM: dia/hora das aulas de bateria para teens, se se quiser acrescentar.]"
+   },
+   {
+    "network": "x",
+    "posts": [
+     "Primeiro ritmo, erros, risos e, no fim, o ritmo certo: assim foi a aula de bateria desta semana na Oficina Gaivota 🥁 Não é preciso saber tocar. oficinagaivota.example #OficinaGaivota"
+    ],
+    "design": {
+     "format_and_size": "X 1600x900 (ou vídeo do Reel recortado)",
+     "layout": "Frame do Reel com baquetas, título curto branco sobre faixa azul Douro.",
+     "text_on_image": "Primeiro ritmo 🥁",
+     "colors": [
+      "#1D4E89",
+      "#FFFFFF"
+     ],
+     "fonts": "Títulos: Archivo Black; texto: Work Sans",
+     "image_direction": "Frame real do vídeo, só mãos/baquetas.",
+     "logo_placement": "Gaivota em linha simples, pequena, no canto superior esquerdo (branca sobre foto/azul, azul sobre fundo claro)",
+     "slides": []
+    },
+    "notes": "Versão X do Reel. [TO CONFIRM: autorização dos encarregados de educação para qualquer aluno que apareça; sem autorização, filmar só mãos, baquetas e pés.]"
+   }
+  ],
+  "alternative_hooks": [
+   "Ninguém acerta à primeira 🥁",
+   "30 segundos de uma aula de bateria na Oficina",
+   "Do erro ao ritmo certo"
+  ]
+ },
+ "g07": {
+  "pieces": [
+   {
+    "network": "instagram",
+    "posts": [
+     "Tens uma guitarra parada em casa? 🎸\n\nDurante fevereiro estamos a recolher instrumentos usados:\nguitarras, teclados, peças de bateria.\n\nEntregas na Oficina Gaivota, em Campanhã\nÀs quartas e sextas, à tarde\n\nCada instrumento fica cá para quem quer aprender e não tem como comprar.\nQuem doar recebe um convite para a próxima jam.\n\nPartilha com quem tem um instrumento a apanhar pó.\n\nAté já, na Oficina 🐦\n\n#OficinaGaivota #Campanhã #Porto #MúsicaNoBairro"
+    ],
+    "design": {
+     "format_and_size": "Instagram feed 1080x1350",
+     "layout": "Fundo areia, título a laranja tijolo no topo, foto recortada de instrumentos ao centro, datas e horário a azul Douro em baixo.",
+     "text_on_image": "Recolha de instrumentos / Fevereiro · quartas e sextas",
+     "colors": [
+      "#F3E9D2",
+      "#E4572E",
+      "#1D4E89",
+      "#1A1A1A"
+     ],
+     "fonts": "Títulos: Archivo Black; texto: Work Sans",
+     "image_direction": "Foto real de instrumentos usados da Oficina (guitarra, teclado, tarola) encostados à parede, luz quente. Sem banco de imagens.",
+     "logo_placement": "Gaivota em linha simples, pequena, no canto superior esquerdo (branca sobre foto/azul, azul sobre fundo claro)",
+     "slides": []
+    },
+    "notes": "[TO CONFIRM: horário exato de entrega às quartas e sextas à tarde.] [TO CONFIRM: data da 'próxima jam' para o convite (jam de fevereiro passou para sábado 7/2?).] [TO CONFIRM: aceitamos instrumentos a precisar de arranjo?] [TO CONFIRM: morada completa.]"
+   },
+   {
+    "network": "facebook",
+    "posts": [
+     "Há uma guitarra esquecida no sótão? Um teclado que ninguém usa? 🎸\n\nDurante todo o mês de fevereiro a Oficina recolhe instrumentos usados: guitarras, teclados, peças de bateria.\nPodem entregar na Oficina Gaivota, em Campanhã, às quartas e sextas à tarde.\n\nCada instrumento vai servir para quem quer aprender e não pode comprar. E quem doar recebe um convite para a próxima jam.\n\nQue instrumento têm aí parado? Contem-nos 👇\n\nAté já, na Oficina 🐦\n#OficinaGaivota #Campanhã"
+    ],
+    "design": {
+     "format_and_size": "Facebook 1080x1350",
+     "layout": "Mesmo layout do Instagram: fundo areia, título laranja tijolo, info a azul Douro.",
+     "text_on_image": "Recolha de instrumentos / Fevereiro · quartas e sextas",
+     "colors": [
+      "#F3E9D2",
+      "#E4572E",
+      "#1D4E89"
+     ],
+     "fonts": "Títulos: Archivo Black; texto: Work Sans",
+     "image_direction": "Foto real de instrumentos usados da Oficina, luz quente.",
+     "logo_placement": "Gaivota em linha simples, pequena, no canto superior esquerdo (branca sobre foto/azul, azul sobre fundo claro)",
+     "slides": []
+    },
+    "notes": "Link opcional: oficinagaivota.example. [TO CONFIRM: horário exato de entrega às quartas e sextas à tarde.] [TO CONFIRM: data da 'próxima jam' para o convite (jam de fevereiro passou para sábado 7/2?).] [TO CONFIRM: aceitamos instrumentos a precisar de arranjo?] [TO CONFIRM: morada completa.]"
+   },
+   {
+    "network": "x",
+    "posts": [
+     "Em fevereiro a Oficina Gaivota recolhe instrumentos usados: guitarras, teclados, peças de bateria. Entregas às quartas e sextas à tarde. Quem doar ganha convite para a jam 🎸 oficinagaivota.example #OficinaGaivota"
+    ],
+    "design": {
+     "format_and_size": "X 1600x900",
+     "layout": "Fundo areia, título laranja tijolo à esquerda, foto de instrumentos à direita.",
+     "text_on_image": "Recolha de instrumentos / Fevereiro",
+     "colors": [
+      "#F3E9D2",
+      "#E4572E",
+      "#1D4E89"
+     ],
+     "fonts": "Títulos: Archivo Black; texto: Work Sans",
+     "image_direction": "Foto real de instrumentos usados.",
+     "logo_placement": "Gaivota em linha simples, pequena, no canto superior esquerdo (branca sobre foto/azul, azul sobre fundo claro)",
+     "slides": []
+    },
+    "notes": "Versão X do post de Instagram. [TO CONFIRM: horário exato de entrega às quartas e sextas à tarde.] [TO CONFIRM: data da 'próxima jam' para o convite (jam de fevereiro passou para sábado 7/2?).] [TO CONFIRM: aceitamos instrumentos a precisar de arranjo?] [TO CONFIRM: morada completa.]"
+   }
+  ],
+  "alternative_hooks": [
+   "Esse instrumento parado pode mudar o ano de alguém",
+   "Dá uma segunda vida à tua guitarra 🎸"
+  ]
+ },
+ "g08": {
+  "pieces": [
+   {
+    "network": "x",
+    "posts": [
+     "Mudança de data: a jam de fevereiro na Oficina Gaivota passa de sexta, 6/2, para sábado, 7/2, à mesma hora. Entrada livre 🎶 oficinagaivota.example #OficinaGaivota"
+    ],
+    "design": {
+     "format_and_size": "X 1600x900",
+     "layout": "Template 'Cartaz da jam' horizontal: fundo areia, 'Nova data' a laranja tijolo, data riscada e nova data a azul Douro.",
+     "text_on_image": "Jam de fevereiro: nova data / Sábado, 7 fev",
+     "colors": [
+      "#F3E9D2",
+      "#E4572E",
+      "#1D4E89",
+      "#1A1A1A"
+     ],
+     "fonts": "Títulos: Archivo Black; texto: Work Sans",
+     "image_direction": "Foto real pequena de uma jam anterior, luz quente, ou só tipografia.",
+     "logo_placement": "Gaivota em linha simples, pequena, no canto superior esquerdo (branca sobre foto/azul, azul sobre fundo claro)",
+     "slides": []
+    },
+    "notes": "[TO CONFIRM: em 2027, 6/2 é sábado e 7/2 é domingo. Confirmar dias da semana antes de publicar.] [TO CONFIRM: hora (jams anteriores às 21h00) para escrever a hora explícita, como pede a marca.]"
+   }
+  ],
+  "alternative_hooks": [
+   "Atenção: a jam de fevereiro muda de dia 🎶"
+  ]
+ },
+ "g09": {
+  "pieces": [
+   {
+    "network": "instagram",
+    "posts": [
+     "Nunca é tarde para voltar a tocar 🎸\n\nNas nossas oficinas há adultos a pegar outra vez num instrumento depois de muitos anos.\nUns tocavam em miúdos. Outros pararam quando a vida apertou.\nAgora voltaram, ao lado de quem está a começar agora.\n\nSe também tens uma guitarra parada (ou só a vontade), há lugar para ti.\nNão precisas de te lembrar de nada. Traz o teu instrumento (ou usa um dos nossos).\n\nManda-nos mensagem ou inscreve-te no link da bio.\n\nAté já, na Oficina 🐦\n\n#OficinaGaivota #Campanhã #Porto #MúsicaNoBairro"
+    ],
+    "design": {
+     "format_and_size": "Instagram feed 1080x1350",
+     "layout": "Foto real a toda a página; título curto em Archivo Black branco sobre faixa azul Douro no terço inferior.",
+     "text_on_image": "Nunca é tarde para voltar a tocar",
+     "colors": [
+      "#1D4E89",
+      "#FFFFFF",
+      "#F3E9D2"
+     ],
+     "fonts": "Títulos: Archivo Black; texto: Work Sans",
+     "image_direction": "Foto real de um aluno adulto a tocar numa oficina (com autorização), foco nas mãos, luz quente.",
+     "logo_placement": "Gaivota em linha simples, pequena, no canto superior esquerdo (branca sobre foto/azul, azul sobre fundo claro)",
+     "slides": []
+    },
+    "notes": "[TO CONFIRM: não há citação aprovada de um aluno. Quando houver, com autorização, pode entrar no 2.º parágrafo e no texto da imagem.] Não inventar nomes, idades nem números de alunos. A frase 'Uns tocavam em miúdos. Outros pararam quando a vida apertou' é genérica: [TO CONFIRM: validar que corresponde aos casos reais]."
+   },
+   {
+    "network": "x",
+    "posts": [
+     "Há adultos a voltar a tocar na Oficina Gaivota depois de muitos anos. Nunca é tarde 🎸 Inscrições: oficinagaivota.example #OficinaGaivota"
+    ],
+    "design": {
+     "format_and_size": "X 1600x900",
+     "layout": "Foto real horizontal, título branco sobre faixa azul Douro.",
+     "text_on_image": "Nunca é tarde para voltar a tocar",
+     "colors": [
+      "#1D4E89",
+      "#FFFFFF"
+     ],
+     "fonts": "Títulos: Archivo Black; texto: Work Sans",
+     "image_direction": "Foto real de mãos adultas numa guitarra, luz quente.",
+     "logo_placement": "Gaivota em linha simples, pequena, no canto superior esquerdo (branca sobre foto/azul, azul sobre fundo claro)",
+     "slides": []
+    },
+    "notes": "Versão X. [TO CONFIRM: não há citação aprovada de um aluno. Quando houver, com autorização, pode entrar no 2.º parágrafo e no texto da imagem.] Não inventar nomes, idades nem números de alunos."
+   }
+  ],
+  "alternative_hooks": [
+   "Quando foi a última vez que tocaste?",
+   "A guitarra ficou parada. A vontade não."
+  ]
+ },
+ "g10": {
+  "pieces": [
+   {
+    "network": "instagram",
+    "posts": [
+     "Ninguém fica de fora por não poder pagar. 🐦\n\nÉ assim que funciona a nossa mensalidade com escalões:\nquem pode, paga mais,\npara que outros possam pagar menos.\n\nSimples. É o bairro a cuidar do bairro.\n\nQueres saber em que escalão ficas? Manda-nos mensagem direta e explicamos tudo, sem complicações.\n\nGuarda este post e partilha com quem acha que a música não é para si.\n\nAté já, na Oficina 🐦\n\n#OficinaGaivota #Campanhã #Porto #MúsicaNoBairro"
+    ],
+    "design": {
+     "format_and_size": "Instagram carrossel 1080x1350, 5 slides",
+     "layout": "Template 'Carrossel oficina': capa com foto + 4 slides de texto. Slides de texto com fundo areia, frase principal em Archivo Black azul Douro, palavra-chave a laranja tijolo.",
+     "text_on_image": "Capa: Como funciona a mensalidade?",
+     "colors": [
+      "#1D4E89",
+      "#F3E9D2",
+      "#E4572E",
+      "#1A1A1A"
+     ],
+     "fonts": "Títulos: Archivo Black; texto: Work Sans",
+     "image_direction": "Capa: foto real de um grupo a tocar junto na Oficina, luz quente. Sem banco de imagens.",
+     "logo_placement": "Gaivota em linha simples, pequena, no canto superior esquerdo (branca sobre foto/azul, azul sobre fundo claro)",
+     "slides": [
+      "Capa (foto): Como funciona a mensalidade?",
+      "Slide 2: Paga quem pode mais",
+      "Slide 3: Para que outros paguem menos",
+      "Slide 4: Ninguém fica de fora por não poder pagar",
+      "Slide 5: Detalhes por mensagem direta"
+     ]
+    },
+    "notes": "Não mencionar valores nem número de escalões: os detalhes explicam-se por mensagem direta. Emojis: 2 (🐦 no início e na assinatura)."
+   },
+   {
+    "network": "facebook",
+    "posts": [
+     "Como funciona a mensalidade na Oficina? 🎶\n\nTemos escalões: quem pode, paga mais, para que outros possam pagar menos. Assim ninguém fica de fora por não poder pagar.\n\nPais e vizinhos: se têm dúvidas sobre o escalão certo para a vossa família, mandem-nos mensagem e explicamos com calma.\n\nO que acham desta forma de dividir? Contem-nos nos comentários 👇\n\nAté já, na Oficina 🐦\n#OficinaGaivota #Campanhã"
+    ],
+    "design": {
+     "format_and_size": "Facebook carrossel 1080x1350, 5 slides",
+     "layout": "Mesmo carrossel do Instagram: capa com foto e 4 slides de texto em fundo areia.",
+     "text_on_image": "Capa: Como funciona a mensalidade?",
+     "colors": [
+      "#1D4E89",
+      "#F3E9D2",
+      "#E4572E"
+     ],
+     "fonts": "Títulos: Archivo Black; texto: Work Sans",
+     "image_direction": "Foto real de famílias/grupo numa oficina, luz quente. Sem menores sem autorização.",
+     "logo_placement": "Gaivota em linha simples, pequena, no canto superior esquerdo (branca sobre foto/azul, azul sobre fundo claro)",
+     "slides": [
+      "Capa (foto): Como funciona a mensalidade?",
+      "Slide 2: Paga quem pode mais",
+      "Slide 3: Para que outros paguem menos",
+      "Slide 4: Ninguém fica de fora por não poder pagar",
+      "Slide 5: Detalhes por mensagem direta"
+     ]
+    },
+    "notes": "Não mencionar valores nem número de escalões: os detalhes explicam-se por mensagem direta. Link opcional: oficinagaivota.example."
+   },
+   {
+    "network": "x",
+    "posts": [
+     "Na Oficina Gaivota a mensalidade tem escalões: quem pode paga mais, para que outros paguem menos. Ninguém fica de fora 🐦 Detalhes por mensagem. #OficinaGaivota"
+    ],
+    "design": {
+     "format_and_size": "X 1600x900",
+     "layout": "Fundo areia, frase em Archivo Black azul Douro, 'ninguém fica de fora' a laranja tijolo.",
+     "text_on_image": "Ninguém fica de fora",
+     "colors": [
+      "#F3E9D2",
+      "#1D4E89",
+      "#E4572E"
+     ],
+     "fonts": "Títulos: Archivo Black; texto: Work Sans",
+     "image_direction": "Só tipografia, ou foto real de grupo a tocar.",
+     "logo_placement": "Gaivota em linha simples, pequena, no canto superior esquerdo (branca sobre foto/azul, azul sobre fundo claro)",
+     "slides": []
+    },
+    "notes": "Versão X. Não mencionar valores nem número de escalões: os detalhes explicam-se por mensagem direta."
+   }
+  ],
+  "alternative_hooks": [
+   "Quem pode paga mais. Ninguém fica de fora.",
+   "A música não devia depender da carteira"
+  ]
+ }
+}

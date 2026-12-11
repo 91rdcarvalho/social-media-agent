@@ -49,11 +49,52 @@ Open this folder in Claude Code, then:
 /social-post <new-client> setup
 ```
 
+## Evaluation: does the brand profile help?
+
+Each of 20 briefs ([`evals/briefs.yaml`](evals/briefs.yaml), 10 per demo client, 7 of them traps with
+missing facts) was written twice by Claude, in fresh sessions that saw nothing else:
+with a **plain prompt** (platform rules only) and with the **brand profile** (voice rules, audience,
+colours, past posts). Both outputs were then graded in two ways.
+
+**1. Code checks** ([`checks.py`](src/smagent/checks.py)): rules from each client's
+[`rules.yaml`](clients/oficina-gaivota/brand/rules.yaml) — hashtag counts and required tags, banned
+words, emoji limit, signature line, brand colours in the design brief, paired networks, no prices,
+platform limits, and no numbers that aren't in the brief or the brand files.
+
+| Version | Checks passed | Drafts passing every check |
+|---|---|---|
+| Plain prompt | 71% [67–76] | 0 of 20 |
+| Brand profile | 100% | 20 of 20 |
+
+The plain prompt mostly failed rules it had no way of knowing (brand colours in 20 of 20 drafts,
+hashtag counts in 15, the signature in 8, the paired X post in 7). **Neither version invented a number,
+price or quote**: on all 7 trap briefs both wrote `[TO CONFIRM: …]` instead.
+
+**2. Human blind comparison.** I judged the 20 pairs myself on a
+[page](evals/human/build_page.py) showing A and B in random order, asking which one I'd publish with
+the fewest edits.
+
+| | Brand preferred | Plain preferred | About the same | Brand win rate (95% bootstrap interval) |
+|---|---|---|---|---|
+| All 20 briefs | 7 | 12 | 1 | 0.38 [0.17–0.60] |
+| Personal brand | 4 | 6 | 0 | 0.40 [0.10–0.70] |
+| Fictional association | 3 | 6 | 1 | 0.35 [0.10–0.65] |
+
+**What this shows.** The brand profile makes drafts follow the rules, every time. It did *not* make them
+better to read: I preferred the plain version slightly more often, though with 20 pairs the interval
+includes "no difference". Length doesn't explain it (I picked the shorter draft in 13 of 19). Following
+a brand's rules and writing a good post are different things, and the profile only guarantees the first.
+Limits: one judge, who knows both brands (so the comparison isn't fully blind), and 20 pairs.
+
+Reproduce: `python evals/human/prepare.py` writes the writing tasks, `build_page.py` the comparison
+page, `score.py choices.json` the tables. With an API key, `evals/run_eval.py` runs the same comparison
+with Claude as the judge (judged twice per pair, order swapped).
+
 ## Roadmap
 
 The current version is a prompt-driven agent. Next, to make it a measurable system:
 
 1. **Structured brand extraction**: guideline PDFs and past posts → a validated brand profile (JSON schema).
 2. **Example retrieval**: choose the past posts most similar to each brief as style examples, instead of reading all of them.
-3. **Checks**: hard rules (length, hashtags, banned words, dates) checked in code; a reviewer model scores each draft against the brand's own voice rules.
-4. **Evaluation**: does the brand profile plus retrieved examples beat a plain prompt? Blind pairwise comparisons and rubric scores on a fixed set of briefs.
+3. ~~**Checks**: hard rules checked in code~~ (done, `src/smagent/checks.py`).
+4. ~~**Evaluation**: brand profile vs plain prompt~~ (done, above). Next: find out *why* the plain drafts read better, change the brand prompt, and re-run the same comparison; more judges than one.

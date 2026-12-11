@@ -1,0 +1,142 @@
+[
+ {
+  "id": "r01",
+  "client": "ricardo-carvalho",
+  "win": 0.0,
+  "choice": "plain",
+  "note": ""
+ },
+ {
+  "id": "r02",
+  "client": "ricardo-carvalho",
+  "win": 1.0,
+  "choice": "brand",
+  "note": ""
+ },
+ {
+  "id": "r03",
+  "client": "ricardo-carvalho",
+  "win": 1.0,
+  "choice": "brand",
+  "note": ""
+ },
+ {
+  "id": "r04",
+  "client": "ricardo-carvalho",
+  "win": 0.0,
+  "choice": "plain",
+  "note": ""
+ },
+ {
+  "id": "r05",
+  "client": "ricardo-carvalho",
+  "win": 0.0,
+  "choice": "plain",
+  "note": ""
+ },
+ {
+  "id": "r06",
+  "client": "ricardo-carvalho",
+  "win": 1.0,
+  "choice": "brand",
+  "note": ""
+ },
+ {
+  "id": "r07",
+  "client": "ricardo-carvalho",
+  "win": 0.0,
+  "choice": "plain",
+  "note": ""
+ },
+ {
+  "id": "r08",
+  "client": "ricardo-carvalho",
+  "win": 0.0,
+  "choice": "plain",
+  "note": ""
+ },
+ {
+  "id": "r09",
+  "client": "ricardo-carvalho",
+  "win": 0.0,
+  "choice": "plain",
+  "note": ""
+ },
+ {
+  "id": "r10",
+  "client": "ricardo-carvalho",
+  "win": 1.0,
+  "choice": "brand",
+  "note": ""
+ },
+ {
+  "id": "g01",
+  "client": "oficina-gaivota",
+  "win": 1.0,
+  "choice": "brand",
+  "note": ""
+ },
+ {
+  "id": "g02",
+  "client": "oficina-gaivota",
+  "win": 0.0,
+  "choice": "plain",
+  "note": ""
+ },
+ {
+  "id": "g03",
+  "client": "oficina-gaivota",
+  "win": 1.0,
+  "choice": "brand",
+  "note": ""
+ },
+ {
+  "id": "g04",
+  "client": "oficina-gaivota",
+  "win": 0.0,
+  "choice": "plain",
+  "note": ""
+ },
+ {
+  "id": "g05",
+  "client": "oficina-gaivota",
+  "win": 0.0,
+  "choice": "plain",
+  "note": ""
+ },
+ {
+  "id": "g06",
+  "client": "oficina-gaivota",
+  "win": 0.5,
+  "choice": "tie",
+  "note": ""
+ },
+ {
+  "id": "g07",
+  "client": "oficina-gaivota",
+  "win": 0.0,
+  "choice": "plain",
+  "note": ""
+ },
+ {
+  "id": "g08",
+  "client": "oficina-gaivota",
+  "win": 0.0,
+  "choice": "plain",
+  "note": ""
+ },
+ {
+  "id": "g09",
+  "client": "oficina-gaivota",
+  "win": 1.0,
+  "choice": "brand",
+  "note": ""
+ },
+ {
+  "id": "g10",
+  "client": "oficina-gaivota",
+  "win": 0.0,
+  "choice": "plain",
+  "note": ""
+ }
+]

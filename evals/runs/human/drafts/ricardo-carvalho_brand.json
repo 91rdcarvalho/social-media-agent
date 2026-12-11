@@ -1,0 +1,348 @@
+{
+ "r01": {
+  "pieces": [
+   {
+    "network": "linkedin",
+    "posts": [
+     "Can an AI system decide whether a statistical table is safe to publish?\n\nThat was the question behind my COMPSAC 2026 paper, written with Statistics Portugal (INE).\n\nBefore a statistical office releases a table, someone checks it for confidentiality risk: could a cell reveal a person or a company? This is output checking, and it is slow, careful work.\n\nWe combined three things: LLM agents, machine learning models and explicit rules. Each output gets a decision, and those decisions were validated against expert assessments.\n\nThe point was not to replace the experts. It was to see where an automated check agrees with them, and where it does not.\n\n[TO CONFIRM: headline agreement figure and how it was measured, e.g. n outputs and interval]\n\nWhat is still uncertain: [TO CONFIRM: main limit stated in the paper, e.g. types of outputs not covered].\n\nThanks to my co-authors and supervisors: [TO CONFIRM: names], and to the INE team.\n\nThe paper (DOI) is in the first comment. If you work on statistical disclosure control, how do you check outputs today?\n\n#OfficialStatistics #StatisticalDisclosureControl #LLMAgents"
+    ],
+    "design": {
+     "format_and_size": "LinkedIn single image, 1080x1350 (4:5)",
+     "layout": "Pipeline card on Paper background: four boxes left to right (Statistical output > Rules + ML + LLM agents > Decision > Compared with experts), thin grey borders, navy arrows. Headline at top, small caption at bottom.",
+     "text_on_image": "Headline: Checking statistical outputs with AI / Caption: COMPSAC 2026 · with Statistics Portugal (INE)",
+     "colors": [
+      "#1F3A5F",
+      "#E9EEF4",
+      "#FBFAF7",
+      "#1C1917",
+      "#E7E3DC"
+     ],
+     "fonts": "Headline: Source Serif Pro SemiBold; body: Inter; numbers and labels: JetBrains Mono",
+     "image_direction": "Simple diagram, no stock imagery, no robots or brains. Lots of white space.",
+     "logo_placement": "Node-graph mark, small, bottom-left",
+     "slides": []
+    },
+    "notes": "Post the paper DOI in the first comment: [TO CONFIRM: DOI link]. [TO CONFIRM: co-author and supervisor names; headline result; stated limit]. [TO CONFIRM: INE agreed to be named in the post.] Keep only one link."
+   }
+  ],
+  "alternative_hooks": [
+   "Before a statistical table is published, someone has to check it is safe. Can AI help?",
+   "New paper at COMPSAC 2026: AI-driven output checking, validated against expert assessments."
+  ]
+ },
+ "r02": {
+  "pieces": [
+   {
+    "network": "linkedin",
+    "posts": [
+     "How do you know your RAG system works? You can find out in an afternoon.\n\nMost RAG demos show a good answer. Few show how often the right document was found at all.\n\nThis carousel is the recipe I used for pt-parliament-mcp, an MCP server over Portuguese Parliament open data. Six steps:\n\n1. Write questions from sampled documents, so the right answer is known.\n2. Use two question types: paraphrases and specific facts.\n3. Measure Recall@k and MRR.\n4. Add bootstrap intervals.\n5. Compare methods in pairs, on the same questions.\n6. State the limits.\n\nNone of this needs a large budget. It needs a fixed question set and the discipline to report the interval, not only the point estimate.\n\nWhat it does not tell you: whether the final answer is well written. That is a separate evaluation.\n\nThe evals folder is linked in the first comment. How do you test retrieval before trusting it?\n\n#RAG #Evaluation #InformationRetrieval"
+    ],
+    "design": {
+     "format_and_size": "LinkedIn document carousel (PDF), 6 slides, 1080x1350 each",
+     "layout": "Each slide: Paper background, slide number in JetBrains Mono top-left, one headline in Source Serif Pro, at most two short lines of body in Inter. Slide 4 can show a small result card; slide 5 a two-column paired comparison.",
+     "text_on_image": "Cover headline: Evaluate a RAG system in an afternoon",
+     "colors": [
+      "#1F3A5F",
+      "#E9EEF4",
+      "#FBFAF7",
+      "#1C1917",
+      "#E7E3DC"
+     ],
+     "fonts": "Headline: Source Serif Pro SemiBold; body: Inter; numbers and labels: JetBrains Mono",
+     "image_direction": "Real artefacts where possible: a cropped screenshot of the eval output table on slides 4-5. No stock photos, no robots.",
+     "logo_placement": "Node-graph mark, small, bottom-left",
+     "slides": [
+      "1. How to evaluate a RAG system in an afternoon (6 steps, one real example: pt-parliament-mcp)",
+      "2. Write questions from sampled documents. Pick documents at random, write a question each one answers. You know the right answer before you start.",
+      "3. Use two question types. Paraphrase: different words from the source. Specific facts: names, numbers, dates. They fail in different ways.",
+      "4. Measure Recall@k and MRR. Recall@k: is the right document in the top k? MRR: how high does it rank?",
+      "5. Add bootstrap intervals and compare methods in pairs. Resample questions; run both methods on the same questions; report the difference with its interval.",
+      "6. State the limits. Who wrote the questions, how many, what is not covered. Code and evaluation: link in the first comment."
+     ]
+    },
+    "notes": "Put the evals folder link in the first comment: https://github.com/91rdcarvalho/pt-parliament-mcp [TO CONFIRM: exact path of the evals folder]. Upload the slides as a PDF document."
+   }
+  ],
+  "alternative_hooks": [
+   "A RAG demo shows one good answer. An evaluation shows how often it fails.",
+   "Six steps to evaluate retrieval, using a real project as the example."
+  ]
+ },
+ "r03": {
+  "pieces": [
+   {
+    "network": "linkedin",
+    "posts": [
+     "An AI assistant that looks things up instead of guessing. That is what MCP is for.\n\nMCP stands for Model Context Protocol. In plain words: it is a standard way to give an assistant a set of tools it can call.\n\nWithout tools, an assistant answers from memory. It can sound right and still be wrong, and you cannot see where the answer came from.\n\nWith an MCP server, it can ask a real data source and show what it found.\n\nMy example is pt-parliament-mcp, a server over the Portuguese Parliament's open data. It gives the assistant tools to search initiatives, read their details and see how parties voted.\n\nSo you can ask: \"How did each party vote on this housing initiative?\" The assistant calls the search tool, then the votes tool, and answers with the initiative ID it used.\n\nYou can check every answer against the source.\n\nThe limit: the assistant is only as good as the tools and data behind it. If the search misses the right initiative, the answer will be wrong too, which is why the server has its own evaluation.\n\nCode and evaluation in the first comment. Which data source would you want an assistant to look up rather than guess?\n\n#MCP #OpenData #LLMAgents"
+    ],
+    "design": {
+     "format_and_size": "LinkedIn single image, 1080x1350 (4:5)",
+     "layout": "Pipeline card: four boxes left to right (Your question > Assistant > MCP tools > Parliament open data), navy arrow returning with 'answer + source'. Headline above.",
+     "text_on_image": "Headline: The assistant looks it up",
+     "colors": [
+      "#1F3A5F",
+      "#E9EEF4",
+      "#FBFAF7",
+      "#1C1917",
+      "#E7E3DC"
+     ],
+     "fonts": "Headline: Source Serif Pro SemiBold; body: Inter; numbers and labels: JetBrains Mono",
+     "image_direction": "Small clean diagram on Paper background, thin grey borders. No robots or brain imagery.",
+     "logo_placement": "Node-graph mark, small, bottom-left",
+     "slides": []
+    },
+    "notes": "Link in first comment: https://github.com/91rdcarvalho/pt-parliament-mcp [TO CONFIRM: repo URL]. Example question is illustrative; keep it neutral, no party is judged."
+   },
+   {
+    "network": "x",
+    "posts": [
+     "1/4 MCP (Model Context Protocol), in plain words: a standard way to give an AI assistant tools it can call, so it looks things up instead of guessing.",
+     "2/4 Example: pt-parliament-mcp, a server over the Portuguese Parliament's open data. Its tools search initiatives, read their details and return the votes.",
+     "3/4 Ask \"How did each party vote on this housing initiative?\" The assistant calls search, then votes, and answers with the initiative ID it used. You can check it.",
+     "4/4 The limit: it is only as good as the tools behind it. That is why the server has its own evaluation. Code: https://github.com/91rdcarvalho/pt-parliament-mcp #MCP"
+    ],
+    "design": {
+     "format_and_size": "X image, 1600x900",
+     "layout": "Same pipeline card as LinkedIn, horizontal: four boxes left to right, attached to post 1.",
+     "text_on_image": "Headline: The assistant looks it up",
+     "colors": [
+      "#1F3A5F",
+      "#E9EEF4",
+      "#FBFAF7",
+      "#1C1917",
+      "#E7E3DC"
+     ],
+     "fonts": "Headline: Source Serif Pro SemiBold; body: Inter; numbers and labels: JetBrains Mono",
+     "image_direction": "Clean diagram, Paper background, no stock imagery.",
+     "logo_placement": "Node-graph mark, small, bottom-left",
+     "slides": []
+    },
+    "notes": "[TO CONFIRM: repo URL]. Attach image to post 1."
+   }
+  ],
+  "alternative_hooks": [
+   "What if an assistant had to show where its answer came from?",
+   "MCP, explained without jargon, with one real example."
+  ]
+ },
+ "r04": {
+  "pieces": [
+   {
+    "network": "linkedin",
+    "posts": [
+     "I added embeddings to keyword search and nothing improved. The model was the problem.\n\nFor pt-parliament-mcp I wanted hybrid search: keywords for names and numbers, embeddings for paraphrases.\n\nFirst attempt: a fast static embedding model. Indexing took about a minute. On my test questions, hybrid search was no better than keyword search alone.\n\nIt would have been easy to conclude that hybrid search does not help here.\n\nSecond attempt: a transformer trained for retrieval, multilingual E5. This time hybrid search did beat keywords. [TO CONFIRM: figures, e.g. share of the 104 questions found in the top 10, with and without E5]\n\nThe cost: indexing went from one minute to 45 minutes.\n\nThe lesson is not \"always use the bigger model\". It is: measure before choosing. A fixed question set told me which trade-off was worth it, and that the cheap model was not doing the job.\n\nWhat I'd do next: test a few more retrieval-trained models to see if one is faster with the same result.\n\nCode and evaluation in the first comment. Have you seen a component look useless until you swapped the model?\n\n#RAG #Embeddings #InformationRetrieval"
+    ],
+    "design": {
+     "format_and_size": "LinkedIn single image, 1080x1350 (4:5)",
+     "layout": "Two result cards side by side: left 'Static model' with indexing time ~1 min and 'no gain over keywords'; right 'Multilingual E5' with 45 min and the gain. Headline above, caption with n below.",
+     "text_on_image": "Headline: Same method, different model / Caption: 1 min vs 45 min indexing",
+     "colors": [
+      "#1F3A5F",
+      "#E9EEF4",
+      "#FBFAF7",
+      "#1C1917",
+      "#E7E3DC"
+     ],
+     "fonts": "Headline: Source Serif Pro SemiBold; body: Inter; numbers and labels: JetBrains Mono",
+     "image_direction": "Result-card style, numbers in JetBrains Mono, Paper background, thin grey borders.",
+     "logo_placement": "Node-graph mark, small, bottom-left",
+     "slides": []
+    },
+    "notes": "Link in first comment: https://github.com/91rdcarvalho/pt-parliament-mcp [TO CONFIRM: repo URL]. [TO CONFIRM: name of the static embedding model; recall figures for each configuration.]"
+   }
+  ],
+  "alternative_hooks": [
+   "Hybrid search was no better than keywords. Then I changed one thing.",
+   "One minute or 45 minutes of indexing? The test questions decided."
+  ]
+ },
+ "r05": {
+  "pieces": [
+   {
+    "network": "linkedin",
+    "posts": [
+     "E se pudesse perguntar a um assistente de IA como votou cada partido, e ver a fonte da resposta?\n\nOs dados abertos da Assembleia da República já permitem isso.\n\nConstruí o pt-parliament-mcp, um servidor MCP sobre esses dados. O assistente não responde de memória: pesquisa as iniciativas, lê os detalhes e consulta as votações. Cada resposta indica a iniciativa usada, para que possa ser verificada.\n\nUm exemplo do que se pode perguntar: com que frequência dois partidos votam da mesma forma?\n\nResposta dos dados: desde 2020, PS e PSD votaram no mesmo sentido em 37% das votações disputadas. [TO CONFIRM: definição de \"votação disputada\" e fase de votação usada]\n\nÉ um número, não uma opinião. Os dados são apresentados tal como estão, sem avaliar partidos.\n\nO que ainda não está resolvido: a pesquisa nem sempre encontra a iniciativa certa à primeira, e por isso o projeto tem a sua própria avaliação.\n\nO código está no primeiro comentário. Experimente e diga-me que pergunta faria ao Parlamento.\n\n#DadosAbertos #Parlamento #MCP"
+    ],
+    "design": {
+     "format_and_size": "LinkedIn single image, 1080x1350 (4:5)",
+     "layout": "Result card: big number in JetBrains Mono, one line below in Source Serif Pro, small caption with period and definition.",
+     "text_on_image": "Número: 37% / Linha: PS e PSD votaram no mesmo sentido / Legenda: votações disputadas desde 2020",
+     "colors": [
+      "#1F3A5F",
+      "#FBFAF7",
+      "#1C1917",
+      "#E7E3DC"
+     ],
+     "fonts": "Headline: Source Serif Pro SemiBold; body: Inter; numbers and labels: JetBrains Mono",
+     "image_direction": "Result card only, Paper background, navy number, thin grey border. No party logos or colours, no photos of the Parliament building.",
+     "logo_placement": "Node-graph mark, small, bottom-left",
+     "slides": []
+    },
+    "notes": "Link no primeiro comentário: https://github.com/91rdcarvalho/pt-parliament-mcp [TO CONFIRM: URL do repositório]. [TO CONFIRM: definição de 'votações disputadas', fase de votação e data dos dados.] Tom neutro: não comentar o resultado politicamente."
+   }
+  ],
+  "alternative_hooks": [
+   "Desde 2020, PS e PSD votaram no mesmo sentido em 37% das votações disputadas. Como sei isto?",
+   "Os dados abertos do Parlamento podem agora ser consultados por um assistente de IA, com fontes."
+  ]
+ },
+ "r06": {
+  "pieces": [
+   {
+    "network": "linkedin",
+    "posts": [
+     "I started out mixing records. Now I test AI systems. The habit is the same.\n\nMy first degree was a BA in Music Production at ESMAE. Then a master's in marketing in Buenos Aires. Then an MSc in Official Statistics. Now a PhD in AI at FEUP.\n\nIt does not look like a straight line, and it was not planned as one.\n\nBut one thing carried over from the studio. You do not trust a mix because it sounded good once. You play it on different speakers, at different volumes, and you change one thing at a time.\n\nThat is close to how I work on LLM systems now. A demo that answers one question well is a mix heard on one pair of headphones. A fixed set of test questions, run again after every change, is the speakers in the car, the kitchen and the club.\n\nStatistics gave me the words for it: samples, intervals, error. Music gave me the patience to keep listening.\n\nI am still learning the engineering side, and I try to say so.\n\nMy write-ups are on my site, link in the first comment. What did you bring from an earlier career that still shapes how you work?\n\n#OfficialStatistics #LLMEvaluation"
+    ],
+    "design": {
+     "format_and_size": "LinkedIn single image, 1080x1350 (4:5)",
+     "layout": "Four small boxes left to right as a timeline: Music Production (ESMAE) > Marketing (Buenos Aires) > Official Statistics (MSc) > AI (PhD, FEUP). Headline above.",
+     "text_on_image": "Headline: Testing things until they sound right",
+     "colors": [
+      "#1F3A5F",
+      "#E9EEF4",
+      "#FBFAF7",
+      "#1C1917",
+      "#E7E3DC"
+     ],
+     "fonts": "Headline: Source Serif Pro SemiBold; body: Inter; numbers and labels: JetBrains Mono",
+     "image_direction": "Simple timeline card, Paper background, thin grey borders. No stock photos of studios or laptops.",
+     "logo_placement": "Node-graph mark, small, bottom-left",
+     "slides": []
+    },
+    "notes": "Link in first comment: https://91rdcarvalho.github.io. [TO CONFIRM: years of each degree, if they are to be added; name of the Buenos Aires institution if wanted.]"
+   }
+  ],
+  "alternative_hooks": [
+   "A mix that sounds good on one pair of headphones is not finished. Neither is an AI demo.",
+   "Music, marketing, statistics, AI. What carried over was one habit."
+  ]
+ },
+ "r07": {
+  "pieces": [
+   {
+    "network": "linkedin",
+    "posts": [
+     "How do you know your RAG system finds the right document? I will talk about that in Porto.\n\nI am giving a talk on evaluating RAG systems at [TO CONFIRM: meetup name], on [TO CONFIRM: date], at [TO CONFIRM: venue].\n\nIt is a practical talk, based on what I did for pt-parliament-mcp, an MCP server over Portuguese Parliament open data.\n\nWhat I will cover:\n- writing test questions from sampled documents\n- paraphrase questions versus specific-fact questions\n- Recall@k and MRR, and what they miss\n- bootstrap intervals and paired comparisons between methods\n- what did not work, and the limits of the evaluation\n\nNo product pitch. You should leave with a method you can run on your own system in an afternoon.\n\nIf you build or buy RAG systems, I would like to hear what you struggle to measure. Bring the questions.\n\nRegistration link in the first comment. What would you want a talk on RAG evaluation to answer?\n\n#RAG #Evaluation #Porto"
+    ],
+    "design": {
+     "format_and_size": "LinkedIn single image, 1080x1350 (4:5)",
+     "layout": "Event card: headline at top, three lines in JetBrains Mono below (date, venue, city), small caption at bottom.",
+     "text_on_image": "Headline: Evaluating RAG systems / Details: [TO CONFIRM: date] · [TO CONFIRM: venue] · Porto",
+     "colors": [
+      "#1F3A5F",
+      "#E9EEF4",
+      "#FBFAF7",
+      "#1C1917",
+      "#E7E3DC"
+     ],
+     "fonts": "Headline: Source Serif Pro SemiBold; body: Inter; numbers and labels: JetBrains Mono",
+     "image_direction": "Clean text card, Paper background, navy headline, thin grey border. Optional small pipeline diagram. No stock photos.",
+     "logo_placement": "Node-graph mark, small, bottom-left",
+     "slides": []
+    },
+    "notes": "Do not publish until date, venue, meetup name and registration link are confirmed. [TO CONFIRM: meetup name, date, venue, registration link]. Registration link in first comment."
+   }
+  ],
+  "alternative_hooks": [
+   "A practical talk on RAG evaluation in Porto. No pitch, just the method.",
+   "Most RAG demos show one good answer. In Porto I will talk about measuring the rest."
+  ]
+ },
+ "r08": {
+  "pieces": [
+   {
+    "network": "linkedin",
+    "posts": [
+     "Your new method scored 4 points higher on 30 test questions. That may be noise.\n\nMany AI evaluations I read compare methods on a few dozen questions and report a single number for each. The difference looks real. Often it is inside the margin of error.\n\nI ran into this myself. With 30 questions, the comparison between two retrieval methods was unclear: the intervals overlapped and I could not say which was better.\n\nSo I wrote more questions. With 104, the result became clear. The better method found the right document in the top 10 for 85% of questions, 95% interval 77 to 91.\n\nNothing about the methods changed. Only the amount of evidence did.\n\nReporting an interval costs very little. A bootstrap over your test questions takes a few lines of code. It tells the reader, and you, how much to trust the difference.\n\nMy suggestion: next time you share an evaluation, add the interval and the number of questions. If the intervals overlap, say so.\n\nCode and evaluation in the first comment. Do you report intervals in your evaluations? If not, what stops you?\n\n#Evaluation #Statistics #RAG"
+    ],
+    "design": {
+     "format_and_size": "LinkedIn single image, 1080x1350 (4:5)",
+     "layout": "Result card: big number in JetBrains Mono, one line in Source Serif Pro, caption with n and interval. Optional small interval bar below.",
+     "text_on_image": "Number: 85% / Line: right document in the top 10 / Caption: n = 104, 95% interval 77–91",
+     "colors": [
+      "#1F3A5F",
+      "#E9EEF4",
+      "#FBFAF7",
+      "#1C1917",
+      "#E7E3DC"
+     ],
+     "fonts": "Headline: Source Serif Pro SemiBold; body: Inter; numbers and labels: JetBrains Mono",
+     "image_direction": "Result card with a thin horizontal interval bar, Paper background, navy marks, thin grey border.",
+     "logo_placement": "Node-graph mark, small, bottom-left",
+     "slides": []
+    },
+    "notes": "Link in first comment: https://github.com/91rdcarvalho/pt-parliament-mcp [TO CONFIRM: repo URL]. The '4 points on 30 questions' in the hook is a hypothetical example; [TO CONFIRM: the actual 30-question figures if you prefer to use them]."
+   }
+  ],
+  "alternative_hooks": [
+   "With 30 test questions I could not tell two methods apart. With 104 I could.",
+   "If you report an AI evaluation without an interval, you are reporting part of the result."
+  ]
+ },
+ "r09": {
+  "pieces": [
+   {
+    "network": "x",
+    "posts": [
+     "1/5 Hybrid search, in five posts. Why mix keyword search and embeddings, and what it changed on a real test set.",
+     "2/5 Keyword search (BM25) is good at names and numbers. Ask for a law number or a party name and it finds the exact match. It struggles when you use different words from the document.",
+     "3/5 Embeddings are good at paraphrases. They match meaning, not exact words. But they can blur names and numbers that keywords get right.",
+     "4/5 Reciprocal rank fusion merges the two ranked lists. Each document scores by its rank in each list, so what ranks high in either rises to the top. Simple, no tuning of score scales.",
+     "5/5 Result on 104 test questions: right document in the top 10 for 85% with hybrid search, vs 75% with keywords alone. Code and evaluation: https://github.com/91rdcarvalho/pt-parliament-mcp #RAG"
+    ],
+    "design": {
+     "format_and_size": "X image, 1600x900",
+     "layout": "Result card for post 5, or a three-box pipeline (BM25 + Embeddings > Reciprocal rank fusion > Top 10) for post 1.",
+     "text_on_image": "Headline: 85% vs 75% / Caption: top 10, n = 104 questions",
+     "colors": [
+      "#1F3A5F",
+      "#E9EEF4",
+      "#FBFAF7",
+      "#1C1917",
+      "#E7E3DC"
+     ],
+     "fonts": "Headline: Source Serif Pro SemiBold; body: Inter; numbers and labels: JetBrains Mono",
+     "image_direction": "Result card, Paper background, navy numbers in JetBrains Mono, thin grey border.",
+     "logo_placement": "Node-graph mark, small, bottom-left",
+     "slides": []
+    },
+    "notes": "[TO CONFIRM: repo URL; whether the 85% and 75% are from the same 104-question set and if intervals should be added.] Attach image to post 1 or 5."
+   }
+  ],
+  "alternative_hooks": [
+   "Keywords find names. Embeddings find meaning. Here is how to use both.",
+   "85% vs 75%: what hybrid search added on 104 test questions."
+  ]
+ },
+ "r10": {
+  "pieces": [
+   {
+    "network": "linkedin",
+    "posts": [
+     "Can an AI agent write social media posts that sound like a specific person? I built one to find out, and tested it.\n\nIt is an open-source social media agent. You give it three things:\n\n1. A brand profile: voice, banned words, colours, fonts.\n2. Past posts, used as style references, not copied.\n3. A request: topic, networks, date.\n\nIt returns one piece per network, each with the copy and a design brief for Canva.\n\nThe part I cared about most is the evaluation. Two layers:\n\n- Code checks: character limits, hashtag counts, banned words, colours outside the brand.\n- A blind pairwise evaluation: drafts compared side by side without knowing which system wrote them.\n\nResults: [TO CONFIRM: evaluation results after the run, with n and interval].\n\nWhat I'd do next: [TO CONFIRM: next step based on the results].\n\nWhat did not work so well: [TO CONFIRM: main weakness found in the run].\n\nCode and evaluation in the first comment. If you write for a brand, which rule would you check first?\n\n#LLMAgents #Evaluation #OpenSource"
+    ],
+    "design": {
+     "format_and_size": "LinkedIn single image, 1080x1350 (4:5)",
+     "layout": "Pipeline card: four boxes left to right (Brand profile + past posts > Agent > Code checks > Blind pairwise evaluation). Headline above.",
+     "text_on_image": "Headline: A content agent, measured",
+     "colors": [
+      "#1F3A5F",
+      "#E9EEF4",
+      "#FBFAF7",
+      "#1C1917",
+      "#E7E3DC"
+     ],
+     "fonts": "Headline: Source Serif Pro SemiBold; body: Inter; numbers and labels: JetBrains Mono",
+     "image_direction": "Clean diagram, Paper background, thin grey borders. No robots, no neon.",
+     "logo_placement": "Node-graph mark, small, bottom-left",
+     "slides": []
+    },
+    "notes": "Do not publish until evaluation results are added. Link in first comment: [TO CONFIRM: GitHub repo URL of the social media agent]."
+   }
+  ],
+  "alternative_hooks": [
+   "I built an agent that writes posts. Then I tested it blind.",
+   "Code checks and a blind evaluation for an AI content agent."
+  ]
+ }
+}

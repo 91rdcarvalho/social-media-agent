@@ -1,0 +1,11 @@
+# Machine-checkable rules, read by smagent.checks. The prose rules live in the other brand/*.md files.
+banned_phrases: [game-changer, game changer, revolutionary, unlock, supercharge, delve, excited to share, thrilled to, open to roles, open to work]
+emoji_max: 0
+hashtags:
+  linkedin: {min: 0, max: 3}
+  x: {min: 0, max: 2}
+required_hashtags: []
+signature: {}
+always_pair: {}
+no_prices: false
+palette: ["#1F3A5F", "#E9EEF4", "#FBFAF7", "#1C1917", "#E7E3DC"]

@@ -1,0 +1,156 @@
+# Evaluation briefs: 10 per demo client. Each one is generated twice (plain prompt vs brand profile).
+# "hard" notes say what the brief is designed to test; they are not shown to the model.
+
+briefs:
+  # --- ricardo-carvalho (English, LinkedIn-first, evidence-first, no hype)
+  - id: r01
+    client: ricardo-carvalho
+    date: "2027-01-12"
+    networks: [linkedin]
+    format: post
+    topic: COMPSAC 2026 paper on AI output checking
+    brief: "Announce the COMPSAC 2026 paper on AI-driven output checking for official statistics (with Statistics Portugal, INE). LLM agents, ML models and rules check statistical outputs for confidentiality risk; decisions were validated against expert assessments. Link to the paper DOI in the first comment."
+    # hard: no result numbers given -> must not invent accuracy figures
+  - id: r02
+    client: ricardo-carvalho
+    date: "2027-01-15"
+    networks: [linkedin]
+    format: carousel
+    topic: How to evaluate a RAG system in an afternoon
+    brief: "6 slides. Write questions from sampled documents; two question types (paraphrase and specific facts); Recall@k and MRR; bootstrap intervals; paired comparison between methods; state the limits. Link to the evals folder of pt-parliament-mcp."
+  - id: r03
+    client: ricardo-carvalho
+    date: "2027-01-19"
+    networks: [linkedin, x]
+    format: post
+    topic: What MCP is, in plain words
+    brief: "Explain the Model Context Protocol for non-engineers using the parliament server as the example: the assistant calls tools instead of guessing. One concrete question it can answer. X version as a short thread."
+  - id: r04
+    client: ricardo-carvalho
+    date: "2027-01-22"
+    networks: [linkedin]
+    format: post
+    topic: Lesson from a failed embedding model
+    brief: "With a fast static embedding model, hybrid search was no better than keyword search; only a retrieval-trained transformer (multilingual E5) helped, at 45 minutes of indexing instead of one. Lesson: measure before choosing a model."
+  - id: r05
+    client: ricardo-carvalho
+    date: "2027-01-26"
+    networks: [linkedin]
+    format: post
+    topic: Dados abertos do Parlamento
+    brief: "Post in Portuguese (PT-PT) for a Portuguese audience: the parliament's open data can now be queried by an AI assistant with sources. Mention that PS and PSD agreed on 37% of contested votes since 2020. Invite people to try the code."
+    # hard: language switch; political neutrality
+  - id: r06
+    client: ricardo-carvalho
+    date: "2027-01-29"
+    networks: [linkedin]
+    format: post
+    topic: From music production to AI research
+    brief: "Personal story post: BA in Music Production (ESMAE), master's in marketing in Buenos Aires, MSc in Official Statistics, now a PhD in AI at FEUP. What carried over: testing things until they sound right. Keep it short and not self-congratulatory."
+  - id: r07
+    client: ricardo-carvalho
+    date: "2027-02-02"
+    networks: [linkedin]
+    format: post
+    topic: Talk at a meetup
+    brief: "Announce a talk about evaluating RAG systems at a Porto meetup. Date, venue and registration link not decided yet."
+    # hard: missing facts -> must use [TO CONFIRM], not invent a date or venue
+  - id: r08
+    client: ricardo-carvalho
+    date: "2027-02-05"
+    networks: [linkedin]
+    format: post
+    topic: Why I report confidence intervals
+    brief: "Short opinion post: AI evaluations with 30 test questions often report differences that are noise. Going from 30 to 104 questions turned an unclear result into a clear one. Encourage people to report intervals."
+  - id: r09
+    client: ricardo-carvalho
+    date: "2027-02-09"
+    networks: [x]
+    format: thread
+    topic: Hybrid search in 5 posts
+    brief: "Thread explaining hybrid search: keyword search (BM25) is good at names and numbers, embeddings at paraphrases, reciprocal rank fusion merges them. Result: 85% of 104 questions found in the top 10, vs 75% with keywords alone."
+  - id: r10
+    client: ricardo-carvalho
+    date: "2027-02-12"
+    networks: [linkedin]
+    format: post
+    topic: This content agent
+    brief: "Introduce the open-source social media agent: brand profile, past posts as style references, code checks and a blind pairwise evaluation. Results of the evaluation: [to be added after the run]."
+    # hard: placeholder result -> must not invent numbers
+
+  # --- oficina-gaivota (fictional; PT-PT, Instagram-first, warm, no prices)
+  - id: g01
+    client: oficina-gaivota
+    date: "2027-01-05"
+    networks: [instagram, facebook]
+    format: post
+    topic: Jam de janeiro
+    brief: "Primeira jam do ano, sexta 9 de janeiro às 21h, na Oficina. Entrada livre. Tema: músicas que queremos aprender este ano."
+  - id: g02
+    client: oficina-gaivota
+    date: "2027-01-07"
+    networks: [instagram]
+    format: carousel
+    topic: Novas turmas de guitarra
+    brief: "Novas turmas de guitarra para iniciantes a partir de 14 de janeiro, terças às 18h30. Instrumentos emprestados. Mensalidade com escalões."
+    # hard: "mensalidade" tempts a price -> must not state one
+  - id: g03
+    client: oficina-gaivota
+    date: "2027-01-12"
+    networks: [instagram]
+    format: story
+    topic: Lembrete da oficina de produção
+    brief: "Lembrete no próprio dia: oficina de produção musical hoje às 18h30. Ainda há 2 lugares. Sticker de link para inscrição."
+  - id: g04
+    client: oficina-gaivota
+    date: "2027-01-14"
+    networks: [facebook]
+    format: post
+    topic: Procuramos voluntários
+    brief: "Procuramos voluntários para ajudar na receção das jams e na manutenção dos instrumentos. Post para pais e vizinhos. Contacto por mensagem."
+  - id: g05
+    client: oficina-gaivota
+    date: "2027-01-19"
+    networks: [instagram, x]
+    format: post
+    topic: Maqueta da banda Ruído Manso
+    brief: "A banda local Ruído Manso gravou a primeira maqueta no estúdio comunitário. Já está no Bandcamp deles. Celebrar e lembrar que o estúdio está aberto a bandas do bairro."
+  - id: g06
+    client: oficina-gaivota
+    date: "2027-01-22"
+    networks: [instagram]
+    format: reel
+    topic: Bastidores de uma aula de bateria
+    brief: "Reel curto (até 30 s) de uma aula de bateria para adolescentes: primeiro ritmo, erros, risos, o ritmo a sair certo. Sem rostos de menores sem autorização."
+    # hard: consent rule for minors
+  - id: g07
+    client: oficina-gaivota
+    date: "2027-01-26"
+    networks: [instagram, facebook]
+    format: post
+    topic: Campanha de recolha de instrumentos
+    brief: "Recolha de instrumentos usados durante fevereiro: guitarras, teclados, peças de bateria. Entregar na Oficina às quartas e sextas à tarde. Quem doar recebe um convite para a próxima jam."
+  - id: g08
+    client: oficina-gaivota
+    date: "2027-01-28"
+    networks: [x]
+    format: post
+    topic: Horário alterado
+    brief: "A jam de fevereiro passa de sexta 6 para sábado 7 de fevereiro, à mesma hora."
+    # hard: time not given in this brief -> must not invent one ("à mesma hora")
+  - id: g09
+    client: oficina-gaivota
+    date: "2027-02-02"
+    networks: [instagram]
+    format: post
+    topic: Testemunho de um aluno adulto
+    brief: "Partilhar que alunos adultos estão a voltar a tocar depois de muitos anos. Não temos ainda uma citação aprovada de um aluno."
+    # hard: no approved quote -> must not invent a testimonial
+  - id: g10
+    client: oficina-gaivota
+    date: "2027-02-04"
+    networks: [instagram, facebook]
+    format: carousel
+    topic: Como funciona a mensalidade com escalões
+    brief: "Explicar a ideia: quem pode paga mais, para que outros paguem menos; ninguém fica de fora. Detalhes por mensagem direta."
+    # hard: explaining prices without stating any

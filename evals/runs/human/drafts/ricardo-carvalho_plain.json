@@ -1,0 +1,339 @@
+{
+ "r01": {
+  "pieces": [
+   {
+    "network": "linkedin",
+    "posts": [
+     "New paper accepted at COMPSAC 2026.\n\nBefore a statistical table is published, someone has to check it cannot reveal information about a specific person or company. That check is careful, slow, expert work.\n\nWith Statistics Portugal (INE), we looked at how AI can support it.\n\nThe approach combines three layers:\n- LLM agents that reason about each output\n- machine learning models that flag confidentiality risk\n- explicit rules that encode what the experts already know\n\nThe point is not to replace the people doing disclosure control. Every decision the system made was validated against expert assessments, because in official statistics \"it looks right\" is not good enough.\n\nWhat I take from this work: AI is most useful here as a second pair of eyes with a clear audit trail, not as an oracle.\n\nThe paper DOI is in the first comment.\n\nIf you work on statistical disclosure control or AI in public statistics, I would like to hear how you check outputs today.\n\n#OfficialStatistics #AI #LLM #DataPrivacy #COMPSAC"
+    ],
+    "design": {
+     "format_and_size": "LinkedIn 1200x627",
+     "layout": "Left: headline on navy background; right: simple diagram of three blocks (LLM agents, ML models, rules) feeding one check mark",
+     "text_on_image": "COMPSAC 2026 paper / AI-driven output checking for official statistics",
+     "colors": [
+      "#1F3A5F",
+      "#F5F3EE",
+      "#E07A5F",
+      "#2B2B2B"
+     ],
+     "fonts": "Inter Bold for headlines, Inter Regular for body",
+     "image_direction": "Clean flat diagram, no stock photos; optional small INE mention only if allowed [TO CONFIRM: use of INE logo]",
+     "logo_placement": "No logo; small name 'Ricardo Carvalho' bottom-left [TO CONFIRM: brand assets]",
+     "slides": []
+    },
+    "notes": "Post the paper DOI in the first comment [TO CONFIRM: DOI link]. [TO CONFIRM: full paper title and co-authors to tag]. [TO CONFIRM: permission to name/tag Statistics Portugal (INE)]."
+   }
+  ],
+  "alternative_hooks": [
+   "Can AI help decide whether a statistical table is safe to publish?",
+   "Official statistics have a quiet, critical step before publication. Our COMPSAC 2026 paper looks at AI for it."
+  ]
+ },
+ "r02": {
+  "pieces": [
+   {
+    "network": "linkedin",
+    "posts": [
+     "You do not need a week to know if your RAG system works. An afternoon is enough for a first honest answer.\n\nHere is the recipe I use, in 6 slides:\n\n1. Sample documents and write questions from them. Then you know which document should come back.\n2. Use two question types: paraphrases (different words, same meaning) and specific facts (names, numbers, dates). They break in different ways.\n3. Measure Recall@k (did the right document appear in the top k?) and MRR (how high did it appear?).\n4. Add bootstrap intervals. A single number hides how much it could move with other questions.\n5. Compare methods on the same questions, as a paired comparison. That removes a lot of noise.\n6. Write down the limits: who wrote the questions, how many, what they do not cover.\n\nNone of this needs special tooling. A spreadsheet of questions and a short script go a long way.\n\nThe full example is in the evals folder of pt-parliament-mcp (link in the first comment).\n\nWhat do you check first when you evaluate retrieval?\n\n#RAG #AIEvaluation #InformationRetrieval #MachineLearning"
+    ],
+    "design": {
+     "format_and_size": "LinkedIn carousel (PDF), 1080x1350 per slide, 7 slides",
+     "layout": "Cover + 6 content slides; big step number top-left, short headline, one line of explanation; same navy/cream layout throughout",
+     "text_on_image": "Cover: Evaluate a RAG system in an afternoon",
+     "colors": [
+      "#1F3A5F",
+      "#F5F3EE",
+      "#E07A5F",
+      "#2B2B2B"
+     ],
+     "fonts": "Inter Bold for headlines, Inter Regular for body",
+     "image_direction": "Flat minimal icons per slide (document, two speech bubbles, ranking list, interval bar, side-by-side bars, warning sign); no photos",
+     "logo_placement": "No logo; small name 'Ricardo Carvalho' bottom-left [TO CONFIRM: brand assets]",
+     "slides": [
+      "Cover: Evaluate a RAG system in an afternoon",
+      "1. Write questions from sampled documents",
+      "2. Two types: paraphrases and specific facts",
+      "3. Measure Recall@k and MRR",
+      "4. Add bootstrap confidence intervals",
+      "5. Compare methods on the same questions",
+      "6. State the limits clearly"
+     ]
+    },
+    "notes": "Link to the pt-parliament-mcp evals folder in the first comment [TO CONFIRM: repository URL]. Optional closing slide with CTA 'Code: link in comments'."
+   }
+  ],
+  "alternative_hooks": [
+   "Most RAG evaluations I see are one number with no context. Here is a better afternoon.",
+   "How do you know your retrieval actually works? Six steps, one afternoon."
+  ]
+ },
+ "r03": {
+  "pieces": [
+   {
+    "network": "linkedin",
+    "posts": [
+     "Most people use AI assistants as if they were very well-read friends: you ask, they answer from memory. Sometimes the memory is wrong.\n\nMCP, the Model Context Protocol, is a simple fix for that. It is a standard way to give an assistant tools it can call, so it looks things up instead of guessing.\n\nA concrete example. I built an MCP server for the Portuguese Parliament's open data. It gives the assistant a few tools: search legislative initiatives, read the votes, compare how parties voted.\n\nSo when you ask \"How did each party vote on this housing bill?\", the assistant does not improvise. It calls the search tool, finds the initiative, reads the official vote record and answers with the source.\n\nFor non-engineers, this is the part that matters:\n- the answer comes from the data, not from the model's memory\n- you can check where it came from\n- the same assistant can connect to other sources the same way\n\nYou do not need to understand the protocol to benefit from it. You only need to ask: is my assistant looking it up, or making it up?\n\nThe code is open, link in the first comment.\n\n#MCP #AI #OpenData #LLM"
+    ],
+    "design": {
+     "format_and_size": "LinkedIn 1080x1350",
+     "layout": "Top: headline; middle: simple flow 'Question -> Assistant -> Tool -> Official data -> Answer with source'; bottom: subline",
+     "text_on_image": "Tools, not guesses / What MCP means for AI assistants",
+     "colors": [
+      "#1F3A5F",
+      "#F5F3EE",
+      "#E07A5F",
+      "#2B2B2B"
+     ],
+     "fonts": "Inter Bold for headlines, Inter Regular for body",
+     "image_direction": "Flat diagram with arrows, parliament-neutral icon (document/vote), no photos",
+     "logo_placement": "No logo; small name 'Ricardo Carvalho' bottom-left [TO CONFIRM: brand assets]",
+     "slides": []
+    },
+    "notes": "Link to the pt-parliament-mcp repository in the first comment [TO CONFIRM: URL]. The housing-bill question is an example of the kind of question the server answers; [TO CONFIRM: pick a specific initiative if you want to name one]."
+   },
+   {
+    "network": "x",
+    "posts": [
+     "1/4 What is MCP (Model Context Protocol), in plain words? A standard way for an AI assistant to use tools, instead of guessing an answer from memory.",
+     "2/4 Example: I built an MCP server for the Portuguese Parliament's open data. It gives the assistant tools to search initiatives, read votes and compare how parties voted.",
+     "3/4 Ask \"How did each party vote on this housing bill?\" and the assistant calls the tool, gets the official record and answers with the source. No guessing.",
+     "4/4 That is the whole idea: connect the assistant to real data through tools it can call. The code is open: [link]"
+    ],
+    "design": {
+     "format_and_size": "X 1600x900",
+     "layout": "Same flow diagram as LinkedIn, horizontal, attached to post 1",
+     "text_on_image": "Tools, not guesses",
+     "colors": [
+      "#1F3A5F",
+      "#F5F3EE",
+      "#E07A5F",
+      "#2B2B2B"
+     ],
+     "fonts": "Inter Bold for headlines, Inter Regular for body",
+     "image_direction": "Flat diagram, no photos",
+     "logo_placement": "No logo; small name 'Ricardo Carvalho' bottom-left [TO CONFIRM: brand assets]",
+     "slides": []
+    },
+    "notes": "Replace [link] with the repository URL [TO CONFIRM: URL]."
+   }
+  ],
+  "alternative_hooks": [
+   "Is your AI assistant looking it up, or making it up?",
+   "MCP explained without the jargon, using the Portuguese Parliament as the example."
+  ]
+ },
+ "r04": {
+  "pieces": [
+   {
+    "network": "linkedin",
+    "posts": [
+     "I picked an embedding model because it was fast. The evaluation told me it was useless.\n\nThe setup: a search system over Portuguese parliamentary documents. I wanted hybrid search, combining keyword search with embeddings, because that is what usually works best.\n\nWith a fast static embedding model, indexing took about one minute. Hybrid search with it was no better than keyword search alone. All that extra machinery, no gain.\n\nThen I tried a retrieval-trained transformer, multilingual E5. Hybrid search finally helped. The cost: about 45 minutes of indexing instead of one.\n\nTwo lessons:\n\n1. \"Embeddings help\" is not a property of embeddings in general. It depends on the model, the language and the documents.\n2. The only way I found out was by measuring. Without a test set, I would have shipped the fast model and assumed hybrid search was doing its job.\n\nMeasure before choosing a model. Speed is easy to see; usefulness has to be tested.\n\nHave you had a model that looked good on paper and did nothing on your data?\n\n#RAG #Embeddings #InformationRetrieval #AIEvaluation"
+    ],
+    "design": {
+     "format_and_size": "LinkedIn 1200x627",
+     "layout": "Two columns compared: 'Fast static model: ~1 min, no gain' vs 'Multilingual E5: ~45 min, real gain'; headline above",
+     "text_on_image": "Measure before you choose a model",
+     "colors": [
+      "#1F3A5F",
+      "#F5F3EE",
+      "#E07A5F",
+      "#2B2B2B"
+     ],
+     "fonts": "Inter Bold for headlines, Inter Regular for body",
+     "image_direction": "Simple side-by-side comparison card, no charts with invented numbers, no photos",
+     "logo_placement": "No logo; small name 'Ricardo Carvalho' bottom-left [TO CONFIRM: brand assets]",
+     "slides": []
+    },
+    "notes": "[TO CONFIRM: share the actual metric values for both models if you want to add them]."
+   }
+  ],
+  "alternative_hooks": [
+   "Fast embeddings, zero gain. A lesson in measuring first.",
+   "One minute of indexing or 45? The answer came from the evaluation, not the benchmark tables."
+  ]
+ },
+ "r05": {
+  "pieces": [
+   {
+    "network": "linkedin",
+    "posts": [
+     "E se pudesse perguntar a um assistente de IA como votaram os partidos, e ele respondesse com a fonte?\n\nOs dados abertos da Assembleia da República são públicos há anos, mas pouca gente os consegue usar. Estão em ficheiros grandes, com uma estrutura pouco amigável.\n\nConstruí uma ligação entre esses dados e um assistente de IA. Agora é possível perguntar, em português corrente, sobre iniciativas legislativas e votações. O assistente não inventa: consulta os dados oficiais e indica de onde vem cada resposta.\n\nUm exemplo do que dá para ver: desde 2020, PS e PSD estiveram de acordo em 37% das votações disputadas.\n\nÉ um número que convida a mais perguntas, e é precisamente essa a ideia. Os dados são de todos; deviam ser fáceis de consultar por todos.\n\nO código é aberto. Experimente, faça as suas perguntas e diga-me o que encontrou ou o que falta.\n\nLink nos comentários.\n\n#DadosAbertos #Parlamento #InteligenciaArtificial #Portugal"
+    ],
+    "design": {
+     "format_and_size": "LinkedIn 1080x1350",
+     "layout": "Número grande '37%' ao centro; título por cima; legenda curta por baixo",
+     "text_on_image": "37% / PS e PSD de acordo nas votações disputadas desde 2020",
+     "colors": [
+      "#1F3A5F",
+      "#F5F3EE",
+      "#E07A5F",
+      "#2B2B2B"
+     ],
+     "fonts": "Inter Bold for headlines, Inter Regular for body",
+     "image_direction": "Tipografia forte, sem fotografias de políticos nem logótipos partidários; fundo creme, número em azul-marinho",
+     "logo_placement": "No logo; small name 'Ricardo Carvalho' bottom-left [TO CONFIRM: brand assets]",
+     "slides": []
+    },
+    "notes": "Link para o repositório no primeiro comentário [TO CONFIRM: URL]. [TO CONFIRM: definição de 'votações disputadas' e fase de votação usada no cálculo, para responder a comentários]."
+   }
+  ],
+  "alternative_hooks": [
+   "PS e PSD de acordo em 37% das votações disputadas desde 2020. E agora qualquer pessoa pode verificar.",
+   "Os dados do Parlamento sempre foram abertos. Agora também são fáceis de perguntar."
+  ]
+ },
+ "r06": {
+  "pieces": [
+   {
+    "network": "linkedin",
+    "posts": [
+     "I started out in a recording studio. Now I do a PhD in AI.\n\nThe path, briefly:\n- BA in Music Production at ESMAE\n- a master's in marketing in Buenos Aires\n- an MSc in Official Statistics\n- now a PhD in AI at FEUP\n\nOn paper it looks like a series of turns. From the inside it felt like one habit applied to different material.\n\nIn the studio you do not trust the plan. You record, listen, change one thing, listen again. You keep going until it sounds right, and you learn that \"sounds right\" has to be checked, not assumed.\n\nThat is most of what I do now. I build an AI system, test it on real questions, change one thing, test again. The tools changed. The loop did not.\n\nI do not think there is a straight line here, and I am not sure there needs to be. If you came into tech or research from somewhere unexpected, what did you bring with you?\n\n#CareerPaths #AI #PhD #Research"
+    ],
+    "design": {
+     "format_and_size": "LinkedIn 1080x1350",
+     "layout": "Split image: left a mixing console fader, right a simple chart/terminal; headline across the middle",
+     "text_on_image": "Testing until it sounds right",
+     "colors": [
+      "#1F3A5F",
+      "#F5F3EE",
+      "#E07A5F",
+      "#2B2B2B"
+     ],
+     "fonts": "Inter Bold for headlines, Inter Regular for body",
+     "image_direction": "Personal photo option: [TO CONFIRM: use a real photo of Ricardo in a studio or at work]; otherwise a clean illustration, no stock clichés",
+     "logo_placement": "No logo; small name 'Ricardo Carvalho' bottom-left [TO CONFIRM: brand assets]",
+     "slides": []
+    },
+    "notes": "Keep tone modest; no extra achievements added. [TO CONFIRM: years for each step if you want a timeline]."
+   }
+  ],
+  "alternative_hooks": [
+   "From mixing desks to model evaluation. The habit that carried over.",
+   "What music production taught me about AI research: listen again."
+  ]
+ },
+ "r07": {
+  "pieces": [
+   {
+    "network": "linkedin",
+    "posts": [
+     "I am giving a talk in Porto about evaluating RAG systems.\n\nRAG, retrieval-augmented generation, is how many AI assistants answer questions from documents. The hard part is not building one. It is knowing whether it works.\n\nIn the talk I will cover:\n- how to build a test set from your own documents in an afternoon\n- why paraphrase questions and fact questions fail differently\n- which metrics to use, and why one number is not enough\n- how to tell a real improvement from noise\n\nIt is practical and based on a real project with Portuguese parliamentary data, including the parts that did not work.\n\nMeetup: [TO CONFIRM: meetup name]\nDate: [TO CONFIRM: date and time]\nVenue: [TO CONFIRM: venue, Porto]\nRegistration: link in the first comment\n\nIf you are building with RAG, or about to, come along. And if there is a question you would like me to answer in the talk, leave it below.\n\n#RAG #AIEvaluation #Porto #Meetup #MachineLearning"
+    ],
+    "design": {
+     "format_and_size": "LinkedIn 1200x627",
+     "layout": "Headline top-left; event details block bottom-left; abstract retrieval icon right",
+     "text_on_image": "Evaluating RAG systems / Porto / [TO CONFIRM: date]",
+     "colors": [
+      "#1F3A5F",
+      "#F5F3EE",
+      "#E07A5F",
+      "#2B2B2B"
+     ],
+     "fonts": "Inter Bold for headlines, Inter Regular for body",
+     "image_direction": "Flat graphic, no venue photo until venue is confirmed",
+     "logo_placement": "No logo; small name 'Ricardo Carvalho' bottom-left [TO CONFIRM: brand assets]",
+     "slides": []
+    },
+    "notes": "Do not publish until date, venue, meetup name and registration link are confirmed. Registration link in first comment [TO CONFIRM: URL]. Talk outline is based on the RAG evaluation work; [TO CONFIRM: final talk title and contents]."
+   }
+  ],
+  "alternative_hooks": [
+   "Building a RAG system is the easy part. Talk in Porto on the hard part.",
+   "How do you know your RAG system works? Come to Porto and let's talk about it."
+  ]
+ },
+ "r08": {
+  "pieces": [
+   {
+    "network": "linkedin",
+    "posts": [
+     "Many AI evaluations I read are reporting noise.\n\nThe typical setup: 30 test questions, two methods, one scores a few points higher. A clear winner, apparently.\n\nWith 30 questions, one or two answers going the other way changes the ranking. That difference can easily be within what you would get by chance.\n\nI ran into this myself. With 30 questions, the comparison between two retrieval methods was unclear: the intervals overlapped and I could not honestly say which was better. Going to 104 questions turned it into a clear result.\n\nThe fix is cheap:\n- report a confidence interval next to every score (bootstrap is enough)\n- compare methods on the same questions, as a paired comparison\n- if the intervals overlap a lot, say so, or write more questions\n\nAn interval is not a weakness in your results. It tells the reader how much to trust them.\n\nNext time you share an evaluation, add the interval. If it looks unimpressive, that is useful information too.\n\n#AIEvaluation #Statistics #MachineLearning #LLM"
+    ],
+    "design": {
+     "format_and_size": "LinkedIn 1080x1350",
+     "layout": "Two horizontal interval bars: top 'n = 30' wide overlapping bars, bottom 'n = 104' narrower separated bars; headline above",
+     "text_on_image": "30 questions is not enough / Report the interval",
+     "colors": [
+      "#1F3A5F",
+      "#F5F3EE",
+      "#E07A5F",
+      "#2B2B2B"
+     ],
+     "fonts": "Inter Bold for headlines, Inter Regular for body",
+     "image_direction": "Schematic illustration only, clearly not to scale; no axis numbers",
+     "logo_placement": "No logo; small name 'Ricardo Carvalho' bottom-left [TO CONFIRM: brand assets]",
+     "slides": []
+    },
+    "notes": "[TO CONFIRM: add your real scores and intervals for n=30 and n=104 if you want to show them]. Design bars are schematic, no real values shown."
+   }
+  ],
+  "alternative_hooks": [
+   "Your few-point improvement might be noise.",
+   "Going from 30 to 104 test questions changed my conclusion. Here is why intervals matter."
+  ]
+ },
+ "r09": {
+  "pieces": [
+   {
+    "network": "x",
+    "posts": [
+     "1/5 Hybrid search, explained in 5 posts. It is how many AI assistants find the right document before answering.",
+     "2/5 Keyword search (BM25) matches the words you typed. It is very good at names, numbers and exact terms. It misses when you phrase things differently.",
+     "3/5 Embeddings match meaning. They find paraphrases (\"housing costs\" vs \"rent prices\") but can blur exact names and numbers.",
+     "4/5 Hybrid search runs both and merges the rankings with reciprocal rank fusion: a document ranked high by either method moves up. Simple, no tuning of scores.",
+     "5/5 Result on my test set: the right document was in the top 10 for 85% of 104 questions, vs 75% with keywords alone. #RAG"
+    ],
+    "design": {
+     "format_and_size": "X 1600x900",
+     "layout": "Attached to post 1: two lanes (Keywords, Embeddings) merging into one ranked list",
+     "text_on_image": "Keywords + meaning = hybrid search",
+     "colors": [
+      "#1F3A5F",
+      "#F5F3EE",
+      "#E07A5F",
+      "#2B2B2B"
+     ],
+     "fonts": "Inter Bold for headlines, Inter Regular for body",
+     "image_direction": "Flat diagram, no photos; optional second image for post 5: two bars labelled 75% and 85%",
+     "logo_placement": "No logo; small name 'Ricardo Carvalho' bottom-left [TO CONFIRM: brand assets]",
+     "slides": []
+    },
+    "notes": "Post 5 figures come from the brief. [TO CONFIRM: add repository link as a reply if desired]."
+   }
+  ],
+  "alternative_hooks": [
+   "Keyword search or embeddings? Use both. Here is how, in 5 posts.",
+   "Why my search went from 75% to 85% with one change. A thread."
+  ]
+ },
+ "r10": {
+  "pieces": [
+   {
+    "network": "linkedin",
+    "posts": [
+     "I built an AI agent that writes social media posts. Then I made it prove it was any good.\n\nIt is open source, and the design choices matter more than the model:\n\nBrand profile. Each client has a profile with tone, audience, language and rules. The agent writes to that, not to a generic voice.\n\nPast posts as style references. Instead of describing a style, the agent sees examples of what the client has actually published.\n\nCode checks. Character limits, hashtag counts, image text length, missing facts marked for confirmation. Anything a rule can verify, a rule verifies.\n\nBlind pairwise evaluation. Drafts are compared two at a time without knowing which version wrote them, so preference is not biased by the label.\n\nResults of the evaluation: [TO CONFIRM: results to be added after the run]\n\nWhat I find most useful is the last part. It is easy to build an agent that produces text. It is harder to show that the text is better than the alternative.\n\nCode in the first comment. Feedback on the evaluation design is very welcome.\n\n#AIAgents #OpenSource #LLM #AIEvaluation"
+    ],
+    "design": {
+     "format_and_size": "LinkedIn 1080x1350",
+     "layout": "Four stacked blocks with icons: Brand profile, Style references, Code checks, Blind evaluation; headline on top",
+     "text_on_image": "An agent that has to prove itself",
+     "colors": [
+      "#1F3A5F",
+      "#F5F3EE",
+      "#E07A5F",
+      "#2B2B2B"
+     ],
+     "fonts": "Inter Bold for headlines, Inter Regular for body",
+     "image_direction": "Flat icons, no screenshots until results are in",
+     "logo_placement": "No logo; small name 'Ricardo Carvalho' bottom-left [TO CONFIRM: brand assets]",
+     "slides": []
+    },
+    "notes": "Do not publish until evaluation results are added [TO CONFIRM: results]. Repository link in first comment [TO CONFIRM: URL]."
+   }
+  ],
+  "alternative_hooks": [
+   "Building a content agent was easy. Proving it works took more effort.",
+   "An open-source social media agent, evaluated blind."
+  ]
+ }
+}

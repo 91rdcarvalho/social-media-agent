@@ -4,3 +4,7 @@ clients/*
 !clients/ricardo-carvalho/
 !clients/oficina-gaivota/
 .DS_Store
+.venv/
+__pycache__/
+*.egg-info/
+evals/runs/**/traces/

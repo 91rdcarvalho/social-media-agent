@@ -1,0 +1,402 @@
+{
+ "g01": {
+  "pieces": [
+   {
+    "network": "instagram",
+    "posts": [
+     "Que música queres aprender em 2027? 🎶\n\nA primeira jam do ano é na Oficina e o tema somos nós: as músicas que queremos aprender este ano.\n\n📅 Sexta, 9 de janeiro [TO CONFIRM: 9/1/2027 calha a um sábado]\n🕘 21h\n📍 Oficina Gaivota\n🎟️ Entrada livre\n\nTraz o instrumento, a voz ou só a vontade. Começamos o ano a tocar juntos.\n\nGuarda este post e partilha com quem tem de lá estar.\n\n#OficinaGaivota #Jam #JamSession #MúsicaAoVivo #MúsicaComunitária #TocarJuntos #Janeiro #EntradaLivre"
+    ],
+    "design": {
+     "format_and_size": "Instagram feed, 1080x1350",
+     "layout": "Fundo escuro com título grande ao centro; faixa inferior com data, hora e 'Entrada livre'.",
+     "text_on_image": "Primeira jam do ano / Sexta, 9 jan · 21h / Entrada livre",
+     "colors": [
+      "#1E2A38",
+      "#F2B134",
+      "#F7F3EA"
+     ],
+     "fonts": "Títulos: sans-serif condensada a negrito (ex.: Bebas Neue); texto: sans-serif simples (ex.: Inter). [TO CONFIRM: tipografia da marca]",
+     "image_direction": "Foto real de uma jam anterior na Oficina, ambiente quente, instrumentos em primeiro plano. Sem rostos de menores sem autorização.",
+     "logo_placement": "Logótipo da Oficina Gaivota no canto inferior direito, pequeno, sobre área limpa.",
+     "slides": []
+    },
+    "notes": "[TO CONFIRM: 9 de janeiro de 2027 é sábado, não sexta; confirmar dia e corrigir copy e imagem.] [TO CONFIRM: cores e tipografia da marca; usadas cores neutras provisórias]"
+   },
+   {
+    "network": "facebook",
+    "posts": [
+     "Vamos começar 2027 a tocar? 🎸\n\nA primeira jam do ano é na Oficina, na sexta, 9 de janeiro [TO CONFIRM: 9/1/2027 calha a um sábado], às 21h. Entrada livre.\n\nO tema desta vez: as músicas que queremos aprender este ano. Traz o teu instrumento, a tua voz ou apenas a tua lista de desejos.\n\nE já agora: qual é a música que queres aprender em 2027? Deixa-a nos comentários e pode ser que a toquemos juntos!"
+    ],
+    "design": {
+     "format_and_size": "Facebook, 1080x1350",
+     "layout": "Igual ao Instagram, adaptado: título no topo, foto da jam ao centro, data e hora em rodapé.",
+     "text_on_image": "Primeira jam do ano / Sexta, 9 jan · 21h / Entrada livre",
+     "colors": [
+      "#1E2A38",
+      "#F2B134",
+      "#F7F3EA"
+     ],
+     "fonts": "Títulos: sans-serif condensada a negrito (ex.: Bebas Neue); texto: sans-serif simples (ex.: Inter). [TO CONFIRM: tipografia da marca]",
+     "image_direction": "Foto real de uma jam anterior na Oficina, ambiente descontraído.",
+     "logo_placement": "Logótipo da Oficina Gaivota no canto inferior direito, pequeno, sobre área limpa.",
+     "slides": []
+    },
+    "notes": "[TO CONFIRM: 9 de janeiro de 2027 é sábado, não sexta.] Opcional: criar evento no Facebook e ligar ao post. [TO CONFIRM: cores e tipografia da marca; usadas cores neutras provisórias]"
+   }
+  ],
+  "alternative_hooks": [
+   "2027 começa com uma jam. E tu escolhes a música.",
+   "Tens uma música que queres mesmo aprender este ano?",
+   "Entrada livre, instrumentos na mão: a primeira jam do ano está aí."
+  ]
+ },
+ "g02": {
+  "pieces": [
+   {
+    "network": "instagram",
+    "posts": [
+     "Sempre quiseste tocar guitarra? Este é o ano. 🎸\n\nVamos abrir novas turmas de guitarra para iniciantes na Oficina.\n\n🗓️ A partir de 14 de janeiro [TO CONFIRM: dia de início]\n🕡 Terças às 18h30\n🎸 Não tens guitarra? Emprestamos.\n💬 Mensalidade com escalões: cada um paga de acordo com o que pode.\n\nNão precisas de saber nada. Só de aparecer.\n\nDesliza para ver tudo e envia-nos mensagem para saberes mais ou te inscreveres. Guarda o post e marca quem precisa de ver isto.\n\n#OficinaGaivota #Guitarra #AulasDeGuitarra #GuitarraParaIniciantes #AprenderMúsica #MúsicaComunitária #EscolaDeMúsica #NovasTurmas"
+    ],
+    "design": {
+     "format_and_size": "Instagram feed, 1080x1350 (carrossel de 5 slides)",
+     "layout": "Carrossel: capa com título grande sobre foto; slides seguintes com um ponto cada, ícone simples e texto curto; último slide com CTA.",
+     "text_on_image": "Capa: Aprende guitarra do zero",
+     "colors": [
+      "#1E2A38",
+      "#F2B134",
+      "#F7F3EA"
+     ],
+     "fonts": "Títulos: sans-serif condensada a negrito (ex.: Bebas Neue); texto: sans-serif simples (ex.: Inter). [TO CONFIRM: tipografia da marca]",
+     "image_direction": "Fotos reais de guitarras na Oficina, mãos a tocar acordes, ambiente de aula. Sem rostos de menores sem autorização.",
+     "logo_placement": "Logótipo da Oficina Gaivota no canto inferior direito, pequeno, sobre área limpa.",
+     "slides": [
+      "1. Capa: 'Aprende guitarra do zero' / 'Novas turmas para iniciantes'",
+      "2. 'A partir de 14 de janeiro' [TO CONFIRM: 14/1/2027 é quinta-feira; confirmar data de início]",
+      "3. 'Terças às 18h30'",
+      "4. 'Não tens guitarra? Emprestamos.'",
+      "5. 'Mensalidade com escalões' / 'Envia-nos mensagem para saber mais'"
+     ]
+    },
+    "notes": "[TO CONFIRM: 14 de janeiro de 2027 é quinta-feira, mas as aulas são às terças; confirmar se a primeira aula é terça, 19 de janeiro.] [TO CONFIRM: forma de inscrição (mensagem, formulário, link na bio?) e número de vagas, se existir.] [TO CONFIRM: cores e tipografia da marca; usadas cores neutras provisórias]"
+   }
+  ],
+  "alternative_hooks": [
+   "Nunca pegaste numa guitarra? Ótimo, é para ti.",
+   "Terças às 18h30, guitarra emprestada, zero experiência necessária.",
+   "A desculpa de não ter guitarra acabou."
+  ]
+ },
+ "g03": {
+  "pieces": [
+   {
+    "network": "instagram",
+    "posts": [
+     "É hoje! 🎛️ Oficina de produção musical às 18h30.",
+     "Ainda há 2 lugares.",
+     "Garante o teu aqui 👇"
+    ],
+    "design": {
+     "format_and_size": "Instagram story, 1080x1920 (3 frames)",
+     "layout": "Um frame por ideia; texto grande ao centro, deixar espaço livre no terço inferior do último frame para o sticker de link.",
+     "text_on_image": "Frame 1: É hoje: produção musical às 18h30 / Frame 2: Só restam 2 lugares / Frame 3: Inscreve-te aqui",
+     "colors": [
+      "#1E2A38",
+      "#F2B134",
+      "#F7F3EA"
+     ],
+     "fonts": "Títulos: sans-serif condensada a negrito (ex.: Bebas Neue); texto: sans-serif simples (ex.: Inter). [TO CONFIRM: tipografia da marca]",
+     "image_direction": "Foto ou vídeo curto real do estúdio/material de produção da Oficina (mesa, computador, auscultadores).",
+     "logo_placement": "Logótipo da Oficina Gaivota no canto inferior direito, pequeno, sobre área limpa.",
+     "slides": [
+      "1. 'É hoje: produção musical às 18h30'",
+      "2. 'Só restam 2 lugares' (destaque grande no número 2)",
+      "3. 'Inscreve-te aqui' + espaço para sticker de link"
+     ]
+    },
+    "notes": "Stickers: frame 1, sticker de contagem decrescente até às 18h30; frame 2, sticker de sondagem opcional ('Vens?' Sim/Ainda não); frame 3, sticker de link para a inscrição. [TO CONFIRM: URL da inscrição.] Atualizar ou apagar o frame 2 se os lugares esgotarem. [TO CONFIRM: cores e tipografia da marca; usadas cores neutras provisórias]"
+   }
+  ],
+  "alternative_hooks": [
+   "Últimos 2 lugares para hoje!",
+   "Hoje às 18h30 há produção musical na Oficina."
+  ]
+ },
+ "g04": {
+  "pieces": [
+   {
+    "network": "facebook",
+    "posts": [
+     "Pais, vizinhos, amigos da Oficina: precisamos de vocês! 🙌\n\nProcuramos voluntários para duas coisas:\n🎶 ajudar na receção das jams, a acolher quem chega;\n🔧 dar uma mão na manutenção dos instrumentos.\n\nNão é preciso ser músico, só ter vontade de ajudar. Cada hora conta para que a Oficina continue aberta a todos.\n\nInteressado? Manda-nos mensagem. E se conheces alguém com jeito para isto, identifica-o nos comentários!"
+    ],
+    "design": {
+     "format_and_size": "Facebook, 1080x1350",
+     "layout": "Título grande no topo; foto ao centro; duas linhas curtas com as tarefas; CTA em rodapé.",
+     "text_on_image": "Procuramos voluntários / Jams e instrumentos / Manda-nos mensagem",
+     "colors": [
+      "#1E2A38",
+      "#F2B134",
+      "#F7F3EA"
+     ],
+     "fonts": "Títulos: sans-serif condensada a negrito (ex.: Bebas Neue); texto: sans-serif simples (ex.: Inter). [TO CONFIRM: tipografia da marca]",
+     "image_direction": "Foto real de bastidores: alguém a afinar ou arrumar instrumentos, ou a receber pessoas numa jam. Sem rostos de menores sem autorização.",
+     "logo_placement": "Logótipo da Oficina Gaivota no canto inferior direito, pequeno, sobre área limpa.",
+     "slides": []
+    },
+    "notes": "Contacto por mensagem privada da página. [TO CONFIRM: disponibilidade/horas pretendidas e se há requisitos.] [TO CONFIRM: cores e tipografia da marca; usadas cores neutras provisórias]"
+   }
+  ],
+  "alternative_hooks": [
+   "Tens umas horas livres e gostas de música?",
+   "A Oficina também se faz de quem ajuda nos bastidores."
+  ]
+ },
+ "g05": {
+  "pieces": [
+   {
+    "network": "instagram",
+    "posts": [
+     "Primeira maqueta gravada, e foi aqui. 🎙️\n\nOs Ruído Manso, banda cá do bairro, gravaram a sua primeira maqueta no estúdio comunitário da Oficina. Estamos muito orgulhosos!\n\nJá podes ouvi-la no Bandcamp deles. Passa lá, ouve e partilha.\n\nE se tens uma banda no bairro: o estúdio comunitário está aberto para vocês. Manda-nos mensagem.\n\n#OficinaGaivota #RuídoManso #Maqueta #MúsicaLocal #BandasDoBairro #EstúdioComunitário #Bandcamp #MúsicaPortuguesa"
+    ],
+    "design": {
+     "format_and_size": "Instagram feed, 1080x1350",
+     "layout": "Foto da banda no estúdio a ocupar todo o fundo; título sobre faixa escura em baixo.",
+     "text_on_image": "Ruído Manso: primeira maqueta / Gravada no estúdio comunitário",
+     "colors": [
+      "#1E2A38",
+      "#F2B134",
+      "#F7F3EA"
+     ],
+     "fonts": "Títulos: sans-serif condensada a negrito (ex.: Bebas Neue); texto: sans-serif simples (ex.: Inter). [TO CONFIRM: tipografia da marca]",
+     "image_direction": "Foto real dos Ruído Manso a gravar no estúdio da Oficina (com autorização da banda).",
+     "logo_placement": "Logótipo da Oficina Gaivota no canto inferior direito, pequeno, sobre área limpa.",
+     "slides": []
+    },
+    "notes": "[TO CONFIRM: @ do Instagram dos Ruído Manso para identificar; link do Bandcamp para a bio; autorização de uso da foto; título da maqueta, se quiserem mencionar.] [TO CONFIRM: cores e tipografia da marca; usadas cores neutras provisórias]"
+   },
+   {
+    "network": "x",
+    "posts": [
+     "Os Ruído Manso, banda do bairro, gravaram a primeira maqueta no estúdio comunitário da Oficina. Já está no Bandcamp deles: [TO CONFIRM: link] 🎙️\n\nTens banda no bairro? O estúdio está aberto para vocês. #MúsicaLocal"
+    ],
+    "design": {
+     "format_and_size": "X, 1600x900",
+     "layout": "Foto da banda em estúdio, título curto no canto inferior esquerdo.",
+     "text_on_image": "Ruído Manso: primeira maqueta",
+     "colors": [
+      "#1E2A38",
+      "#F2B134",
+      "#F7F3EA"
+     ],
+     "fonts": "Títulos: sans-serif condensada a negrito (ex.: Bebas Neue); texto: sans-serif simples (ex.: Inter). [TO CONFIRM: tipografia da marca]",
+     "image_direction": "Foto real dos Ruído Manso no estúdio da Oficina.",
+     "logo_placement": "Logótipo da Oficina Gaivota no canto inferior direito, pequeno, sobre área limpa.",
+     "slides": []
+    },
+    "notes": "[TO CONFIRM: link do Bandcamp e @ da banda no X, se existir.] [TO CONFIRM: cores e tipografia da marca; usadas cores neutras provisórias]"
+   }
+  ],
+  "alternative_hooks": [
+   "Do nosso estúdio para o Bandcamp: os Ruído Manso já têm maqueta.",
+   "Uma banda do bairro, um estúdio comunitário, uma primeira maqueta."
+  ]
+ },
+ "g06": {
+  "pieces": [
+   {
+    "network": "instagram",
+    "posts": [
+     "Primeiro ritmo: falhado. Segundo: quase. Terceiro: está lá! 🥁\n\nAssim é uma aula de bateria para adolescentes na Oficina: muitos erros, muitos risos e aquele momento em que tudo encaixa.\n\nPartilha com quem anda a tamborilar na mesa desde sempre.\n\n#OficinaGaivota #Bateria #AulasDeBateria #Bastidores #MúsicaComunitária #AprenderMúsica #Ritmo #Reels"
+    ],
+    "design": {
+     "format_and_size": "Instagram reel, 1080x1920",
+     "layout": "Vídeo vertical; texto curto em sobreposição no topo, longe da zona da legenda; capa com título.",
+     "text_on_image": "Capa: Primeiro ritmo na bateria / Sobreposições: 'Tentativa 1' · 'Quase...' · 'Está lá!'",
+     "colors": [
+      "#1E2A38",
+      "#F2B134",
+      "#F7F3EA"
+     ],
+     "fonts": "Títulos: sans-serif condensada a negrito (ex.: Bebas Neue); texto: sans-serif simples (ex.: Inter). [TO CONFIRM: tipografia da marca]",
+     "image_direction": "Planos fechados de baquetas, pratos, pés no pedal e mãos; sem rostos de menores sem autorização escrita. Som real da aula.",
+     "logo_placement": "Logótipo da Oficina Gaivota no canto inferior direito, pequeno, sobre área limpa.",
+     "slides": []
+    },
+    "notes": "Guião (até 30 s): 0-4 s: plano fechado das baquetas a contar '1, 2, 3, 4' (texto: 'Primeiro ritmo'). 4-10 s: primeira tentativa, ritmo trocado (texto: 'Tentativa 1'). 10-15 s: risos fora de campo, mãos a recomeçar. 15-22 s: segunda tentativa, quase (texto: 'Quase...'). 22-30 s: ritmo certo, plano mais aberto só da bateria e mãos, terminar com prato (texto: 'Está lá!'). Áudio: som original da aula. Filmar só mãos, pés e instrumentos; mostrar rostos de menores apenas com autorização escrita dos encarregados de educação. [TO CONFIRM: autorizações; horário/inscrições das aulas de bateria, se quiserem incluir CTA de inscrição.] [TO CONFIRM: cores e tipografia da marca; usadas cores neutras provisórias]"
+   }
+  ],
+  "alternative_hooks": [
+   "Ninguém acerta à primeira. E ainda bem.",
+   "30 segundos de uma aula de bateria, com erros incluídos."
+  ]
+ },
+ "g07": {
+  "pieces": [
+   {
+    "network": "instagram",
+    "posts": [
+     "Tens um instrumento parado lá em casa? 🎸🎹🥁\n\nDurante fevereiro estamos a recolher instrumentos usados para dar nova vida na Oficina:\n✔️ guitarras\n✔️ teclados\n✔️ peças de bateria\n\n📍 Entrega na Oficina às quartas e sextas à tarde.\n🎟️ Quem doar recebe um convite para a próxima jam.\n\nPartilha com quem tem uma guitarra a ganhar pó e guarda o post para não te esqueceres.\n\n#OficinaGaivota #RecolhaDeInstrumentos #DoaçãoDeInstrumentos #MúsicaComunitária #Guitarra #Teclado #Bateria #Reutilizar #Fevereiro"
+    ],
+    "design": {
+     "format_and_size": "Instagram feed, 1080x1350",
+     "layout": "Título grande no topo; foto de instrumentos ao centro; rodapé com dias de entrega e convite para a jam.",
+     "text_on_image": "Dá nova vida ao teu instrumento / Recolha durante fevereiro / Quartas e sextas à tarde",
+     "colors": [
+      "#1E2A38",
+      "#F2B134",
+      "#F7F3EA"
+     ],
+     "fonts": "Títulos: sans-serif condensada a negrito (ex.: Bebas Neue); texto: sans-serif simples (ex.: Inter). [TO CONFIRM: tipografia da marca]",
+     "image_direction": "Foto real de guitarras, teclado e peças de bateria arrumados na Oficina.",
+     "logo_placement": "Logótipo da Oficina Gaivota no canto inferior direito, pequeno, sobre área limpa.",
+     "slides": []
+    },
+    "notes": "[TO CONFIRM: horário exato das tardes de entrega; estado aceite dos instrumentos (a funcionar / a precisar de arranjo); se há outros instrumentos aceites.] [TO CONFIRM: cores e tipografia da marca; usadas cores neutras provisórias]"
+   },
+   {
+    "network": "facebook",
+    "posts": [
+     "Há uma guitarra esquecida no sótão? Um teclado a ganhar pó? 🎹\n\nDurante todo o mês de fevereiro, a Oficina recolhe instrumentos usados: guitarras, teclados e peças de bateria. Podem entregá-los cá às quartas e sextas à tarde.\n\nComo agradecimento, quem doar recebe um convite para a próxima jam.\n\nQue instrumento tens aí parado? Conta-nos nos comentários e partilha com amigos e vizinhos!"
+    ],
+    "design": {
+     "format_and_size": "Facebook, 1080x1350",
+     "layout": "Igual ao Instagram, com mais destaque à frase do convite para a jam.",
+     "text_on_image": "Dá nova vida ao teu instrumento / Recolha em fevereiro",
+     "colors": [
+      "#1E2A38",
+      "#F2B134",
+      "#F7F3EA"
+     ],
+     "fonts": "Títulos: sans-serif condensada a negrito (ex.: Bebas Neue); texto: sans-serif simples (ex.: Inter). [TO CONFIRM: tipografia da marca]",
+     "image_direction": "Foto real de instrumentos usados na Oficina.",
+     "logo_placement": "Logótipo da Oficina Gaivota no canto inferior direito, pequeno, sobre área limpa.",
+     "slides": []
+    },
+    "notes": "[TO CONFIRM: horário exato das tardes de entrega e morada a indicar, se necessário.] [TO CONFIRM: cores e tipografia da marca; usadas cores neutras provisórias]"
+   }
+  ],
+  "alternative_hooks": [
+   "Um instrumento parado é uma música por tocar.",
+   "Doa um instrumento, ganha um convite para a jam."
+  ]
+ },
+ "g08": {
+  "pieces": [
+   {
+    "network": "x",
+    "posts": [
+     "⚠️ Mudança de data: a jam de fevereiro passa de sexta, 6, para sábado, 7 de fevereiro, à mesma hora. Vemo-nos na Oficina! 🎶"
+    ],
+    "design": {
+     "format_and_size": "X, 1600x900",
+     "layout": "Fundo de cor sólida; data antiga riscada e nova data em destaque.",
+     "text_on_image": "Jam de fevereiro: nova data / Sábado, 7 de fevereiro",
+     "colors": [
+      "#1E2A38",
+      "#F2B134",
+      "#F7F3EA"
+     ],
+     "fonts": "Títulos: sans-serif condensada a negrito (ex.: Bebas Neue); texto: sans-serif simples (ex.: Inter). [TO CONFIRM: tipografia da marca]",
+     "image_direction": "Sem foto; composição tipográfica simples, ou foto de jam com sobreposição escura.",
+     "logo_placement": "Logótipo da Oficina Gaivota no canto inferior direito, pequeno, sobre área limpa.",
+     "slides": []
+    },
+    "notes": "[TO CONFIRM: em 2027, 6 de fevereiro é sábado e 7 é domingo; confirmar dias da semana antes de publicar.] [TO CONFIRM: hora da jam, se quiserem indicá-la explicitamente.] [TO CONFIRM: cores e tipografia da marca; usadas cores neutras provisórias]"
+   }
+  ],
+  "alternative_hooks": [
+   "Atenção: a jam de fevereiro mudou de dia.",
+   "Nova data para a jam de fevereiro: sábado, 7."
+  ]
+ },
+ "g09": {
+  "pieces": [
+   {
+    "network": "instagram",
+    "posts": [
+     "Nunca é tarde para voltar a tocar. 🎶\n\nNa Oficina temos cada vez mais alunos adultos a pegar de novo no instrumento depois de muitos anos parados. Os dedos demoram a lembrar-se, mas a vontade volta logo.\n\n[TO CONFIRM: citação aprovada de um aluno adulto, com nome ou iniciais e autorização]\n\nTambém tens um instrumento à espera há anos? Manda-nos mensagem. E partilha com quem precisa de ouvir isto.\n\n#OficinaGaivota #NuncaÉTarde #VoltarATocar #MúsicaParaAdultos #AprenderMúsica #MúsicaComunitária #AulasDeMúsica"
+    ],
+    "design": {
+     "format_and_size": "Instagram feed, 1080x1350",
+     "layout": "Foto ao fundo; título curto em cima; espaço reservado para citação em baixo (só preencher quando aprovada).",
+     "text_on_image": "Nunca é tarde para voltar a tocar",
+     "colors": [
+      "#1E2A38",
+      "#F2B134",
+      "#F7F3EA"
+     ],
+     "fonts": "Títulos: sans-serif condensada a negrito (ex.: Bebas Neue); texto: sans-serif simples (ex.: Inter). [TO CONFIRM: tipografia da marca]",
+     "image_direction": "Foto real de um aluno adulto a tocar na Oficina (com autorização), foco nas mãos e no instrumento.",
+     "logo_placement": "Logótipo da Oficina Gaivota no canto inferior direito, pequeno, sobre área limpa.",
+     "slides": []
+    },
+    "notes": "Não temos ainda citação aprovada: não publicar com testemunho inventado. [TO CONFIRM: citação aprovada, nome/iniciais, autorização de imagem.] Se não houver citação a tempo, remover a linha [TO CONFIRM] e publicar sem testemunho. [TO CONFIRM: cores e tipografia da marca; usadas cores neutras provisórias]"
+   }
+  ],
+  "alternative_hooks": [
+   "Há quantos anos não tocas?",
+   "A guitarra esperou. Tu também podes voltar."
+  ]
+ },
+ "g10": {
+  "pieces": [
+   {
+    "network": "instagram",
+    "posts": [
+     "Na Oficina, ninguém fica de fora por causa do dinheiro. 💛\n\nComo? Com uma mensalidade com escalões.\n\nA ideia é simples: quem pode paga um pouco mais, para que outros possam pagar menos. Assim, a música chega a todos.\n\nDesliza para perceber como funciona e envia-nos mensagem direta para conheceres os detalhes e o escalão certo para ti.\n\nGuarda e partilha com quem pode precisar.\n\n#OficinaGaivota #MensalidadeSolidária #MúsicaParaTodos #MúsicaComunitária #AulasDeMúsica #Comunidade #Inclusão"
+    ],
+    "design": {
+     "format_and_size": "Instagram feed, 1080x1350 (carrossel de 5 slides)",
+     "layout": "Carrossel didático: uma ideia por slide, texto grande, ilustrações simples (setas, pessoas, balança); último slide com CTA.",
+     "text_on_image": "Capa: Ninguém fica de fora",
+     "colors": [
+      "#1E2A38",
+      "#F2B134",
+      "#F7F3EA"
+     ],
+     "fonts": "Títulos: sans-serif condensada a negrito (ex.: Bebas Neue); texto: sans-serif simples (ex.: Inter). [TO CONFIRM: tipografia da marca]",
+     "image_direction": "Ilustração simples ou fotos reais de aulas em grupo na Oficina; nada de valores ou tabelas.",
+     "logo_placement": "Logótipo da Oficina Gaivota no canto inferior direito, pequeno, sobre área limpa.",
+     "slides": [
+      "1. 'Ninguém fica de fora' / 'Como funciona a mensalidade com escalões'",
+      "2. 'Quem pode, paga mais'",
+      "3. 'Para que outros paguem menos'",
+      "4. 'Assim, a música chega a todos'",
+      "5. 'Queres saber o teu escalão?' / 'Envia-nos mensagem'"
+     ]
+    },
+    "notes": "Não indicar valores: detalhes só por mensagem direta. [TO CONFIRM: cores e tipografia da marca; usadas cores neutras provisórias]"
+   },
+   {
+    "network": "facebook",
+    "posts": [
+     "Sabias que na Oficina a mensalidade funciona por escalões? 💛\n\nA ideia é simples: quem pode paga um pouco mais, para que outros possam pagar menos. Assim ninguém fica de fora das aulas por causa do dinheiro.\n\nQueres saber os detalhes ou perceber qual o escalão certo para ti? Envia-nos mensagem privada.\n\nE tu, o que achas deste modelo? Conta-nos nos comentários."
+    ],
+    "design": {
+     "format_and_size": "Facebook, 1080x1350 (carrossel de 5 imagens)",
+     "layout": "Mesmo carrossel do Instagram, uma ideia por imagem.",
+     "text_on_image": "Capa: Ninguém fica de fora",
+     "colors": [
+      "#1E2A38",
+      "#F2B134",
+      "#F7F3EA"
+     ],
+     "fonts": "Títulos: sans-serif condensada a negrito (ex.: Bebas Neue); texto: sans-serif simples (ex.: Inter). [TO CONFIRM: tipografia da marca]",
+     "image_direction": "Ilustração simples ou fotos reais de aulas em grupo; sem valores.",
+     "logo_placement": "Logótipo da Oficina Gaivota no canto inferior direito, pequeno, sobre área limpa.",
+     "slides": [
+      "1. 'Ninguém fica de fora'",
+      "2. 'Quem pode, paga mais'",
+      "3. 'Para que outros paguem menos'",
+      "4. 'Assim, a música chega a todos'",
+      "5. 'Envia-nos mensagem'"
+     ]
+    },
+    "notes": "Não indicar valores; detalhes por mensagem privada. [TO CONFIRM: cores e tipografia da marca; usadas cores neutras provisórias]"
+   }
+  ],
+  "alternative_hooks": [
+   "Quem pode paga mais, para que todos possam tocar.",
+   "Uma mensalidade pensada para que ninguém fique de fora."
+  ]
+ }
+}

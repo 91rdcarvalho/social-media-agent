@@ -1,0 +1,15 @@
+# Machine-checkable rules, read by smagent.checks. The prose rules live in the other brand/*.md files.
+banned_phrases: [os melhores, virtuoso, virtuosos, audição, audições, talento, você]
+emoji_max: 3
+hashtags:
+  instagram: {min: 4, max: 7}
+  facebook: {min: 0, max: 3}
+  x: {min: 0, max: 2}
+required_hashtags:
+  instagram: ["#OficinaGaivota"]
+signature:
+  instagram: "Até já, na Oficina"
+always_pair:
+  instagram: [x]
+no_prices: true
+palette: ["#1D4E89", "#F3E9D2", "#E4572E", "#FFFFFF", "#1A1A1A"]
